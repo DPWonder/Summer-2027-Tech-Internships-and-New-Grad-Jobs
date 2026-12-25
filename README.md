@@ -1,17 +1,17 @@
 # Summer 2027 Tech Internships and New Grad Jobs in the US and Canada
 
-**735 tech internships and 630 new grad and entry-level jobs are open now in the US and Canada**: software engineering (SWE), data science, machine learning and AI, cybersecurity, IT, and embedded systems. 252 of the internships name Summer 2027.
+**733 tech internships and 626 new grad and entry-level jobs are open now in the US and Canada**: software engineering (SWE), data science, machine learning and AI, cybersecurity, IT, and embedded systems. 252 of the internships name Summer 2027.
 
-**What each row tells you:** the pay when the employer prints it (444 of the 735 internships) and what the posting says about visas (114 say something). **Only open roles:** one the employer takes down is usually gone from here by the next morning, and 730 of the 735 were seen open on the employer's own site in the 24 hours before this update.
+**What each row tells you:** the pay when the employer prints it (444 of the 733 internships) and what the posting says about visas (114 say something). **Only open roles:** one the employer takes down is usually gone from here by the next morning, and 728 of the 733 were seen open on the employer's own site in the 24 hours before this update.
 
 **Internships: this page** · [New grad and entry-level jobs](NEW_GRAD.md) · [Open data (CSV)](tech-internships-and-new-grad-jobs-2027.csv)
 
 Updated Dec 25, 2026.
 
-- [New this week](#new-this-week): 104
+- [New this week](#new-this-week): 99
 - [Software engineering internships (SWE)](#software-engineering-internships-swe): 214
-- [Data science and data engineering internships](#data-science-and-data-engineering-internships): 102
-- [Machine learning and AI internships](#machine-learning-and-ai-internships): 197
+- [Data science and data engineering internships](#data-science-and-data-engineering-internships): 101
+- [Machine learning and AI internships](#machine-learning-and-ai-internships): 196
 - [Cybersecurity internships](#cybersecurity-internships): 57
 - [IT and infrastructure internships](#it-and-infrastructure-internships): 58
 - [Embedded, firmware and FPGA internships](#embedded-firmware-and-fpga-internships): 34
@@ -25,7 +25,7 @@ Updated Dec 25, 2026.
 
 ## New this week
 
-104 internships posted in the last 7 days, newest first. They are in the lists by field below too.
+99 internships posted in the last 7 days, newest first. They are in the lists by field below too.
 
 | Company | Role | Location | Pay | Visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -128,11 +128,6 @@ Updated Dec 25, 2026.
 | SetPoint Medical | [Software/Firmware Engineering Internship/Co-Op](https://roleweek.com/job/software-firmware-engineering-internship-co-op-setpoint-medical-los-angeles-7df14bc5/?utm_source=github&utm_medium=tech2027) · [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Apply/4746318) | Valencia, CA | $24–$27/hr |  | Dec 19 |
 | Uber | [Software Engineering Intern (PhD)](https://roleweek.com/job/software-engineering-intern-phd-uber-seattle-d56cc95a/?utm_source=github&utm_medium=tech2027) · [Apply](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306243?utm_medium=jobboard&utm_source=RoleWeek) | Seattle, San Francisco +1 | $72/hr |  | Dec 18 |
 | Apex Technology | [Software Engineering (FPGA) Internship (Summer 2027)](https://roleweek.com/job/software-engineering-fpga-internship-summer-2027-apex-technology-los-angeles-8674df94/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.ashbyhq.com/apex-technology-inc/67d59485-3586-43cf-9889-65e0b7615064/application?utm_source=roleweek&utm_medium=job_board) | Los Angeles | $45/hr |  | Dec 18 |
-| Roche | [2027 Summer Intern - AI for Biology and Translation (AIBT)](https://roleweek.com/job/2027-summer-intern-ai-for-biology-and-translation-aibt-roche-san-francisco-bay-area-8997878a/?utm_source=github&utm_medium=tech2027) · [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-for-Biology-and-Translation--AIBT-_202612-132770/apply) | South San Francisco | $47/hr |  | Dec 18 |
-| Moog | [Intern, Design Engineering - Embedded Systems](https://roleweek.com/job/intern-design-engineering-embedded-systems-moog-elsewhere-fde05fd0/?utm_source=github&utm_medium=tech2027) · [Apply](https://moog.wd5.myworkdayjobs.com/MOOG_External_Career_Site/job/Blacksburg-VA/Intern--Design-Engineering---Embedded-Systems_R-26-22086/apply) | Blacksburg, VA | $23.42–$28.92/hr |  | Dec 18 |
-| Micron | [Intern - SSD Firmware](https://roleweek.com/job/intern-ssd-firmware-micron-san-francisco-bay-area-0c9b35ea/?utm_source=github&utm_medium=tech2027) · [Apply](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---SSD-Firmware_JR120703/apply) | San Jose, CA | $43.15/hr |  | Dec 18 |
-| Motorola Solutions | [Firmware Validation, Co-Op](https://roleweek.com/job/firmware-validation-co-op-motorola-solutions-vancouver-51bda1e0/?utm_source=github&utm_medium=tech2027) · [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Vancouver-Canada/Firmware-Validation--Co-Op_R71836/apply) | Vancouver, Canada | CA$45.6K–CA$66K/yr |  | Dec 18 |
-| MCNC | [Network Operations Intern](https://roleweek.com/job/network-operations-intern-mcnc-raleigh-durham-bb3b4390/?utm_source=github&utm_medium=tech2027) · [Apply](https://mcnc.applytojob.com/apply/wsckiN7Jvm/Network-Operations-Intern) | Durham, NC | $17–$19/hr |  | Dec 18 |
 
 ## Software engineering internships (SWE)
 
@@ -357,7 +352,7 @@ Updated Dec 25, 2026.
 
 ## Data science and data engineering internships
 
-102 open. Newest first. Roles in Canada are in their own list.
+101 open. Newest first. Roles in Canada are in their own list.
 
 | Company | Role | Location | Pay | Visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -426,7 +421,6 @@ Updated Dec 25, 2026.
 | Honeywell | [Data Science Engineer (PhD Coop)](https://roleweek.com/job/data-science-engineer-phd-coop-honeywell-atlanta-bce39bab/?utm_source=github&utm_medium=tech2027) · [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159328?utm_medium=jobboard&utm_source=RoleWeek) | Atlanta, GA |  |  | Dec 4 |
 | Parsons | [Data Science Intern (Summer 2027)](https://roleweek.com/job/data-science-intern-summer-2027-parsons-huntsville-4fab02fd/?utm_source=github&utm_medium=tech2027) · [Apply](https://parsons.wd5.myworkdayjobs.com/Search/job/US---AL-Huntsville/Data-Science-Intern--Summer-2027-_R189304/apply) | Huntsville, AL | $22.93–$40.14/hr | US citizens only | Dec 4 |
 | Marmon | [Data Scientist Intern](https://roleweek.com/job/data-scientist-intern-marmon-remote-80d5d12c/?utm_source=github&utm_medium=tech2027) · [Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Hartselle-AL/Data-Scientist-Intern_JR0000047387/apply) | Hartselle, AL (remote) | $22–$26/hr |  | Dec 4 |
-| Honeywell | [Full Stack Data Engineer (Masters Coop)](https://roleweek.com/job/full-stack-data-engineer-masters-coop-honeywell-atlanta-c928104d/?utm_source=github&utm_medium=tech2027) · [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159301?utm_medium=jobboard&utm_source=RoleWeek) | Atlanta, GA |  |  | Dec 4 |
 | Arkansas Blue Cross | [Data Engineer Intern](https://roleweek.com/job/data-engineer-intern-arkansas-blue-cross-elsewhere-3a3e3a23/?utm_source=github&utm_medium=tech2027) · [Apply](https://arkbluecross.wd1.myworkdayjobs.com/ABCBS_External_Careers/job/Little-Rock-AR/Data-Engineer-Intern_R0013896/apply) | Little Rock, AR | $16–$18/hr |  | Dec 3 |
 | Westfield | [Data Science Intern (Summer 2027)](https://roleweek.com/job/data-science-intern-summer-2027-westfield-elsewhere-a6184b6f/?utm_source=github&utm_medium=tech2027) · [Apply](https://fa-exdv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12079?utm_medium=jobboard&utm_source=RoleWeek) | Westfield, OH |  |  | Dec 3 |
 | Mill | [Data Infrastructure Intern, Spring 2027](https://roleweek.com/job/data-infrastructure-intern-spring-2027-mill-san-francisco-bay-area-9c80cf53/?utm_source=github&utm_medium=tech2027) · [Apply](https://job-boards.greenhouse.io/mill/jobs/4760480005#application-form) | San Bruno, CA | $35–$45/hr | No sponsorship | Dec 3 |
@@ -466,7 +460,7 @@ Updated Dec 25, 2026.
 
 ## Machine learning and AI internships
 
-197 open. Newest first. Roles in Canada are in their own list.
+196 open. Newest first. Roles in Canada are in their own list.
 
 | Company | Role | Location | Pay | Visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -666,7 +660,6 @@ Updated Dec 25, 2026.
 | Vertiv | [AI Intern (Summer 2027)](https://roleweek.com/job/ai-intern-summer-2027-vertiv-huntsville-f4b0e171/?utm_source=github&utm_medium=tech2027) · [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20286620?utm_medium=jobboard&utm_source=RoleWeek) | Huntsville, Fort Lauderdale +1 |  | No sponsorship | Nov 19 |
 | Crusoe | [AI Applied Research PhD Intern, Summer 2027](https://roleweek.com/job/ai-applied-research-phd-intern-summer-2027-crusoe-san-francisco-bay-area-31744819/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.ashbyhq.com/Crusoe/8d1d162e-7bed-44fb-aff8-6af75b62937b/application?utm_source=roleweek&utm_medium=job_board) | San Francisco, Sunnyvale | $80/hr |  | Nov 18 |
 | Samsung | [Intern, Architecture Research Engineer (Agentic AI Workload Characterization)](https://roleweek.com/job/intern-architecture-research-engineer-agentic-ai-workload-samsung-san-francisco-bay-area-23ed0eb2/?utm_source=github&utm_medium=tech2027) · [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208600003#application-form) | San Jose, CA | $28–$68/hr |  | Nov 18 |
-| Cirrus | [2027 Internship - Software Engineer (AI/ML)](https://roleweek.com/job/2027-internship-software-engineer-ai-ml-cirrus-austin-adf4cd8c/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.eu.lever.co/cirrus/c5c67b95-e487-470b-97db-4c84e78e7f61/apply?lever-origin=applied&lever-source%5B%5D=RoleWeek) | Austin, TX |  |  | Nov 18 |
 
 ## Cybersecurity internships
 
@@ -924,7 +917,7 @@ Kept by [RoleWeek](https://roleweek.com/?utm_source=github&utm_medium=tech2027),
 
 **Report a wrong row:** [open an issue](https://github.com/DPWonder/Summer-2027-Tech-Internships-and-New-Grad-Jobs/issues/new) with the company and the role: closed, wrong pay, wrong place, not a tech job.
 
-**Open data:** [tech-internships-and-new-grad-jobs-2027.csv](tech-internships-and-new-grad-jobs-2027.csv) holds all 1,365 rows of both pages, free to reuse with a link to RoleWeek. The postings themselves belong to the employers.
+**Open data:** [tech-internships-and-new-grad-jobs-2027.csv](tech-internships-and-new-grad-jobs-2027.csv) holds all 1,359 rows of both pages, free to reuse with a link to RoleWeek. The postings themselves belong to the employers.
 
 **Visa:** the column gives what the posting itself says. RoleWeek does not decide who qualifies, and this is not legal advice.
 
