@@ -1,17 +1,17 @@
 # New Grad and Entry-Level Tech Jobs in the US and Canada
 
-**626 new grad and entry-level tech jobs are open now in the US and Canada**: software engineering (SWE), data science, machine learning and AI, cybersecurity, IT, and embedded systems. The 733 internships are on [the first page](README.md).
+**624 new grad and entry-level tech jobs are open now in the US and Canada**: software engineering (SWE), data science, machine learning and AI, cybersecurity, IT, and embedded systems. The 727 internships are on [the first page](README.md).
 
-**What each row tells you:** the pay when the employer prints it (438 of the 626 jobs) and what the posting says about visas (193 say something). **Only open roles:** one the employer takes down is usually gone from here by the next morning, and 610 of the 626 were seen open on the employer's own site in the 24 hours before this update.
+**What each row tells you:** the pay when the employer prints it (436 of the 624 jobs) and what the posting says about visas (193 say something). **Only open roles:** one the employer takes down is usually gone from here by the next morning, and 609 of the 624 were seen open on the employer's own site in the 24 hours before this update.
 
 [Internships](README.md) · **New grad and entry-level jobs: this page** · [Open data (CSV)](tech-internships-and-new-grad-jobs-2027.csv)
 
 Updated Dec 25, 2026.
 
-- [New this week](#new-this-week): 124
+- [New this week](#new-this-week): 115
 - [New grad and early career jobs](#new-grad-and-early-career-jobs): 56
-- [Entry-level software engineering jobs](#entry-level-software-engineering-jobs): 277
-- [Entry-level data science and data engineering jobs](#entry-level-data-science-and-data-engineering-jobs): 52
+- [Entry-level software engineering jobs](#entry-level-software-engineering-jobs): 276
+- [Entry-level data science and data engineering jobs](#entry-level-data-science-and-data-engineering-jobs): 51
 - [Entry-level machine learning and AI jobs](#entry-level-machine-learning-and-ai-jobs): 46
 - [Entry-level cybersecurity jobs](#entry-level-cybersecurity-jobs): 63
 - [Entry-level IT and infrastructure jobs](#entry-level-it-and-infrastructure-jobs): 87
@@ -26,7 +26,7 @@ Updated Dec 25, 2026.
 
 ## New this week
 
-124 jobs posted in the last 7 days, newest first. They are in the lists by field below too.
+115 jobs posted in the last 7 days, newest first. They are in the lists by field below too.
 
 | Company | Role | Location | Pay | Visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -145,15 +145,6 @@ Updated Dec 25, 2026.
 | Aramark | [IT Analyst - Georgetown University](https://roleweek.com/job/it-analyst-georgetown-university-aramark-washington-dc-6bcc2209/?utm_source=github&utm_medium=tech2027) · [Apply](https://aramarkcareers.com/UnitedStates/job/Washington-IT-Analyst-Georgetown-University-DC-20057/1460015100/) | Washington, DC | $25–$30/hr |  | Dec 19 |
 | GDIT | [AI Engineer Associate](https://roleweek.com/job/ai-engineer-associate-gdit-washington-dc-cf826036/?utm_source=github&utm_medium=tech2027) · [Apply](https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-VA-Falls-Church/AI-Engineer-Associate_RQ232954-1/apply) | Falls Church, VA | $95.5K/yr | US citizens only | Dec 19 |
 | GDIT | [NCIS Junior Microsoft Defender for Endpoint (MDE) Administrator \| Active TS/SCI clearance](https://roleweek.com/job/ncis-junior-microsoft-defender-for-endpoint-mde-gdit-washington-dc-52470bd1/?utm_source=github&utm_medium=tech2027) · [Apply](https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-VA-Quantico/NCIS-Junior-Microsoft-Defender-for-Endpoint--MDE--Administrator---Active-TS-SCI-clearance_RQ234173-1/apply) | Quantico, VA | $72.2K–$97.8K/yr | US citizens only | Dec 19 |
-| SteerBridge | [Junior Software Engineer](https://roleweek.com/job/junior-software-engineer-steerbridge-washington-dc-330df03d/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.lever.co/steerbridge/1dc234b6-6fc2-4f2f-b713-23eef905d67a/apply?lever-origin=applied&lever-source%5B%5D=RoleWeek) | Vienna, VA | $75K–$110K/yr | US citizens only | Dec 18 |
-| GM Financial | [Software Development Engineer I, II & III (C#, .NET, Azure)](https://roleweek.com/job/software-development-engineer-i-ii-and-iii-c-sharp-net-azure-gm-financial-dallas-fort-worth-0bb5581b/?utm_source=github&utm_medium=tech2027) · [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261498?utm_medium=jobboard&utm_source=RoleWeek) | Irving, TX |  | No sponsorship | Dec 18 |
-| Twitch | [Software Engineer I, Product Engineering - Discovery & Recommendations](https://roleweek.com/job/software-engineer-i-product-engineering-discovery-and-twitch-san-francisco-bay-area-598d3800/?utm_source=github&utm_medium=tech2027) · [Apply](https://job-boards.greenhouse.io/twitch/jobs/8993679002#application-form) | San Francisco, CA | $127.1K–$185K/yr |  | Dec 18 |
-| Amazon | [Data Engineer I, Advertising Demand Enablement & Product Ops (DEPO)](https://roleweek.com/job/data-engineer-i-advertising-demand-enablement-and-product-amazon-new-york-041f00c1/?utm_source=github&utm_medium=tech2027) · [Apply](https://www.amazon.jobs/en/jobs/10633563/data-engineer-i-advertising-demand-enablement-product-ops-depo) | New York | $111.4K–$185K/yr |  | Dec 18 |
-| Amazon | [Jr. Software Development Engineer - Detroit, MI, Jr. Developer Program](https://roleweek.com/job/jr-software-development-engineer-detroit-mi-jr-developer-amazon-detroit-ed174f3e/?utm_source=github&utm_medium=tech2027) · [Apply](https://www.amazon.jobs/en/jobs/10633686/jr-software-development-engineer-detroit-mi-jr-developer-program) | Detroit, MI | $63.2K/yr |  | Dec 18 |
-| Amazon | [Jr. Software Development Engineer - Portland, OR, Jr. Developer Program](https://roleweek.com/job/jr-software-development-engineer-portland-or-jr-developer-amazon-portland-80e699a7/?utm_source=github&utm_medium=tech2027) · [Apply](https://www.amazon.jobs/en/jobs/10633691/jr-software-development-engineer-portland-or-jr-developer-program) | Portland, OR | $63.2K/yr |  | Dec 18 |
-| Amazon | [Jr. Software Development Engineer - San Diego, CA, Jr. Developer Program](https://roleweek.com/job/jr-software-development-engineer-san-diego-ca-jr-developer-amazon-san-diego-854caf41/?utm_source=github&utm_medium=tech2027) · [Apply](https://www.amazon.jobs/en/jobs/10633694/jr-software-development-engineer-san-diego-ca-jr-developer-program) | San Diego, CA | $63.2K/yr |  | Dec 18 |
-| Amazon | [Jr. Software Development Engineer - Vancouver, BC, Jr. Developer Program](https://roleweek.com/job/jr-software-development-engineer-vancouver-bc-jr-developer-amazon-vancouver-6d596784/?utm_source=github&utm_medium=tech2027) · [Apply](https://www.amazon.jobs/en/jobs/10633697/jr-software-development-engineer-vancouver-bc-jr-developer-program) | Vancouver, BC | CA$49K/yr |  | Dec 18 |
-| Amazon | [Software Engineer I, Product Engineering - Discovery & Recommendations](https://roleweek.com/job/software-engineer-i-product-engineering-discovery-and-amazon-san-francisco-bay-area-b99fe129/?utm_source=github&utm_medium=tech2027) · [Apply](https://www.amazon.jobs/en/jobs/10633738/software-engineer-i-product-engineering-discovery-recommendations) | San Francisco, CA | $127.1K–$185K/yr |  | Dec 18 |
 
 ## New grad and early career jobs
 
@@ -220,7 +211,7 @@ Updated Dec 25, 2026.
 
 ## Entry-level software engineering jobs
 
-277 open. Newest first. Roles in Canada are in their own list.
+276 open. Newest first. Roles in Canada are in their own list.
 
 | Company | Role | Location | Pay | Visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -500,11 +491,10 @@ Updated Dec 25, 2026.
 | Amazon | [Software Development Engineer, Creator Marketplace](https://roleweek.com/job/software-development-engineer-creator-marketplace-amazon-los-angeles-8c1c1f31/?utm_source=github&utm_medium=tech2027) · [Apply](https://www.amazon.jobs/en/jobs/10609773/software-development-engineer-creator-marketplace) | Culver City, CA | $122.6K–$170K/yr |  | Nov 19 |
 | Sonova | [Engineer, Digital Signal Processing](https://roleweek.com/job/engineer-digital-signal-processing-sonova-los-angeles-5c781ee2/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.sonova.com/job/Valencia-%28CA%29-Engineer%2C-Digital-Signal-Processing/1458610333/) | Valencia | $79K–$100K/yr |  | Nov 19 |
 | Amazon | [Software Engineer I, Commerce](https://roleweek.com/job/software-engineer-i-commerce-amazon-seattle-b8ce9423/?utm_source=github&utm_medium=tech2027) · [Apply](https://www.amazon.jobs/en/jobs/10607758/software-engineer-i-commerce) | Seattle, San Francisco | $110.5K–$185K/yr |  | Nov 18 |
-| Kira | [Software Engineer (Entry Level)](https://roleweek.com/job/software-engineer-entry-level-kira-san-francisco-bay-area-fe8c4241/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.ashbyhq.com/kira/d92f1ac9-1abb-448c-b039-22643d9bb8a7/application?utm_source=roleweek&utm_medium=job_board) | New York, San Francisco | $115K–$140K/yr |  | Nov 18 |
 
 ## Entry-level data science and data engineering jobs
 
-52 open. Newest first. Roles in Canada are in their own list.
+51 open. Newest first. Roles in Canada are in their own list.
 
 | Company | Role | Location | Pay | Visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -526,7 +516,6 @@ Updated Dec 25, 2026.
 | Deloitte | [Data Scientist](https://roleweek.com/job/data-scientist-deloitte-washington-dc-d9e8a561/?utm_source=github&utm_medium=tech2027) · [Apply](https://apply.deloitte.com/en_US/careers/JobDetail/Data-Scientist/378702) | Rosslyn, VA | $102.5K–$170.9K/yr | No sponsorship | Dec 16 |
 | Burson | [Data Platform Engineer (Account Executive) - Burson](https://roleweek.com/job/data-platform-engineer-account-executive-burson-burson-new-york-86fd833e/?utm_source=github&utm_medium=tech2027) · [Apply](https://www.bursonglobal.com/careers/jobs?gh_jid=5511453008) | New York, Atlanta | $35K–$75K/yr |  | Dec 15 |
 | iCapital | [Analytics Engineer - Associate](https://roleweek.com/job/analytics-engineer-associate-icapital-salt-lake-city-0f7881b6/?utm_source=github&utm_medium=tech2027) · [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8983728002#application-form) | Salt Lake City, UT | $75K–$95K/yr |  | Dec 14 |
-| JPMorgan Chase | [Data Scientist](https://roleweek.com/job/data-scientist-jpmorgan-chase-new-york-f1f514e8/?utm_source=github&utm_medium=tech2027) · [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811313?utm_medium=jobboard&utm_source=RoleWeek) | Jersey City, NJ | $145K–$170K/yr |  | Dec 14 |
 | PayPal | [Data Scientist](https://roleweek.com/job/data-scientist-paypal-san-francisco-bay-area-d8b968f6/?utm_source=github&utm_medium=tech2027) · [Apply](https://paypal.wd1.myworkdayjobs.com/jobs/job/Chicago-Illinois-United-States-of-America/Data-Scientist_R0139775/apply) | 2 locations | $106K–$173.2K/yr |  | Dec 14 |
 | Robinhood | [Data Scientist Product, Corporate Strategy](https://roleweek.com/job/data-scientist-product-corporate-strategy-robinhood-san-francisco-bay-area-28b45dac/?utm_source=github&utm_medium=tech2027) · [Apply](https://boards.greenhouse.io/robinhood/jobs/8477149?t=gh_src=&gh_jid=8477149#application-form) | Menlo Park, CA | $79.3K–$91.2K/yr |  | Dec 14 |
 | Penn State | [Research Data Scientist](https://roleweek.com/job/research-data-scientist-penn-state-elsewhere-b5439cb2/?utm_source=github&utm_medium=tech2027) · [Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Research-Data-Scientist_REQ_0000084689-2/apply) | Penn State University Park | $65.5K–$95K/yr | No sponsorship | Dec 11 |
@@ -843,7 +832,7 @@ Kept by [RoleWeek](https://roleweek.com/?utm_source=github&utm_medium=tech2027),
 
 **Report a wrong row:** [open an issue](https://github.com/DPWonder/Summer-2027-Tech-Internships-and-New-Grad-Jobs/issues/new) with the company and the role: closed, wrong pay, wrong place, not a tech job.
 
-**Open data:** [tech-internships-and-new-grad-jobs-2027.csv](tech-internships-and-new-grad-jobs-2027.csv) holds all 1,359 rows of both pages, free to reuse with a link to RoleWeek. The postings themselves belong to the employers.
+**Open data:** [tech-internships-and-new-grad-jobs-2027.csv](tech-internships-and-new-grad-jobs-2027.csv) holds all 1,351 rows of both pages, free to reuse with a link to RoleWeek. The postings themselves belong to the employers.
 
 **Visa:** the column gives what the posting itself says. RoleWeek does not decide who qualifies, and this is not legal advice.
 
