@@ -1,21 +1,21 @@
 # Summer 2027 Tech Internships and New Grad Jobs in the US and Canada
 
-**689 tech internships and 593 new grad and entry-level jobs are open now in the US and Canada**: software engineering (SWE), data science, machine learning and AI, cybersecurity, IT, and embedded systems. 230 of the internships name Summer 2027.
+**685 tech internships and 591 new grad and entry-level jobs are open now in the US and Canada**: software engineering (SWE), data science, machine learning and AI, cybersecurity, IT, and embedded systems. 226 of the internships name Summer 2027.
 
-**What each row tells you:** the pay when the employer prints it (420 of the 689 internships) and what the posting says about visas (107 say something). **Only open roles:** one the employer takes down is usually gone from here by the next morning, and 686 of the 689 were seen open on the employer's own site in the 24 hours before this update.
+**What each row tells you:** the pay when the employer prints it (417 of the 685 internships) and what the posting says about visas (105 say something). **Only open roles:** one the employer takes down is usually gone from here by the next morning, and 682 of the 685 were seen open on the employer's own site in the 24 hours before this update.
 
 **Internships: this page** · [New grad and entry-level jobs](NEW_GRAD.md) · [Open data (CSV)](tech-internships-and-new-grad-jobs-2027.csv)
 
 Updated Dec 27, 2026.
 
-- [New this week](#new-this-week): 95
+- [New this week](#new-this-week): 93
 - [Software engineering internships (SWE)](#software-engineering-internships-swe): 199
 - [Data science and data engineering internships](#data-science-and-data-engineering-internships): 94
-- [Machine learning and AI internships](#machine-learning-and-ai-internships): 185
+- [Machine learning and AI internships](#machine-learning-and-ai-internships): 183
 - [Cybersecurity internships](#cybersecurity-internships): 52
 - [IT and infrastructure internships](#it-and-infrastructure-internships): 56
 - [Embedded, firmware and FPGA internships](#embedded-firmware-and-fpga-internships): 30
-- [Internships in Canada](#internships-in-canada): 73
+- [Internships in Canada](#internships-in-canada): 71
 
 **Software internships for summer 2027, on one page:** [what each ad says about dates, pay, degree, graduation year and visa](https://roleweek.com/internships/summer-2027/open-now/?utm_source=github&utm_medium=tech2027).
 
@@ -25,7 +25,7 @@ Updated Dec 27, 2026.
 
 ## New this week
 
-95 internships posted in the last 7 days, newest first. They are in the lists by field below too.
+93 internships posted in the last 7 days, newest first. They are in the lists by field below too.
 
 | Company | Role | Location | Pay | Visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -73,14 +73,13 @@ Updated Dec 27, 2026.
 | Amentum | [Intern - Software Engineer Summer Intern](https://roleweek.com/job/intern-software-engineer-summer-intern-amentum-huntsville-57763306/?utm_source=github&utm_medium=tech2027) · [Apply](https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117/apply) | Huntsville, AL |  | US citizens only | Dec 22 |
 | Coherent | [Summer Intern - Supply Chain Data Management & APS Readiness](https://roleweek.com/job/summer-intern-supply-chain-data-management-and-aps-readiness-coherent-san-francisco-bay-area-581b4314/?utm_source=github&utm_medium=tech2027) · [Apply](https://hcwp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2016333?utm_medium=jobboard&utm_source=RoleWeek) | Santa Clara, CA | $33.50–$49.50/hr | No sponsorship | Dec 22 |
 | Motorola Solutions | [Software System Technologist Intern (Summer 2027 Internship)](https://roleweek.com/job/software-system-technologist-intern-summer-2027-internship-motorola-solutions-chicago-db2ab374/?utm_source=github&utm_medium=tech2027) · [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Software-System-Technologist-Intern--Summer-2027-Internship-_R70840/apply) | Chicago, IL | $20.70–$24.10/hr | No sponsorship | Dec 22 |
-| Ontario Power Generation | [Summer 2027 - Co-Op - Computer Science & IT - Durham Region](https://roleweek.com/job/summer-2027-co-op-computer-science-and-it-durham-region-ontario-power-generation-toronto-95775c2d/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.opg.com/job/Oshawa-Summer-2027-Co-Op-Computer-Science-&-IT-Durham-Region-ON-L1H-8W8/609182717/) | Oshawa, ON | CA$33.60–CA$44.77/hr | Needs clearance | Dec 22 |
 | CRH | [Business Intelligence Data Analytics Intern](https://roleweek.com/job/business-intelligence-data-analytics-intern-crh-atlanta-578ad3ef/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.crh.com/job/Atlanta-Business-Intelligence-Data-Analytics-Intern-GA-30328/1468422333/) | Atlanta, GA |  |  | Dec 22 |
 | Voith | [Software Development & Digital Transformation Intern/Student](https://roleweek.com/job/software-development-and-digital-transformation-intern-voith-elsewhere-0c439936/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.voith.com/job/Hawkesbury%2C-Ontario-%28CA%29-Software-Development-&-Digital-Transformation-InternStudent-ON/1468359133/) | Hawkesbury, ON |  |  | Dec 22 |
 | FTI | [AI Engineer Intern - Summer 2027](https://roleweek.com/job/ai-engineer-intern-summer-2027-fti-elsewhere-fff2db1d/?utm_source=github&utm_medium=tech2027) · [Apply](https://faithtechnologies.wd1.myworkdayjobs.com/FTI_Intern/job/WI---Menasha/AI-Engineer-Intern--Summer-2027_R13516-1/apply) | Menasha, WI |  |  | Dec 22 |
 | SNC | [AI Intern (Summer 2027)](https://roleweek.com/job/ai-intern-summer-2027-snc-denver-boulder-a0a7a1ad/?utm_source=github&utm_medium=tech2027) · [Apply](https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site/job/Lone-Tree-CO/AI-Intern--Summer-2027-_R0031254/apply) | Lone Tree, CO | $23.54–$32.37/hr |  | Dec 22 |
 | TD SYNNEX | [AI Pioneer Internship Program \| Summer 2027](https://roleweek.com/job/ai-pioneer-internship-program-summer-2027-td-synnex-toronto-3904fe62/?utm_source=github&utm_medium=tech2027) · [Apply](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Greenville-SC/AI-Pioneer-Internship-Program---Summer-2027_R59324/apply) | Mississauga, Gilbert +2 |  | No sponsorship | Dec 22 |
-| AeroVironment | [Software Engineering Intern](https://roleweek.com/job/software-engineering-intern-aerovironment-elsewhere-61b0d71b/?utm_source=github&utm_medium=tech2027) · [Apply](https://avav.wd1.myworkdayjobs.com/AVAV/job/Moorpark-CA/Software-Engineering-Intern_8620/apply) | Moorpark, CA | $18–$46/hr | US citizens only | Dec 22 |
 | Phoenix Contact | [Business Intelligence Intern - Summer 2027](https://roleweek.com/job/business-intelligence-intern-summer-2027-phoenix-contact-elsewhere-7cd0b9d9/?utm_source=github&utm_medium=tech2027) · [Apply](https://job-boards.greenhouse.io/phoenixcontact/jobs/8241709003#application-form) | Middletown, PA |  |  | Dec 22 |
+| AeroVironment | [Software Engineering Intern](https://roleweek.com/job/software-engineering-intern-aerovironment-elsewhere-61b0d71b/?utm_source=github&utm_medium=tech2027) · [Apply](https://avav.wd1.myworkdayjobs.com/AVAV/job/Moorpark-CA/Software-Engineering-Intern_8620/apply) | Moorpark, CA | $18–$46/hr | US citizens only | Dec 22 |
 | Encepta | [Data Architecture Co-op](https://roleweek.com/job/data-architecture-co-op-encepta-vancouver-5a1f8e83/?utm_source=github&utm_medium=tech2027) · [Apply](https://encepta.bamboohr.com/careers/190) | Burnaby, BC | CA$22–CA$28/hr |  | Dec 22 |
 | INL Professional | [Embedded Software Engineering Intern - Summer 2027](https://roleweek.com/job/embedded-software-engineering-intern-summer-2027-inl-professional-elsewhere-e04b547f/?utm_source=github&utm_medium=tech2027) · [Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2517?utm_medium=jobboard&utm_source=RoleWeek) | Idaho Falls, ID | $26.94–$41.29/hr |  | Dec 22 |
 | CRH | [Data Engineering Intern](https://roleweek.com/job/data-engineering-intern-crh-atlanta-f20844cb/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.crh.com/job/Atlanta-Data-Engineering-Intern-GA-30328/1468422133/) | Atlanta, GA |  |  | Dec 22 |
@@ -93,10 +92,9 @@ Updated Dec 27, 2026.
 | Bloom Energy | [System Test Engineering Software Intern](https://roleweek.com/job/system-test-engineering-software-intern-bloom-energy-san-francisco-bay-area-ce165490/?utm_source=github&utm_medium=tech2027) · [Apply](https://bloomenergy.wd1.myworkdayjobs.com/BloomEnergyCareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946/apply) | Fremont, CA | $36–$50/hr |  | Dec 22 |
 | Encepta | [Software Developer Co-op](https://roleweek.com/job/software-developer-co-op-encepta-vancouver-8e667d5a/?utm_source=github&utm_medium=tech2027) · [Apply](https://encepta.bamboohr.com/careers/189) | Burnaby, BC | CA$22–CA$28/hr |  | Dec 22 |
 | AbelCine Management | [IT Internship - New York - Spring 2027](https://roleweek.com/job/it-internship-new-york-spring-2027-abelcine-management-new-york-290c0054/?utm_source=github&utm_medium=tech2027) · [Apply](https://gala2327.applytojob.com/apply/EpegscJx02/IT-Internship-New-York-Spring-2027) | Brooklyn, NY |  |  | Dec 22 |
-| Ontario Power Generation | [Summer 2027 - Co-Op - Telecommunications & Network Engineering - Durham Region](https://roleweek.com/job/summer-2027-co-op-telecommunications-and-network-ontario-power-generation-toronto-fb367b9b/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.opg.com/job/Oshawa-Summer-2027-Co-Op-Telecommunications-&-Network-Engineering-Durham-Region-ON-L1H-8W8/609183417/) | Oshawa, ON | CA$33.60–CA$44.77/hr | Needs clearance | Dec 22 |
 | Travel + Leisure Co. | [Information Technology Intern](https://roleweek.com/job/information-technology-intern-travel-plus-leisure-co-elsewhere-ff38a3aa/?utm_source=github&utm_medium=tech2027) · [Apply](https://wynd.wd5.myworkdayjobs.com/External/job/Orlando-Corporate-Headquarters/Information-Technology-Intern_R-133679/apply) | Orlando |  |  | Dec 22 |
-| FTI | [Data Engineering Internships - Summer 2027](https://roleweek.com/job/data-engineering-internships-summer-2027-fti-elsewhere-e95c54e1/?utm_source=github&utm_medium=tech2027) · [Apply](https://faithtechnologies.wd1.myworkdayjobs.com/FTI_Intern/job/WI---Menasha/Data-Engineering-Internships--Summer-2027_R13513-1/apply) | Menasha, WI |  |  | Dec 22 |
 | Semtech | [Salesforce QA & Data Analyst Co-Op](https://roleweek.com/job/salesforce-qa-and-data-analyst-co-op-semtech-toronto-a71718fe/?utm_source=github&utm_medium=tech2027) · [Apply](https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/CAN---Burlington-ON/Salesforce-QA---Data-Analyst-Co-Op_REQ3767/apply) | Burlington, ON | CA$26–CA$28.50/hr |  | Dec 22 |
+| FTI | [Data Engineering Internships - Summer 2027](https://roleweek.com/job/data-engineering-internships-summer-2027-fti-elsewhere-e95c54e1/?utm_source=github&utm_medium=tech2027) · [Apply](https://faithtechnologies.wd1.myworkdayjobs.com/FTI_Intern/job/WI---Menasha/Data-Engineering-Internships--Summer-2027_R13513-1/apply) | Menasha, WI |  |  | Dec 22 |
 | Copart | [Software Engineering Intern](https://roleweek.com/job/software-engineering-intern-copart-dallas-fort-worth-35cf96ac/?utm_source=github&utm_medium=tech2027) · [Apply](https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335/apply) | Dallas, TX |  |  | Dec 21 |
 | GEICO | [AI Applied Research & Machine Learning Internship (PhD)](https://roleweek.com/job/ai-applied-research-and-machine-learning-internship-phd-geico-san-francisco-bay-area-1d14b3c4/?utm_source=github&utm_medium=tech2027) · [Apply](https://geico.wd1.myworkdayjobs.com/External/job/Palo-Alto-CA/AI-Applied-Research---Machine-Learning-Internship--PhD-_R0067025/apply) | Palo Alto, CA | $32.05–$50.36/hr |  | Dec 21 |
 | Roche | [2027 Summer Intern - AI Foundational Research (AIBT, DELTA)](https://roleweek.com/job/2027-summer-intern-ai-foundational-research-aibt-delta-roche-san-francisco-bay-area-2df045fe/?utm_source=github&utm_medium=tech2027) · [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-Foundational-Research--AIBT--DELTA-_202612-132642-1/apply) | South San Francisco | $47–$52/hr |  | Dec 21 |
@@ -434,7 +432,7 @@ Updated Dec 27, 2026.
 
 ## Machine learning and AI internships
 
-185 open. Newest first. Roles in Canada are in their own list.
+183 open. Newest first. Roles in Canada are in their own list.
 
 | Company | Role | Location | Pay | Visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -621,8 +619,6 @@ Updated Dec 27, 2026.
 | Samsung | [2027 Spring/Summer Intern, Computer Vision](https://roleweek.com/job/2027-spring-summer-intern-computer-vision-samsung-san-francisco-bay-area-164532ad/?utm_source=github&utm_medium=tech2027) · [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8955802002#application-form) | Mountain View, CA | $48–$63/hr |  | Nov 23 |
 | Samsung | [2027 Spring/Summer PhD Intern, AI Research](https://roleweek.com/job/2027-spring-summer-phd-intern-ai-research-samsung-san-francisco-bay-area-48063add/?utm_source=github&utm_medium=tech2027) · [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8955762002#application-form) | Mountain View, CA | $48–$63/hr |  | Nov 23 |
 | Honeywell | [Intern, Master's, Energy & Utilities Software Product Design & AI Development](https://roleweek.com/job/intern-energy-and-utilities-software-product-design-and-ai-honeywell-raleigh-durham-a9c99cce/?utm_source=github&utm_medium=tech2027) · [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159367?utm_medium=jobboard&utm_source=RoleWeek) | Raleigh, NC | $34–$39/hr | No sponsorship | Nov 23 |
-| Ralliant | [Software Engineering (AI Building) Intern (Summer 2027)](https://roleweek.com/job/software-engineering-ai-building-intern-summer-2027-ralliant-portland-d87c33e8/?utm_source=github&utm_medium=tech2027) · [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11324?utm_medium=jobboard&utm_source=RoleWeek) | Beaverton, OR | $25–$35/hr |  | Nov 20 |
-| Lucid Motors | [Intern, AI/ML, Vehicle Infotainment, Summer 2027](https://roleweek.com/job/intern-ai-ml-vehicle-infotainment-summer-2027-lucid-motors-san-francisco-bay-area-8741e734/?utm_source=github&utm_medium=tech2027) · [Apply](https://lucidmotors.com/careers/search/5290923007?gh_jid=5290923007) | Newark, CA |  |  | Nov 20 |
 
 ## Cybersecurity internships
 
@@ -785,7 +781,7 @@ Updated Dec 27, 2026.
 
 ## Internships in Canada
 
-73 open. All fields, newest first.
+71 open. All fields, newest first.
 
 | Company | Role | Location | Pay | Visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -795,12 +791,10 @@ Updated Dec 27, 2026.
 | BDO | [Co-op or Intern, Cybersecurity - May 2027](https://roleweek.com/job/co-op-or-intern-cybersecurity-may-2027-bdo-toronto-48d12e6e/?utm_source=github&utm_medium=tech2027) · [Apply](https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Wellington-St/Co-op-or-Intern--Cybersecurity---May-2027_JR7556/apply) | Toronto | CA$51K–CA$78K/yr |  | Dec 23 |
 | Kepler Communications | [Guidance, Navigation and Control (GNC) Software Intern (May 2027) (8 months)](https://roleweek.com/job/guidance-navigation-and-control-gnc-software-intern-may-kepler-communications-toronto-eb4e6fba/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307/apply?lever-origin=applied&lever-source%5B%5D=RoleWeek) | Toronto, ON | CA$29.75–CA$39/hr |  | Dec 23 |
 | BDO | [Co-op or Intern, Technical Consulting (Data Engineering, DevOps Engineering, Full Stack Development) - May 2027](https://roleweek.com/job/co-op-or-intern-technical-consulting-data-engineering-bdo-toronto-1edf5feb/?utm_source=github&utm_medium=tech2027) · [Apply](https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558/apply) | Toronto, Oakville +4 | CA$51K–CA$78K/yr |  | Dec 23 |
-| Ontario Power Generation | [Summer 2027 - Co-Op - Computer Science & IT - Durham Region](https://roleweek.com/job/summer-2027-co-op-computer-science-and-it-durham-region-ontario-power-generation-toronto-95775c2d/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.opg.com/job/Oshawa-Summer-2027-Co-Op-Computer-Science-&-IT-Durham-Region-ON-L1H-8W8/609182717/) | Oshawa, ON | CA$33.60–CA$44.77/hr | Needs clearance | Dec 22 |
 | Voith | [Software Development & Digital Transformation Intern/Student](https://roleweek.com/job/software-development-and-digital-transformation-intern-voith-elsewhere-0c439936/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.voith.com/job/Hawkesbury%2C-Ontario-%28CA%29-Software-Development-&-Digital-Transformation-InternStudent-ON/1468359133/) | Hawkesbury, ON |  |  | Dec 22 |
 | Encepta | [Data Architecture Co-op](https://roleweek.com/job/data-architecture-co-op-encepta-vancouver-5a1f8e83/?utm_source=github&utm_medium=tech2027) · [Apply](https://encepta.bamboohr.com/careers/190) | Burnaby, BC | CA$22–CA$28/hr |  | Dec 22 |
 | Marsdd | [Intern, IT & Software Engineering - Summer 2027](https://roleweek.com/job/intern-it-and-software-engineering-summer-2027-marsdd-toronto-1190dd4d/?utm_source=github&utm_medium=tech2027) · [Apply](https://marsdd.bamboohr.com/careers/138) | Toronto, ON | CA$42K–CA$51K/yr |  | Dec 22 |
 | Encepta | [Software Developer Co-op](https://roleweek.com/job/software-developer-co-op-encepta-vancouver-8e667d5a/?utm_source=github&utm_medium=tech2027) · [Apply](https://encepta.bamboohr.com/careers/189) | Burnaby, BC | CA$22–CA$28/hr |  | Dec 22 |
-| Ontario Power Generation | [Summer 2027 - Co-Op - Telecommunications & Network Engineering - Durham Region](https://roleweek.com/job/summer-2027-co-op-telecommunications-and-network-ontario-power-generation-toronto-fb367b9b/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.opg.com/job/Oshawa-Summer-2027-Co-Op-Telecommunications-&-Network-Engineering-Durham-Region-ON-L1H-8W8/609183417/) | Oshawa, ON | CA$33.60–CA$44.77/hr | Needs clearance | Dec 22 |
 | Semtech | [Salesforce QA & Data Analyst Co-Op](https://roleweek.com/job/salesforce-qa-and-data-analyst-co-op-semtech-toronto-a71718fe/?utm_source=github&utm_medium=tech2027) · [Apply](https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/CAN---Burlington-ON/Salesforce-QA---Data-Analyst-Co-Op_REQ3767/apply) | Burlington, ON | CA$26–CA$28.50/hr |  | Dec 22 |
 | Talent Management Solution | [AI Software Engineering Intern](https://roleweek.com/job/ai-software-engineering-intern-talent-management-solution-toronto-cbc4c4d1/?utm_source=github&utm_medium=tech2027) · [Apply](https://talentmanagementsolution.wd3.myworkdayjobs.com/CORA_Group/job/Canada---Markham---Ontario/AI-Software-Engineering-Intern_R55999/apply) | Markham, ON |  |  | Dec 21 |
 | Jonas Software | [AI Software Engineering Intern](https://roleweek.com/job/ai-software-engineering-intern-jonas-software-toronto-68dde77b/?utm_source=github&utm_medium=tech2027) · [Apply](https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareCanada/job/Canada---Markham---Ontario/AI-Software-Engineering-Intern_R55999-1/apply) | Markham, ON |  |  | Dec 21 |
@@ -869,7 +863,7 @@ Kept by [RoleWeek](https://roleweek.com/?utm_source=github&utm_medium=tech2027),
 
 **Report a wrong row:** [open an issue](https://github.com/DPWonder/Summer-2027-Tech-Internships-and-New-Grad-Jobs/issues/new) with the company and the role: closed, wrong pay, wrong place, not a tech job.
 
-**Open data:** [tech-internships-and-new-grad-jobs-2027.csv](tech-internships-and-new-grad-jobs-2027.csv) holds all 1,282 rows of both pages, free to reuse with a link to RoleWeek. The postings themselves belong to the employers.
+**Open data:** [tech-internships-and-new-grad-jobs-2027.csv](tech-internships-and-new-grad-jobs-2027.csv) holds all 1,276 rows of both pages, free to reuse with a link to RoleWeek. The postings themselves belong to the employers.
 
 **Visa:** the column gives what the posting itself says. RoleWeek does not decide who qualifies, and this is not legal advice.
 

@@ -1,20 +1,20 @@
 # New Grad and Entry-Level Tech Jobs in the US and Canada
 
-**593 new grad and entry-level tech jobs are open now in the US and Canada**: software engineering (SWE), data science, machine learning and AI, cybersecurity, IT, and embedded systems. The 689 internships are on [the first page](README.md).
+**591 new grad and entry-level tech jobs are open now in the US and Canada**: software engineering (SWE), data science, machine learning and AI, cybersecurity, IT, and embedded systems. The 685 internships are on [the first page](README.md).
 
-**What each row tells you:** the pay when the employer prints it (417 of the 593 jobs) and what the posting says about visas (179 say something). **Only open roles:** one the employer takes down is usually gone from here by the next morning, and 581 of the 593 were seen open on the employer's own site in the 24 hours before this update.
+**What each row tells you:** the pay when the employer prints it (415 of the 591 jobs) and what the posting says about visas (178 say something). **Only open roles:** one the employer takes down is usually gone from here by the next morning, and 579 of the 591 were seen open on the employer's own site in the 24 hours before this update.
 
 [Internships](README.md) · **New grad and entry-level jobs: this page** · [Open data (CSV)](tech-internships-and-new-grad-jobs-2027.csv)
 
 Updated Dec 27, 2026.
 
-- [New this week](#new-this-week): 106
+- [New this week](#new-this-week): 105
 - [New grad and early career jobs](#new-grad-and-early-career-jobs): 54
-- [Entry-level software engineering jobs](#entry-level-software-engineering-jobs): 263
+- [Entry-level software engineering jobs](#entry-level-software-engineering-jobs): 262
 - [Entry-level data science and data engineering jobs](#entry-level-data-science-and-data-engineering-jobs): 51
 - [Entry-level machine learning and AI jobs](#entry-level-machine-learning-and-ai-jobs): 44
 - [Entry-level cybersecurity jobs](#entry-level-cybersecurity-jobs): 58
-- [Entry-level IT and infrastructure jobs](#entry-level-it-and-infrastructure-jobs): 82
+- [Entry-level IT and infrastructure jobs](#entry-level-it-and-infrastructure-jobs): 81
 - [Entry-level embedded and firmware jobs](#entry-level-embedded-and-firmware-jobs): 12
 - [New grad and entry-level jobs in Canada](#new-grad-and-entry-level-jobs-in-canada): 29
 
@@ -26,7 +26,7 @@ Updated Dec 27, 2026.
 
 ## New this week
 
-106 jobs posted in the last 7 days, newest first. They are in the lists by field below too.
+105 jobs posted in the last 7 days, newest first. They are in the lists by field below too.
 
 | Company | Role | Location | Pay | Visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -104,7 +104,6 @@ Updated Dec 27, 2026.
 | Doosan | [End User Computing Analyst I](https://roleweek.com/job/end-user-computing-analyst-i-doosan-elsewhere-267a0725/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.doosan.com/bobcat/job/West-Fargo-End-User-Computing-Analyst-I-MN-58078/1460643300/) | West Fargo, Gwinner |  |  | Dec 22 |
 | SpaceX | [Machine Learning Engineer, Recommendation Systems](https://roleweek.com/job/machine-learning-engineer-recommendation-systems-spacex-san-francisco-bay-area-69209262/?utm_source=github&utm_medium=tech2027) · [Apply](https://boards.greenhouse.io/spacex/jobs/8975375002?gh_jid=8975375002#application-form) | Palo Alto, CA | $140K–$225K/yr |  | Dec 22 |
 | BNBI | [HPC Systems Administrator I (#1929)](https://roleweek.com/job/hpc-systems-administrator-i-sharp-1929-bnbi-washington-dc-b2f099c7/?utm_source=github&utm_medium=tech2027) · [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2dbb865a-891f-4cfd-b874-312bc74233dd&ccId=9200711706754_3&jobId=944623&lang=en_US) | Fort Detrick, MD | $64.5K–$106.6K/yr | US citizens only | Dec 22 |
-| CNYHHN | [Information Technology Coordinator](https://roleweek.com/job/information-technology-coordinator-cnyhhn-elsewhere-a48e35f3/?utm_source=github&utm_medium=tech2027) · [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Apply/4750453) | Utica, NY | $24–$26/hr |  | Dec 22 |
 | Charter | [Junior Network Analyst](https://roleweek.com/job/junior-data-analyst-it-infrastructure-charter-elsewhere-b73d36ca/?utm_source=github&utm_medium=tech2027) · [Apply](https://charter.bamboohr.com/careers/241) | Victoria, BC |  |  | Dec 22 |
 | E Tech Group | [Support System Administrator](https://roleweek.com/job/support-system-administrator-e-tech-group-elsewhere-0a61a839/?utm_source=github&utm_medium=tech2027) · [Apply](https://etechgroup.com/careers-list?gh_jid=6304122004) | Devens, MA |  |  | Dec 22 |
 | January | [Software Engineer](https://roleweek.com/job/software-engineer-january-new-york-c706b197/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.ashbyhq.com/january/bcd14f2d-c954-48ef-9df8-411a4b794e9f/application?utm_source=roleweek&utm_medium=job_board) | New York | $151K–$170K/yr |  | Dec 21 |
@@ -200,7 +199,7 @@ Updated Dec 27, 2026.
 
 ## Entry-level software engineering jobs
 
-263 open. Newest first. Roles in Canada are in their own list.
+262 open. Newest first. Roles in Canada are in their own list.
 
 | Company | Role | Location | Pay | Visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -466,7 +465,6 @@ Updated Dec 27, 2026.
 | Koddi | [Associate Platform Engineer](https://roleweek.com/job/associate-platform-engineer-koddi-dallas-fort-worth-d12dbcb0/?utm_source=github&utm_medium=tech2027) · [Apply](https://job-boards.greenhouse.io/koddi/jobs/8944760002#application-form) | Fort Worth, TX |  |  | Nov 23 |
 | webAI | [Jr Software Developer](https://roleweek.com/job/jr-software-developer-webai-austin-9ec826ec/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.ashbyhq.com/webAI/571ff25a-c3ad-44f5-8f35-f4a7944899df/application?utm_source=roleweek&utm_medium=job_board) | Austin, TX |  |  | Nov 23 |
 | Jonas Software | [Jr. DevOps Engineer](https://roleweek.com/job/jr-devops-engineer-jonas-software-remote-dc04bbd3/?utm_source=github&utm_medium=tech2027) · [Apply](https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareUSA/job/Remote---USA/Jr-DevOps-Engineer_R55595/apply) | US (remote) |  |  | Nov 23 |
-| SAIC | [Software Engineer Associate](https://roleweek.com/job/software-engineer-associate-saic-elsewhere-cd2b8515/?utm_source=github&utm_medium=tech2027) · [Apply](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619386?utm_medium=jobboard&utm_source=RoleWeek) | Pensacola, FL | $60K–$63K/yr | Needs clearance | Nov 20 |
 
 ## Entry-level data science and data engineering jobs
 
@@ -644,7 +642,7 @@ Updated Dec 27, 2026.
 
 ## Entry-level IT and infrastructure jobs
 
-82 open. Newest first. Roles in Canada are in their own list.
+81 open. Newest first. Roles in Canada are in their own list.
 
 | Company | Role | Location | Pay | Visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -660,7 +658,6 @@ Updated Dec 27, 2026.
 | MSK | [Application Analyst I - Epic Ambulatory](https://roleweek.com/job/application-analyst-i-epic-ambulatory-msk-new-york-eda24dd5/?utm_source=github&utm_medium=tech2027) · [Apply](https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Application-Analyst-I---Epic-Ambulatory-_105250/apply) | New York, NY | $102.8K–$164.5K/yr |  | Dec 22 |
 | Doosan | [End User Computing Analyst I](https://roleweek.com/job/end-user-computing-analyst-i-doosan-elsewhere-267a0725/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.doosan.com/bobcat/job/West-Fargo-End-User-Computing-Analyst-I-MN-58078/1460643300/) | West Fargo, Gwinner |  |  | Dec 22 |
 | BNBI | [HPC Systems Administrator I (#1929)](https://roleweek.com/job/hpc-systems-administrator-i-sharp-1929-bnbi-washington-dc-b2f099c7/?utm_source=github&utm_medium=tech2027) · [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2dbb865a-891f-4cfd-b874-312bc74233dd&ccId=9200711706754_3&jobId=944623&lang=en_US) | Fort Detrick, MD | $64.5K–$106.6K/yr | US citizens only | Dec 22 |
-| CNYHHN | [Information Technology Coordinator](https://roleweek.com/job/information-technology-coordinator-cnyhhn-elsewhere-a48e35f3/?utm_source=github&utm_medium=tech2027) · [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Apply/4750453) | Utica, NY | $24–$26/hr |  | Dec 22 |
 | E Tech Group | [Support System Administrator](https://roleweek.com/job/support-system-administrator-e-tech-group-elsewhere-0a61a839/?utm_source=github&utm_medium=tech2027) · [Apply](https://etechgroup.com/careers-list?gh_jid=6304122004) | Devens, MA |  |  | Dec 22 |
 | Prisma Health | [Network Engineer Associate, FT, Days](https://roleweek.com/job/network-engineer-associate-ft-days-prisma-health-elsewhere-68fcb767/?utm_source=github&utm_medium=tech2027) · [Apply](https://prismahealth.wd5.myworkdayjobs.com/prismahealthcorporate/job/Greenville-SC/Network-Engineer-Associate--FT--Days_R1150832/apply) | Greenville, SC |  |  | Dec 21 |
 | First Rate | [System Administrator I](https://roleweek.com/job/system-administrator-i-first-rate-dallas-fort-worth-2ae49cc3/?utm_source=github&utm_medium=tech2027) · [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Apply/4745073) | Arlington, TX |  |  | Dec 21 |
@@ -792,7 +789,7 @@ Kept by [RoleWeek](https://roleweek.com/?utm_source=github&utm_medium=tech2027),
 
 **Report a wrong row:** [open an issue](https://github.com/DPWonder/Summer-2027-Tech-Internships-and-New-Grad-Jobs/issues/new) with the company and the role: closed, wrong pay, wrong place, not a tech job.
 
-**Open data:** [tech-internships-and-new-grad-jobs-2027.csv](tech-internships-and-new-grad-jobs-2027.csv) holds all 1,282 rows of both pages, free to reuse with a link to RoleWeek. The postings themselves belong to the employers.
+**Open data:** [tech-internships-and-new-grad-jobs-2027.csv](tech-internships-and-new-grad-jobs-2027.csv) holds all 1,276 rows of both pages, free to reuse with a link to RoleWeek. The postings themselves belong to the employers.
 
 **Visa:** the column gives what the posting itself says. RoleWeek does not decide who qualifies, and this is not legal advice.
 
