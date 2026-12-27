@@ -1,21 +1,21 @@
 # New Grad and Entry-Level Tech Jobs in the US and Canada
 
-**606 new grad and entry-level tech jobs are open now in the US and Canada**: software engineering (SWE), data science, machine learning and AI, cybersecurity, IT, and embedded systems. The 705 internships are on [the first page](README.md).
+**593 new grad and entry-level tech jobs are open now in the US and Canada**: software engineering (SWE), data science, machine learning and AI, cybersecurity, IT, and embedded systems. The 689 internships are on [the first page](README.md).
 
-**What each row tells you:** the pay when the employer prints it (424 of the 606 jobs) and what the posting says about visas (186 say something). **Only open roles:** one the employer takes down is usually gone from here by the next morning, and 601 of the 606 were seen open on the employer's own site in the 24 hours before this update.
+**What each row tells you:** the pay when the employer prints it (417 of the 593 jobs) and what the posting says about visas (179 say something). **Only open roles:** one the employer takes down is usually gone from here by the next morning, and 581 of the 593 were seen open on the employer's own site in the 24 hours before this update.
 
 [Internships](README.md) · **New grad and entry-level jobs: this page** · [Open data (CSV)](tech-internships-and-new-grad-jobs-2027.csv)
 
-Updated Dec 26, 2026.
+Updated Dec 27, 2026.
 
-- [New this week](#new-this-week): 108
+- [New this week](#new-this-week): 106
 - [New grad and early career jobs](#new-grad-and-early-career-jobs): 54
-- [Entry-level software engineering jobs](#entry-level-software-engineering-jobs): 270
+- [Entry-level software engineering jobs](#entry-level-software-engineering-jobs): 263
 - [Entry-level data science and data engineering jobs](#entry-level-data-science-and-data-engineering-jobs): 51
-- [Entry-level machine learning and AI jobs](#entry-level-machine-learning-and-ai-jobs): 45
-- [Entry-level cybersecurity jobs](#entry-level-cybersecurity-jobs): 62
+- [Entry-level machine learning and AI jobs](#entry-level-machine-learning-and-ai-jobs): 44
+- [Entry-level cybersecurity jobs](#entry-level-cybersecurity-jobs): 58
 - [Entry-level IT and infrastructure jobs](#entry-level-it-and-infrastructure-jobs): 82
-- [Entry-level embedded and firmware jobs](#entry-level-embedded-and-firmware-jobs): 13
+- [Entry-level embedded and firmware jobs](#entry-level-embedded-and-firmware-jobs): 12
 - [New grad and entry-level jobs in Canada](#new-grad-and-entry-level-jobs-in-canada): 29
 
 **New-grad software jobs, on one page:** [what each ad says about pay, degree, graduation year, visa and years of experience](https://roleweek.com/entry-level/new-grad/open-now/?utm_source=github&utm_medium=tech2027).
@@ -26,7 +26,7 @@ Updated Dec 26, 2026.
 
 ## New this week
 
-108 jobs posted in the last 7 days, newest first. They are in the lists by field below too.
+106 jobs posted in the last 7 days, newest first. They are in the lists by field below too.
 
 | Company | Role | Location | Pay | Visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -68,6 +68,7 @@ Updated Dec 26, 2026.
 | Perforce | [Associate IT Support Engineer](https://roleweek.com/job/associate-it-support-engineer-perforce-minneapolis-1af7392c/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.lever.co/perforce/bd3dc706-9e6f-4d7d-985d-814db4e01cd0/apply?lever-origin=applied&lever-source%5B%5D=RoleWeek) | Minneapolis, MN | $51.2K–$60K/yr |  | Dec 23 |
 | Abrigo | [Cybersecurity Analyst](https://roleweek.com/job/cybersecurity-analyst-abrigo-raleigh-durham-d12884c8/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.jobvite.com/bankerstoolbox/job/os0gBfw3/apply?__jvst=Job%20Board&__jvsd=RoleWeek) | Raleigh, NC |  |  | Dec 23 |
 | Charles Lea | [Information Technology Specialist](https://roleweek.com/job/information-technology-specialist-charles-lea-elsewhere-36098179/?utm_source=github&utm_medium=tech2027) · [Apply](https://charleslea.bamboohr.com/careers/601) | Spartanburg, SC |  |  | Dec 23 |
+| Save-On-Foods | [Junior Forensic Analyst](https://roleweek.com/job/junior-forensic-analyst-save-on-foods-vancouver-07e26102/?utm_source=github&utm_medium=tech2027) · [Apply](https://pfg.wd3.myworkdayjobs.com/PFGCareers/job/Langley-Office---Langley-BC/Junior-Forensic-Analyst_R-00042442-1/apply) | Langley, BC | CA$67.6K–CA$84.5K/yr |  | Dec 23 |
 | Brooklyn Defender Services | [Salesforce Administrator, Legal Operations Unit](https://roleweek.com/job/salesforce-administrator-legal-operations-unit-brooklyn-defender-services-new-york-a33d6d53/?utm_source=github&utm_medium=tech2027) · [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6eee909a-799e-42a2-971e-30ee0eca1d61&ccId=19000101_000001&jobId=597953&lang=en_US) | Brooklyn, NY | $80K–$95K/yr |  | Dec 23 |
 | Legato Security | [Security Operations Center (SOC) Analyst, L1](https://roleweek.com/job/security-operations-center-soc-analyst-l1-legato-security-salt-lake-city-3334b068/?utm_source=github&utm_medium=tech2027) · [Apply](https://job-boards.greenhouse.io/legatosecurity/jobs/5517313008#application-form) | Salt Lake City, UT |  |  | Dec 23 |
 | Motorola Solutions | [Site Reliability Engineer](https://roleweek.com/job/site-reliability-engineer-motorola-solutions-chicago-d4570482/?utm_source=github&utm_medium=tech2027) · [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Site-Reliability-Engineer_R70510/apply) | Chicago, IL | $105K–$115K/yr | US citizens only | Dec 22 |
@@ -76,8 +77,8 @@ Updated Dec 26, 2026.
 | Unisys | [Monitoring and observability - US region - Software Engineer](https://roleweek.com/job/monitoring-and-observability-us-region-software-engineer-unisys-remote-96fb7afa/?utm_source=github&utm_medium=tech2027) · [Apply](https://unisys.wd5.myworkdayjobs.com/External/job/Remote-PA-United-States-of-America/Monitoring-and-observability---US-region---Software-Engineer_REQ577688-1/apply) | US state: PA (remote) |  |  | Dec 22 |
 | Tapestry | [2027 AI PhD Resident, Research Scientist](https://roleweek.com/job/2027-ai-phd-resident-research-scientist-tapestry-san-francisco-bay-area-8a824ff1/?utm_source=github&utm_medium=tech2027) · [Apply](https://job-boards.greenhouse.io/tapestryenergy/jobs/8994309002#application-form) | Mountain View, CA | $98K–$141K/yr |  | Dec 22 |
 | Zendrop | [AI-First Fullstack Developer, Early Career](https://roleweek.com/job/ai-first-fullstack-developer-early-career-zendrop-elsewhere-6478db13/?utm_source=github&utm_medium=tech2027) · [Apply](https://zendrop.bamboohr.com/careers/53) | West Palm Beach, FL |  | No sponsorship | Dec 22 |
-| PTC | [Associate Cloud Operations and Quality Engineer](https://roleweek.com/job/associate-cloud-operations-and-quality-engineer-ptc-boston-09671ae2/?utm_source=github&utm_medium=tech2027) · [Apply](https://ptc.wd1.myworkdayjobs.com/PTC/job/Remote-USA/Associate-Quality-Assurance-Engineer_JR113380/apply) | Boston, Shoreview (remote) | $55K–$65K/yr | No sponsorship | Dec 22 |
 | Amentum | [Junior C or C++ Developer](https://roleweek.com/job/junior-c-or-c-plus-plus-developer-amentum-washington-dc-8e5a9c68/?utm_source=github&utm_medium=tech2027) · [Apply](https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-VA-Dahlgren/Junior-C-or-C---Developer_R0179112/apply) | Dahlgren, VA | $80K–$100K/yr | Needs clearance | Dec 22 |
+| PTC | [Associate Cloud Operations and Quality Engineer](https://roleweek.com/job/associate-cloud-operations-and-quality-engineer-ptc-boston-09671ae2/?utm_source=github&utm_medium=tech2027) · [Apply](https://ptc.wd1.myworkdayjobs.com/PTC/job/Remote-USA/Associate-Quality-Assurance-Engineer_JR113380/apply) | Boston, Shoreview (remote) | $55K–$65K/yr | No sponsorship | Dec 22 |
 | The Hartford | [Associate Data Engineer - Tech Catalyst Program (All Locations)](https://roleweek.com/job/associate-data-engineer-tech-catalyst-program-all-locations-the-hartford-chicago-ea5ce0bc/?utm_source=github&utm_medium=tech2027) · [Apply](https://thehartford.wd5.myworkdayjobs.com/Careers_Restricted/job/Hartford-CT/Associate-Data-Engineer---Tech-Catalyst-Program--All-Locations-_R2627076/apply) | Chicago, Charlotte +2 | $74K–$111K/yr | No sponsorship | Dec 22 |
 | Qualcomm | [Associate Data Scientist\_Supply Chain Analytics & AI](https://roleweek.com/job/associate-data-scientist-supply-chain-analytics-and-ai-qualcomm-san-diego-2da886e2/?utm_source=github&utm_medium=tech2027) · [Apply](https://qualcomm.eightfold.ai/careers/job/446722813261?domain=qualcomm.com) | San Diego, CA | $35.35–$53.05/hr |  | Dec 22 |
 | Top Hat | [Associate Security Engineer](https://roleweek.com/job/associate-security-engineer-top-hat-remote-26a05764/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.ashbyhq.com/top-hat/1b8f1f0f-7361-4183-a30e-282f82b5b599/application?utm_source=roleweek&utm_medium=job_board) | Canada (remote) |  |  | Dec 22 |
@@ -135,9 +136,6 @@ Updated Dec 26, 2026.
 | First Rate | [System Administrator I](https://roleweek.com/job/system-administrator-i-first-rate-dallas-fort-worth-2ae49cc3/?utm_source=github&utm_medium=tech2027) · [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Apply/4745073) | Arlington, TX |  |  | Dec 21 |
 | NVIDIA | [System Software Engineer - New College Grad 2027](https://roleweek.com/job/system-software-engineer-new-college-grad-2027-nvidia-san-francisco-bay-area-66cdfd6d/?utm_source=github&utm_medium=tech2027) · [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer---New-College-Grad-2027_JR2031573/apply) | Santa Clara, CA | $108.8K–$214.5K/yr |  | Dec 21 |
 | Actively AI | [Applied Research Engineer, Recent Grad](https://roleweek.com/job/applied-research-engineer-recent-grad-actively-ai-new-york-021c7fcb/?utm_source=github&utm_medium=tech2027) · [Apply](http://www.actively.ai/careers?gh_jid=5516477008) | New York |  |  | Dec 20 |
-| Johnson Controls | [Associate IT Operations Engineer](https://roleweek.com/job/associate-it-operations-engineer-johnson-controls-toronto-7112e239/?utm_source=github&utm_medium=tech2027) · [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Vaughan-Ontario-Canada/Associate-IT-Operations-Engineer_WD30287220-1/apply) | Vaughan, ON | CA$26–CA$31/hr |  | Dec 20 |
-| Montage Health | [Systems Administrator I - Hybrid (Onsite & Remote)](https://roleweek.com/job/systems-administrator-i-hybrid-onsite-and-remote-montage-health-elsewhere-6bf06ebd/?utm_source=github&utm_medium=tech2027) · [Apply](https://montagehealth.wd5.myworkdayjobs.com/Montage_Health/job/Monterey-CA/Systems-Administrator-I---Hybrid--Onsite---Remote-_2026-1004/apply) | Monterey, CA | $52.32–$69.99/hr |  | Dec 20 |
-| GDIT | [Software Applications Developer (Palantir)](https://roleweek.com/job/software-applications-developer-palantir-gdit-washington-dc-f6b9dadf/?utm_source=github&utm_medium=tech2027) · [Apply](https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-VA-Falls-Church/Software-Applications-Developer--Palantir-_RQ234253-1/apply) | Falls Church, VA | $108.4K–$146.7K/yr | US citizens only | Dec 19 |
 
 ## New grad and early career jobs
 
@@ -202,7 +200,7 @@ Updated Dec 26, 2026.
 
 ## Entry-level software engineering jobs
 
-270 open. Newest first. Roles in Canada are in their own list.
+263 open. Newest first. Roles in Canada are in their own list.
 
 | Company | Role | Location | Pay | Visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -226,8 +224,8 @@ Updated Dec 26, 2026.
 | Motorola Solutions | [Site Reliability Engineer](https://roleweek.com/job/site-reliability-engineer-motorola-solutions-chicago-d4570482/?utm_source=github&utm_medium=tech2027) · [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Site-Reliability-Engineer_R70510/apply) | Chicago, IL | $105K–$115K/yr | US citizens only | Dec 22 |
 | Amazon | [Quality Assurance Engineer I, Global Logistics Tech, Quality Assurance](https://roleweek.com/job/quality-assurance-engineer-i-global-logistics-tech-quality-amazon-seattle-fb04e5bf/?utm_source=github&utm_medium=tech2027) · [Apply](https://www.amazon.jobs/en/jobs/10635771/quality-assurance-engineer-i-global-logistics-tech-quality-assurance) | Bellevue, WA | $84.1K–$147.2K/yr |  | Dec 22 |
 | Unisys | [Monitoring and observability - US region - Software Engineer](https://roleweek.com/job/monitoring-and-observability-us-region-software-engineer-unisys-remote-96fb7afa/?utm_source=github&utm_medium=tech2027) · [Apply](https://unisys.wd5.myworkdayjobs.com/External/job/Remote-PA-United-States-of-America/Monitoring-and-observability---US-region---Software-Engineer_REQ577688-1/apply) | US state: PA (remote) |  |  | Dec 22 |
-| PTC | [Associate Cloud Operations and Quality Engineer](https://roleweek.com/job/associate-cloud-operations-and-quality-engineer-ptc-boston-09671ae2/?utm_source=github&utm_medium=tech2027) · [Apply](https://ptc.wd1.myworkdayjobs.com/PTC/job/Remote-USA/Associate-Quality-Assurance-Engineer_JR113380/apply) | Boston, Shoreview (remote) | $55K–$65K/yr | No sponsorship | Dec 22 |
 | Amentum | [Junior C or C++ Developer](https://roleweek.com/job/junior-c-or-c-plus-plus-developer-amentum-washington-dc-8e5a9c68/?utm_source=github&utm_medium=tech2027) · [Apply](https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-VA-Dahlgren/Junior-C-or-C---Developer_R0179112/apply) | Dahlgren, VA | $80K–$100K/yr | Needs clearance | Dec 22 |
+| PTC | [Associate Cloud Operations and Quality Engineer](https://roleweek.com/job/associate-cloud-operations-and-quality-engineer-ptc-boston-09671ae2/?utm_source=github&utm_medium=tech2027) · [Apply](https://ptc.wd1.myworkdayjobs.com/PTC/job/Remote-USA/Associate-Quality-Assurance-Engineer_JR113380/apply) | Boston, Shoreview (remote) | $55K–$65K/yr | No sponsorship | Dec 22 |
 | Dow | [Associate Software Engineer](https://roleweek.com/job/associate-software-engineer-dow-houston-c80b589c/?utm_source=github&utm_medium=tech2027) · [Apply](https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Midland-MI-USA/Associate-Software-Engineer_R2069479/apply) | Houston, Midland |  | No sponsorship | Dec 22 |
 | MWResource | [EMS Application Developer (Gridgeo & RTOC)](https://roleweek.com/job/ems-application-developer-gridgeo-and-rtoc-mwresource-remote-b21a20b3/?utm_source=github&utm_medium=tech2027) · [Apply](https://apply.workable.com/j/B6DC8524F0/apply?utm_source=RoleWeek&utm_medium=job_board) | US (remote) |  |  | Dec 22 |
 | Georgetown | [Front End Developer, Tech and Society - Georgetown University](https://roleweek.com/job/front-end-developer-tech-and-society-georgetown-university-georgetown-washington-dc-caebc88e/?utm_source=github&utm_medium=tech2027) · [Apply](https://georgetown.wd1.myworkdayjobs.com/Georgetown_Admin_Careers/job/Washington-DC/Front-End-Developer--Tech-and-Society---Georgetown-University_JR28585/apply) | Washington, DC | $54.6K–$100.5K/yr |  | Dec 22 |
@@ -274,7 +272,6 @@ Updated Dec 26, 2026.
 | Flpoly | [System Engineer I](https://roleweek.com/job/system-engineer-i-flpoly-elsewhere-39c2727e/?utm_source=github&utm_medium=tech2027) · [Apply](https://flpoly.wd1.myworkdayjobs.com/External-Staff/job/JD-Alexander-Florida-Polytechnic-Main-Campus/System-Engineer-I_R3374/apply) | JD Alexander Florida Polytechnic Main | $68K–$72K/yr |  | Dec 17 |
 | Rocket Lab | [HITL Engineer I: Development and Test](https://roleweek.com/job/hitl-engineer-i-development-and-test-rocket-lab-los-angeles-c6141e6d/?utm_source=github&utm_medium=tech2027) · [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8237488003#application-form) | Long Beach, CA | $82.4K–$113.3K/yr | US citizens only | Dec 17 |
 | PayIt | [Associate Cloud Engineer](https://roleweek.com/job/associate-cloud-engineer-payit-remote-d59b724a/?utm_source=github&utm_medium=tech2027) · [Apply](https://payitgov.com/careers-list?gh_jid=8238209003) | Remote | $60K–$80K/yr | No sponsorship | Dec 17 |
-| Sherwin-Williams | [Associate Full Stack Application Developer - Industrial Automation](https://roleweek.com/job/associate-full-stack-application-developer-industrial-sherwin-williams-elsewhere-aea57c1b/?utm_source=github&utm_medium=tech2027) · [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631559?utm_medium=jobboard&utm_source=RoleWeek) | Cleveland, OH | $82.6K–$104.1K/yr | No sponsorship | Dec 17 |
 | Northrop Grumman | [Associate Simulation Software Engineer / Simulation Software Engineer](https://roleweek.com/job/associate-simulation-software-engineer-simulation-software-northrop-grumman-elsewhere-5c4edca7/?utm_source=github&utm_medium=tech2027) · [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/Associate-Simulation-Software-Engineer---Simulation-Software-Engineer_R10238808/apply) | Melbourne, Oklahoma City | $62.3K–$118.9K/yr | Needs clearance | Dec 17 |
 | World Class Industries | [Associate Software Developer](https://roleweek.com/job/associate-software-developer-world-class-industries-elsewhere-d7c7452d/?utm_source=github&utm_medium=tech2027) · [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Apply/4740646) | Hiawatha, IA |  |  | Dec 17 |
 | Boeing | [Associate Software Engineer](https://roleweek.com/job/associate-software-engineer-boeing-huntsville-db11305d/?utm_source=github&utm_medium=tech2027) · [Apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Huntsville-AL/Associate-Software-Engineer_JR2026527390/apply) | Huntsville, AL | $99.5K–$134.6K/yr | No sponsorship | Dec 17 |
@@ -470,12 +467,6 @@ Updated Dec 26, 2026.
 | webAI | [Jr Software Developer](https://roleweek.com/job/jr-software-developer-webai-austin-9ec826ec/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.ashbyhq.com/webAI/571ff25a-c3ad-44f5-8f35-f4a7944899df/application?utm_source=roleweek&utm_medium=job_board) | Austin, TX |  |  | Nov 23 |
 | Jonas Software | [Jr. DevOps Engineer](https://roleweek.com/job/jr-devops-engineer-jonas-software-remote-dc04bbd3/?utm_source=github&utm_medium=tech2027) · [Apply](https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareUSA/job/Remote---USA/Jr-DevOps-Engineer_R55595/apply) | US (remote) |  |  | Nov 23 |
 | SAIC | [Software Engineer Associate](https://roleweek.com/job/software-engineer-associate-saic-elsewhere-cd2b8515/?utm_source=github&utm_medium=tech2027) · [Apply](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619386?utm_medium=jobboard&utm_source=RoleWeek) | Pensacola, FL | $60K–$63K/yr | Needs clearance | Nov 20 |
-| Parsons | [DevOps Engineer](https://roleweek.com/job/devops-engineer-parsons-washington-dc-8fe846a1/?utm_source=github&utm_medium=tech2027) · [Apply](https://parsons.wd5.myworkdayjobs.com/Search/job/US---VA-Chantilly/DevOps-Engineer_R188937/apply) | Chantilly, VA | $74.8K–$130.9K/yr | US citizens only | Nov 20 |
-| Generac | [Engineer I - Engine Code Engineer](https://roleweek.com/job/engineer-i-engine-code-engineer-generac-elsewhere-9e126505/?utm_source=github&utm_medium=tech2027) · [Apply](https://generac.wd5.myworkdayjobs.com/External/job/Waukesha-WI---USA/Engineer-I---Engine-Code-Engineer_JR18514/apply) | Waukesha, WI |  |  | Nov 20 |
-| MANTECH | [Quality Assurance Engineer, SLA Analyst](https://roleweek.com/job/quality-assurance-engineer-sla-analyst-mantech-washington-dc-c4b84e2f/?utm_source=github&utm_medium=tech2027) · [Apply](https://careers.mantech.com/en_US/careers/JobDetail/Quality-Assurance-Engineer-SLA-Analyst/67207) | Annapolis Junction, MD | $71.4K–$118.7K/yr |  | Nov 20 |
-| NiSource | [ServiceNow Engineer](https://roleweek.com/job/servicenow-engineer-nisource-columbus-6094764e/?utm_source=github&utm_medium=tech2027) · [Apply](https://nisource.wd1.myworkdayjobs.com/NiSource/job/Columbus-OH---Arena-District/ServiceNow-Engineer_R00944202/apply) | Columbus, OH | $82.2K–$123.2K/yr | No sponsorship | Nov 20 |
-| Accenture | [ServiceNow Jr. Developer (O&M)](https://roleweek.com/job/servicenow-jr-developer-o-and-m-accenture-washington-dc-c37caf3b/?utm_source=github&utm_medium=tech2027) · [Apply](https://boards.greenhouse.io/accenturefederalservices/jobs/4707684006?gh_jid=4707684006#application-form) | Herndon, VA | $70.5K–$136.7K/yr | No sponsorship | Nov 20 |
-| Olympus | [Software Implementation Engineer I](https://roleweek.com/job/software-implementation-engineer-i-olympus-elsewhere-72566fd8/?utm_source=github&utm_medium=tech2027) · [Apply](https://careers.olympusamerica.com/job/Seatlle-Software-Implementation-Engineer-I-WA-98101/1452721700/) | Seatlle, WA | $33.60–$46.38/hr |  | Nov 20 |
 
 ## Entry-level data science and data engineering jobs
 
@@ -501,6 +492,7 @@ Updated Dec 26, 2026.
 | Deloitte | [Data Scientist](https://roleweek.com/job/data-scientist-deloitte-washington-dc-d9e8a561/?utm_source=github&utm_medium=tech2027) · [Apply](https://apply.deloitte.com/en_US/careers/JobDetail/Data-Scientist/378702) | Rosslyn, VA | $102.5K–$170.9K/yr | No sponsorship | Dec 16 |
 | Burson | [Data Platform Engineer (Account Executive) - Burson](https://roleweek.com/job/data-platform-engineer-account-executive-burson-burson-new-york-86fd833e/?utm_source=github&utm_medium=tech2027) · [Apply](https://www.bursonglobal.com/careers/jobs?gh_jid=5511453008) | New York, Atlanta | $35K–$75K/yr |  | Dec 15 |
 | iCapital | [Analytics Engineer - Associate](https://roleweek.com/job/analytics-engineer-associate-icapital-salt-lake-city-0f7881b6/?utm_source=github&utm_medium=tech2027) · [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8983728002#application-form) | Salt Lake City, UT | $75K–$95K/yr |  | Dec 14 |
+| JPMorgan Chase | [Data Scientist](https://roleweek.com/job/data-scientist-jpmorgan-chase-new-york-f1f514e8/?utm_source=github&utm_medium=tech2027) · [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811313?utm_medium=jobboard&utm_source=RoleWeek) | Jersey City, NJ | $145K–$170K/yr |  | Dec 14 |
 | PayPal | [Data Scientist](https://roleweek.com/job/data-scientist-paypal-san-francisco-bay-area-d8b968f6/?utm_source=github&utm_medium=tech2027) · [Apply](https://paypal.wd1.myworkdayjobs.com/jobs/job/Chicago-Illinois-United-States-of-America/Data-Scientist_R0139775/apply) | 2 locations | $106K–$173.2K/yr |  | Dec 14 |
 | Robinhood | [Data Scientist Product, Corporate Strategy](https://roleweek.com/job/data-scientist-product-corporate-strategy-robinhood-san-francisco-bay-area-28b45dac/?utm_source=github&utm_medium=tech2027) · [Apply](https://boards.greenhouse.io/robinhood/jobs/8477149?t=gh_src=&gh_jid=8477149#application-form) | Menlo Park, CA | $79.3K–$91.2K/yr |  | Dec 14 |
 | Penn State | [Research Data Scientist](https://roleweek.com/job/research-data-scientist-penn-state-elsewhere-b5439cb2/?utm_source=github&utm_medium=tech2027) · [Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Research-Data-Scientist_REQ_0000084689-2/apply) | Penn State University Park | $65.5K–$95K/yr | No sponsorship | Dec 11 |
@@ -533,11 +525,10 @@ Updated Dec 26, 2026.
 | Cedars-Sinai | [Research Associate Data Scientist - Levy Lab - Digital Pathology](https://roleweek.com/job/research-associate-data-scientist-levy-lab-digital-pathology-cedars-sinai-los-angeles-9e5d418b/?utm_source=github&utm_medium=tech2027) · [Apply](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22166?utm_medium=jobboard&utm_source=RoleWeek) | Los Angeles, CA | $79.9K–$135.8K/yr |  | Nov 24 |
 | Resurgent | [Data Scientist I](https://roleweek.com/job/data-scientist-i-resurgent-elsewhere-40f28ed4/?utm_source=github&utm_medium=tech2027) · [Apply](https://resurgent.wd1.myworkdayjobs.com/Resurgent/job/SC---Greenville/Data-Scientist-I_R0001377/apply) | Greenville, SC |  |  | Nov 23 |
 | KPMG | [Specialist, Federal Data Engineer](https://roleweek.com/job/specialist-federal-data-engineer-kpmg-washington-dc-cd47a27d/?utm_source=github&utm_medium=tech2027) · [Apply](https://us-talentcommunity.kpmg.com/apply?jobId=140178) | McLean, VA |  | Needs clearance | Nov 20 |
-| HealthCheck360 | [Data Engineer I](https://roleweek.com/job/data-engineer-i-healthcheck360-elsewhere-432994ef/?utm_source=github&utm_medium=tech2027) · [Apply](https://job-boards.greenhouse.io/hc360/jobs/5490927008#application-form) | Dubuque, IA |  |  | Nov 20 |
 
 ## Entry-level machine learning and AI jobs
 
-45 open. Newest first. Roles in Canada are in their own list.
+44 open. Newest first. Roles in Canada are in their own list.
 
 | Company | Role | Location | Pay | Visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -585,11 +576,10 @@ Updated Dec 26, 2026.
 | Lockheed Martin | [A/AI Machine Learning Engineering - Full Time Telework](https://roleweek.com/job/a-ai-machine-learning-engineering-full-time-telework-lockheed-martin-washington-dc-77ddc1f5/?utm_source=github&utm_medium=tech2027) · [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478147104?domain=lockheedmartin.com) | Bethesda, MD (remote) |  |  | Nov 24 |
 | CACI | [AI/ML Engineer](https://roleweek.com/job/ai-ml-engineer-caci-denver-boulder-aa278242/?utm_source=github&utm_medium=tech2027) · [Apply](https://caci.eightfold.ai/careers/job/1443154728409?domain=caci.com) | Aurora, King of Prussia | $58K–$115.9K/yr | Needs clearance | Nov 23 |
 | SWJ TECHNOLOGY | [Junior AI Vision & Automation Engineer – Automotive Manufacturing](https://roleweek.com/job/junior-ai-vision-and-automation-engineer-automotive-swj-technology-elsewhere-61b61a6a/?utm_source=github&utm_medium=tech2027) · [Apply](https://swjtechnology.applytojob.com/apply/sdXb4mCfYl/Junior-AI-Vision-Automation-Engineer-Automotive-Manufacturing) | Vance, AL |  |  | Nov 21 |
-| Vertex Service Partners | [Junior AI Engineer](https://roleweek.com/job/junior-ai-engineer-vertex-service-partners-charlotte-593fbafe/?utm_source=github&utm_medium=tech2027) · [Apply](https://job-boards.greenhouse.io/vertexservicepartners/jobs/4517555009#application-form) | Charlotte, NC |  |  | Nov 20 |
 
 ## Entry-level cybersecurity jobs
 
-62 open. Newest first. Roles in Canada are in their own list.
+58 open. Newest first. Roles in Canada are in their own list.
 
 | Company | Role | Location | Pay | Visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -651,10 +641,6 @@ Updated Dec 26, 2026.
 | Nordstrom | [Identity Security Engineer 1](https://roleweek.com/job/identity-security-engineer-1-hybrid-nordstrom-seattle-6e3ea761/?utm_source=github&utm_medium=tech2027) · [Apply](https://nordstrom.wd501.myworkdayjobs.com/nordstrom_careers/job/Seattle-WA/Identity-Security-Engineer-1---HYBRID_R-900375/apply) | Seattle, WA | $104.5K–$162.5K/yr |  | Nov 23 |
 | CloudFit Software | [Service Engineer (DevSecOps) I](https://roleweek.com/job/service-engineer-devsecops-i-cloudfit-software-elsewhere-6140df7c/?utm_source=github&utm_medium=tech2027) · [Apply](https://cloudfitsoftware.applytojob.com/apply/hcfMPAEITQ/Service-Engineer-DevSecOps-I) | Lynchburg, VA | $47.1K–$88.6K/yr | US citizens only | Nov 21 |
 | STN | [Data Center - SOC Analyst L1](https://roleweek.com/job/data-center-soc-analyst-l1-stn-remote-a62eee05/?utm_source=github&utm_medium=tech2027) · [Apply](https://stnincorporated.applytojob.com/apply/36SDqQthC9/Data-Center-SOC-Analyst-L1) | Remote | $70K–$90K/yr | No sponsorship | Nov 20 |
-| Zotec Partners | [Security Platform Engineer I – Splunk, Analytics & Automation](https://roleweek.com/job/security-platform-engineer-i-splunk-analytics-and-automation-zotec-partners-elsewhere-f91ebbb2/?utm_source=github&utm_medium=tech2027) · [Apply](https://zotecpartners.applytojob.com/apply/NN8wbulQjf/Security-Platform-Engineer-I-Splunk-Analytics-Automation) | Carmel, IN |  |  | Nov 20 |
-| HII Technical Solutions | [Cybersecurity Assessment and Authorization (A&A) Specialist 1](https://roleweek.com/job/cybersecurity-assessment-and-authorization-a-and-a-hii-technical-solutions-elsewhere-7cd5235c/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.hii-tsd.com/job/Hanscom-AFB%2C-MA-Cybersecurity-Assessment-and-Authorization-%28A&A%29-Specialist-1-Mass/1452235600/) | Hanscom AFB, MA | $86.2K–$157K/yr | Needs clearance | Nov 20 |
-| Eaton | [Cybersecurity Engineer](https://roleweek.com/job/cybersecurity-engineer-eaton-pittsburgh-5e166a78/?utm_source=github&utm_medium=tech2027) · [Apply](https://eaton.eightfold.ai/careers/job/687240341504?domain=eaton.com) | Moon Township, PA | $80K–$118K/yr | No sponsorship | Nov 20 |
-| Xtreme Solutions Corporate | [SOC Analyst I](https://roleweek.com/job/soc-analyst-i-xtreme-solutions-corporate-atlanta-813612d8/?utm_source=github&utm_medium=tech2027) · [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Apply/4682524) | Atlanta, GA |  |  | Nov 20 |
 
 ## Entry-level IT and infrastructure jobs
 
@@ -735,6 +721,7 @@ Updated Dec 26, 2026.
 | Capitol View Transitional Care Center | [Application Analyst and Developer - Epic Cadence and Referrals](https://roleweek.com/job/application-analyst-and-developer-epic-cadence-and-referrals-capitol-view-transitional-care-center-minneapolis-9130d88f/?utm_source=github&utm_medium=tech2027) · [Apply](https://fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/125555?utm_medium=jobboard&utm_source=RoleWeek) | Bloomington, MN | $30.46–$69.10/hr |  | Nov 30 |
 | Sonepar | [UniVerse Database Administrator](https://roleweek.com/job/universe-database-administrator-sonepar-philadelphia-5cdfffca/?utm_source=github&utm_medium=tech2027) · [Apply](https://career.sonepar.com/job/Broomfield-UniVerse-Database-Administrator-CO-80023/1461940333/) | Broomfield, CO |  |  | Nov 30 |
 | Amazon | [IT Support Engineer I, OpsTech Solutions (OTS)](https://roleweek.com/job/it-support-engineer-i-opstech-solutions-ots-amazon-elsewhere-e070df73/?utm_source=github&utm_medium=tech2027) · [Apply](https://www.amazon.jobs/en/jobs/10615902/it-support-engineer-i-opstech-solutions-ots) | Castleton-on-Hudson, New York |  |  | Nov 27 |
+| St. Luke's Health System | [End-User Computing Specialist 1](https://roleweek.com/job/end-user-computing-specialist-1-st-luke-s-health-system-boise-69b97846/?utm_source=github&utm_medium=tech2027) · [Apply](https://careers.slhs.org/careersmarketplace/JobDetail/End-User-Computing-Specialist-1-Evergreen/160849?source=External+Career+Site) | Boise, ID |  |  | Nov 26 |
 | Repligen | [Associate Network Engineer](https://roleweek.com/job/associate-network-engineer-repligen-boston-cd742726/?utm_source=github&utm_medium=tech2027) · [Apply](https://repligen.wd108.myworkdayjobs.com/Repligen_Careers/job/Waltham-MA/Associate-Network-Engineer_R-994/apply) | Waltham, MA | $70K–$85K/yr |  | Nov 25 |
 | Goodwill of Central and Northern Arizona | [Systems Analyst - MS Dynamics 365 CRM](https://roleweek.com/job/systems-analyst-ms-dynamics-365-crm-goodwillaz-elsewhere-2ae7e847/?utm_source=github&utm_medium=tech2027) · [Apply](https://goodwillaz.wd1.myworkdayjobs.com/GoodwillAZ/job/Goodwill-Corporate-Office-25th-Ave--Peoria/Systems-Analyst--MS-Dynamics-365-CRM_R22590/apply) | Goodwill |  |  | Nov 24 |
 | Tetra Pak | [Future Talent - Junior IT Analyst](https://roleweek.com/job/future-talent-junior-it-analyst-tetra-pak-dallas-fort-worth-f2351340/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.tetrapak.com/job/Denton-Future-Talent-Junior-IT-Analyst-TX-76201/1459886133/) | Denton, TX |  | No sponsorship | Nov 24 |
@@ -743,11 +730,10 @@ Updated Dec 26, 2026.
 | McDermott | [Associate Telecom Engineer](https://roleweek.com/job/associate-telecom-engineer-mcdermott-houston-4f2bcdad/?utm_source=github&utm_medium=tech2027) · [Apply](https://edsv.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26005462?utm_medium=jobboard&utm_source=RoleWeek) | Houston, TX |  |  | Nov 23 |
 | Orlando Telephone Company | [Junior Systems Administrator](https://roleweek.com/job/junior-systems-administrator-orlando-telephone-company-elsewhere-b6ae6473/?utm_source=github&utm_medium=tech2027) · [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Apply/4685709) | Bonita Springs, FL |  |  | Nov 23 |
 | Delta Dental of Iowa | [Technology Infrastructure Administrator I](https://roleweek.com/job/technology-infrastructure-administrator-i-delta-dental-of-iowa-elsewhere-dbc95f83/?utm_source=github&utm_medium=tech2027) · [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Apply/4684421) | Johnston, IA |  | No sponsorship | Nov 21 |
-| Amazon | [IT Support Engineer I, OTS Support](https://roleweek.com/job/it-support-engineer-i-ots-support-amazon-elsewhere-1e68a26f/?utm_source=github&utm_medium=tech2027) · [Apply](https://www.amazon.jobs/en/jobs/10610704/it-support-engineer-i-ots-support) | Greenwood, IN |  |  | Nov 20 |
 
 ## Entry-level embedded and firmware jobs
 
-13 open. Newest first. Roles in Canada are in their own list.
+12 open. Newest first. Roles in Canada are in their own list.
 
 | Company | Role | Location | Pay | Visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -763,7 +749,6 @@ Updated Dec 26, 2026.
 | SpaceX | [Software Engineer, Linux Kernel](https://roleweek.com/job/software-engineer-linux-kernel-spacex-seattle-e02506b0/?utm_source=github&utm_medium=tech2027) · [Apply](https://boards.greenhouse.io/spacex/jobs/8966030002?gh_jid=8966030002#application-form) | Seattle, Palo Alto | $140K–$225K/yr |  | Nov 30 |
 | Mayo Clinic | [Embedded Analog Electrical Engineer - Limited Tenure](https://roleweek.com/job/embedded-analog-electrical-engineer-limited-tenure-mayo-clinic-elsewhere-3e379a9e/?utm_source=github&utm_medium=tech2027) · [Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/396397?utm_medium=jobboard&utm_source=RoleWeek) | Rochester, MN | $82.9K–$124.5K/yr | No sponsorship | Nov 25 |
 | Evertz Microsystems | [Embedded Software Engineer](https://roleweek.com/job/embedded-software-engineer-pittsburgh-evertz-microsystems-pittsburgh-4d3fe780/?utm_source=github&utm_medium=tech2027) · [Apply](https://evertz.applytojob.com/apply/wTfwS5pJdj/Embedded-Software-Engineer-Pittsburgh) | Pittsburgh, PA |  | US citizens only | Nov 23 |
-| Lattice | [Junior BMC Firmware Engineer](https://roleweek.com/job/junior-bmc-firmware-engineer-lattice-atlanta-8c43555d/?utm_source=github&utm_medium=tech2027) · [Apply](https://latticesemi.wd5.myworkdayjobs.com/latticesemiconductorscareers/job/Duluth-Georgia/Junior-BMC-Firmware-Engineer_R-103309/apply) | Duluth, GA |  | US citizens only | Nov 20 |
 
 ## New grad and entry-level jobs in Canada
 
@@ -774,6 +759,7 @@ Updated Dec 26, 2026.
 | Electronic Arts | [Software Engineer - EA SPORTS Academy](https://roleweek.com/job/software-engineer-ea-sports-academy-electronic-arts-vancouver-f259ff28/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.ea.com/en_US/careers/JobDetail/Software-Engineer-EA-SPORTS-Academy/216981) | Vancouver, Canada |  |  | Dec 25 |
 | Fortinet | [DevOps Developer](https://roleweek.com/job/devops-developer-fortinet-vancouver-0399ef90/?utm_source=github&utm_medium=tech2027) · [Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25495?utm_medium=jobboard&utm_source=RoleWeek) | Burnaby, BC | CA$85K–CA$110K/yr |  | Dec 23 |
 | PCL | [Student AI Developer](https://roleweek.com/job/student-ai-developer-pcl-elsewhere-f8ca1e65/?utm_source=github&utm_medium=tech2027) · [Apply](https://careers.pcl.com/job/Edmonton-Student-AI-Developer-AB/1460986200/) | Edmonton, AB |  |  | Dec 23 |
+| Save-On-Foods | [Junior Forensic Analyst](https://roleweek.com/job/junior-forensic-analyst-save-on-foods-vancouver-07e26102/?utm_source=github&utm_medium=tech2027) · [Apply](https://pfg.wd3.myworkdayjobs.com/PFGCareers/job/Langley-Office---Langley-BC/Junior-Forensic-Analyst_R-00042442-1/apply) | Langley, BC | CA$67.6K–CA$84.5K/yr |  | Dec 23 |
 | Top Hat | [Associate Security Engineer](https://roleweek.com/job/associate-security-engineer-top-hat-remote-26a05764/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.ashbyhq.com/top-hat/1b8f1f0f-7361-4183-a30e-282f82b5b599/application?utm_source=roleweek&utm_medium=job_board) | Canada (remote) |  |  | Dec 22 |
 | Charter | [Junior Network Analyst](https://roleweek.com/job/junior-data-analyst-it-infrastructure-charter-elsewhere-b73d36ca/?utm_source=github&utm_medium=tech2027) · [Apply](https://charter.bamboohr.com/careers/241) | Victoria, BC |  |  | Dec 22 |
 | Best Buy Canada | [SDET 1](https://roleweek.com/job/sdet-1-best-buy-canada-remote-14d4f481/?utm_source=github&utm_medium=tech2027) · [Apply](https://bestbuycanada.wd3.myworkdayjobs.com/BestBuyCA_Career/job/00000-Canadian-Headquarters/SDET-1_R-54961/apply) | Canada (remote) | CA$56K–CA$63K/yr |  | Dec 21 |
@@ -799,7 +785,6 @@ Updated Dec 26, 2026.
 | Citi | [Junior (Java) Developer](https://roleweek.com/job/junior-java-developer-citi-toronto-31780be2/?utm_source=github&utm_medium=tech2027) · [Apply](https://citi.eightfold.ai/careers/job/859038958636?domain=citi.com) | Mississauga, ON | CA$79.3K–CA$110.7K/yr |  | Nov 24 |
 | Citi | [Junior Developer (Java)](https://roleweek.com/job/junior-developer-java-citi-toronto-07466f24/?utm_source=github&utm_medium=tech2027) · [Apply](https://citi.eightfold.ai/careers/job/859038958510?domain=citi.com) | Mississauga, ON | CA$79.3K–CA$110.7K/yr |  | Nov 24 |
 | Wave HQ | [Software Engineer, DevOps](https://roleweek.com/job/software-engineer-devops-wave-hq-remote-4f83d678/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.lever.co/waveapps/3d167795-9544-4288-99ca-077b2accd5a6/apply?lever-origin=applied&lever-source%5B%5D=RoleWeek) | Canada (remote) | CA$76.8K–CA$115.2K/yr |  | Nov 24 |
-| Ciena | [Embedded Software Developer - New Grad](https://roleweek.com/job/embedded-software-developer-new-grad-ciena-elsewhere-43caeffc/?utm_source=github&utm_medium=tech2027) · [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Developer---New-Grad_R032147/apply) | Ottawa, ON | CA$76.2K–CA$121.8K/yr |  | Nov 20 |
 
 ## About this list
 
@@ -807,7 +792,7 @@ Kept by [RoleWeek](https://roleweek.com/?utm_source=github&utm_medium=tech2027),
 
 **Report a wrong row:** [open an issue](https://github.com/DPWonder/Summer-2027-Tech-Internships-and-New-Grad-Jobs/issues/new) with the company and the role: closed, wrong pay, wrong place, not a tech job.
 
-**Open data:** [tech-internships-and-new-grad-jobs-2027.csv](tech-internships-and-new-grad-jobs-2027.csv) holds all 1,311 rows of both pages, free to reuse with a link to RoleWeek. The postings themselves belong to the employers.
+**Open data:** [tech-internships-and-new-grad-jobs-2027.csv](tech-internships-and-new-grad-jobs-2027.csv) holds all 1,282 rows of both pages, free to reuse with a link to RoleWeek. The postings themselves belong to the employers.
 
 **Visa:** the column gives what the posting itself says. RoleWeek does not decide who qualifies, and this is not legal advice.
 
