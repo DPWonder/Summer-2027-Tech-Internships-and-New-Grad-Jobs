@@ -1,19 +1,19 @@
 # New Grad and Entry-Level Tech Jobs in the US and Canada
 
-**591 new grad and entry-level tech jobs are open now in the US and Canada**: software engineering (SWE), data science, machine learning and AI, cybersecurity, IT, and embedded systems. The 685 internships are on [the first page](README.md).
+**590 new grad and entry-level tech jobs are open now in the US and Canada**: software engineering (SWE), data science, machine learning and AI, cybersecurity, IT, and embedded systems. The 685 internships are on [the first page](README.md).
 
-**What each row tells you:** the pay when the employer prints it (415 of the 591 jobs) and what the posting says about visas (178 say something). **Only open roles:** one the employer takes down is usually gone from here by the next morning, and 579 of the 591 were seen open on the employer's own site in the 24 hours before this update.
+**What each row tells you:** the pay when the employer prints it (414 of the 590 jobs) and what the posting says about visas (177 say something). **Only open roles:** one the employer takes down is usually gone from here by the next morning, and 578 of the 590 were seen open on the employer's own site in the 24 hours before this update.
 
 [Internships](README.md) · **New grad and entry-level jobs: this page** · [Open data (CSV)](tech-internships-and-new-grad-jobs-2027.csv)
 
 Updated Dec 27, 2026.
 
-- [New this week](#new-this-week): 105
+- [New this week](#new-this-week): 104
 - [New grad and early career jobs](#new-grad-and-early-career-jobs): 54
 - [Entry-level software engineering jobs](#entry-level-software-engineering-jobs): 262
 - [Entry-level data science and data engineering jobs](#entry-level-data-science-and-data-engineering-jobs): 51
 - [Entry-level machine learning and AI jobs](#entry-level-machine-learning-and-ai-jobs): 44
-- [Entry-level cybersecurity jobs](#entry-level-cybersecurity-jobs): 58
+- [Entry-level cybersecurity jobs](#entry-level-cybersecurity-jobs): 57
 - [Entry-level IT and infrastructure jobs](#entry-level-it-and-infrastructure-jobs): 81
 - [Entry-level embedded and firmware jobs](#entry-level-embedded-and-firmware-jobs): 12
 - [New grad and entry-level jobs in Canada](#new-grad-and-entry-level-jobs-in-canada): 29
@@ -26,7 +26,7 @@ Updated Dec 27, 2026.
 
 ## New this week
 
-105 jobs posted in the last 7 days, newest first. They are in the lists by field below too.
+104 jobs posted in the last 7 days, newest first. They are in the lists by field below too.
 
 | Company | Role | Location | Pay | Visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -134,7 +134,6 @@ Updated Dec 27, 2026.
 | Prisma Health | [Network Engineer Associate, FT, Days](https://roleweek.com/job/network-engineer-associate-ft-days-prisma-health-elsewhere-68fcb767/?utm_source=github&utm_medium=tech2027) · [Apply](https://prismahealth.wd5.myworkdayjobs.com/prismahealthcorporate/job/Greenville-SC/Network-Engineer-Associate--FT--Days_R1150832/apply) | Greenville, SC |  |  | Dec 21 |
 | First Rate | [System Administrator I](https://roleweek.com/job/system-administrator-i-first-rate-dallas-fort-worth-2ae49cc3/?utm_source=github&utm_medium=tech2027) · [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Apply/4745073) | Arlington, TX |  |  | Dec 21 |
 | NVIDIA | [System Software Engineer - New College Grad 2027](https://roleweek.com/job/system-software-engineer-new-college-grad-2027-nvidia-san-francisco-bay-area-66cdfd6d/?utm_source=github&utm_medium=tech2027) · [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer---New-College-Grad-2027_JR2031573/apply) | Santa Clara, CA | $108.8K–$214.5K/yr |  | Dec 21 |
-| Actively AI | [Applied Research Engineer, Recent Grad](https://roleweek.com/job/applied-research-engineer-recent-grad-actively-ai-new-york-021c7fcb/?utm_source=github&utm_medium=tech2027) · [Apply](http://www.actively.ai/careers?gh_jid=5516477008) | New York |  |  | Dec 20 |
 
 ## New grad and early career jobs
 
@@ -577,7 +576,7 @@ Updated Dec 27, 2026.
 
 ## Entry-level cybersecurity jobs
 
-58 open. Newest first. Roles in Canada are in their own list.
+57 open. Newest first. Roles in Canada are in their own list.
 
 | Company | Role | Location | Pay | Visa | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -638,7 +637,6 @@ Updated Dec 27, 2026.
 | Usherwood Office Technology | [Cyber Security Analyst](https://roleweek.com/job/cyber-security-analyst-usherwood-office-technology-elsewhere-df8466b7/?utm_source=github&utm_medium=tech2027) · [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1536b186-c03b-48ce-9acc-c2dad0ed97a1&ccId=19000101_000001&jobId=958256&lang=en_US) | Syracuse, NY | $23–$28/hr |  | Nov 23 |
 | Nordstrom | [Identity Security Engineer 1](https://roleweek.com/job/identity-security-engineer-1-hybrid-nordstrom-seattle-6e3ea761/?utm_source=github&utm_medium=tech2027) · [Apply](https://nordstrom.wd501.myworkdayjobs.com/nordstrom_careers/job/Seattle-WA/Identity-Security-Engineer-1---HYBRID_R-900375/apply) | Seattle, WA | $104.5K–$162.5K/yr |  | Nov 23 |
 | CloudFit Software | [Service Engineer (DevSecOps) I](https://roleweek.com/job/service-engineer-devsecops-i-cloudfit-software-elsewhere-6140df7c/?utm_source=github&utm_medium=tech2027) · [Apply](https://cloudfitsoftware.applytojob.com/apply/hcfMPAEITQ/Service-Engineer-DevSecOps-I) | Lynchburg, VA | $47.1K–$88.6K/yr | US citizens only | Nov 21 |
-| STN | [Data Center - SOC Analyst L1](https://roleweek.com/job/data-center-soc-analyst-l1-stn-remote-a62eee05/?utm_source=github&utm_medium=tech2027) · [Apply](https://stnincorporated.applytojob.com/apply/36SDqQthC9/Data-Center-SOC-Analyst-L1) | Remote | $70K–$90K/yr | No sponsorship | Nov 20 |
 
 ## Entry-level IT and infrastructure jobs
 
@@ -789,7 +787,7 @@ Kept by [RoleWeek](https://roleweek.com/?utm_source=github&utm_medium=tech2027),
 
 **Report a wrong row:** [open an issue](https://github.com/DPWonder/Summer-2027-Tech-Internships-and-New-Grad-Jobs/issues/new) with the company and the role: closed, wrong pay, wrong place, not a tech job.
 
-**Open data:** [tech-internships-and-new-grad-jobs-2027.csv](tech-internships-and-new-grad-jobs-2027.csv) holds all 1,276 rows of both pages, free to reuse with a link to RoleWeek. The postings themselves belong to the employers.
+**Open data:** [tech-internships-and-new-grad-jobs-2027.csv](tech-internships-and-new-grad-jobs-2027.csv) holds all 1,275 rows of both pages, free to reuse with a link to RoleWeek. The postings themselves belong to the employers.
 
 **Visa:** the column gives what the posting itself says. RoleWeek does not decide who qualifies, and this is not legal advice.
 

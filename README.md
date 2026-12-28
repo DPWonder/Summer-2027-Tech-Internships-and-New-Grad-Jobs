@@ -1,6 +1,6 @@
 # Summer 2027 Tech Internships and New Grad Jobs in the US and Canada
 
-**685 tech internships and 591 new grad and entry-level jobs are open now in the US and Canada**: software engineering (SWE), data science, machine learning and AI, cybersecurity, IT, and embedded systems. 226 of the internships name Summer 2027.
+**685 tech internships and 590 new grad and entry-level jobs are open now in the US and Canada**: software engineering (SWE), data science, machine learning and AI, cybersecurity, IT, and embedded systems. 226 of the internships name Summer 2027.
 
 **What each row tells you:** the pay when the employer prints it (417 of the 685 internships) and what the posting says about visas (105 say something). **Only open roles:** one the employer takes down is usually gone from here by the next morning, and 682 of the 685 were seen open on the employer's own site in the 24 hours before this update.
 
@@ -863,7 +863,7 @@ Kept by [RoleWeek](https://roleweek.com/?utm_source=github&utm_medium=tech2027),
 
 **Report a wrong row:** [open an issue](https://github.com/DPWonder/Summer-2027-Tech-Internships-and-New-Grad-Jobs/issues/new) with the company and the role: closed, wrong pay, wrong place, not a tech job.
 
-**Open data:** [tech-internships-and-new-grad-jobs-2027.csv](tech-internships-and-new-grad-jobs-2027.csv) holds all 1,276 rows of both pages, free to reuse with a link to RoleWeek. The postings themselves belong to the employers.
+**Open data:** [tech-internships-and-new-grad-jobs-2027.csv](tech-internships-and-new-grad-jobs-2027.csv) holds all 1,275 rows of both pages, free to reuse with a link to RoleWeek. The postings themselves belong to the employers.
 
 **Visa:** the column gives what the posting itself says. RoleWeek does not decide who qualifies, and this is not legal advice.
 
