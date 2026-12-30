@@ -2,7 +2,7 @@
 
 **23 open tech internships name the day applications close.** The next one stands first. We read the day again in each ad on Dec 30, 2026.
 
-Most ads name no day: these are 23 of the 780 internships on [the first page](README.md). An ad without a day can close at any time. The day is the employer's: it can move, and some close in the afternoon, so look at the ad before you rely on it.
+Most ads name no day: these are 23 of the 779 internships on [the first page](README.md). An ad without a day can close at any time. The day is the employer's: it can move, and some close in the afternoon, so look at the ad before you rely on it.
 
 [Internships](README.md) · [New grad and entry-level jobs](NEW_GRAD.md) · **Closing dates: this page** · [Open data (CSV)](tech-internships-and-new-grad-jobs-2027.csv)
 
