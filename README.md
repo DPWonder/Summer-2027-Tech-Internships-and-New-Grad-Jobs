@@ -1,10 +1,10 @@
 # Summer 2027 Tech Internships and New Grad Jobs in the US and Canada
 
-**779 tech internships and [652 new grad and entry-level jobs](NEW_GRAD.md) are open now in the US and Canada**, with the pay (471 of the internships) and the visa rules (172) when the ad gives them. 255 of the internships name Summer 2027.
+**778 tech internships and [652 new grad and entry-level jobs](NEW_GRAD.md) are open now in the US and Canada**, with the pay (471 of the internships) and the visa rules (172) when the ad gives them. 255 of the internships name Summer 2027.
 
-Updated Dec 30, 2026: 769 of the 779 were seen open on the employer's own site in the 24 hours before.
+Updated Dec 30, 2026: 768 of the 778 were seen open on the employer's own site in the 24 hours before.
 
-**Go to:** [New this week](#new-this-week) 57 · [Software (SWE)](#software-engineering-internships-swe) 223 · [Data science](#data-science-and-data-engineering-internships) 106 · [Machine learning and AI](#machine-learning-and-ai-internships) 206 · [Cybersecurity](#cybersecurity-internships) 63 · [IT](#it-and-infrastructure-internships) 65 · [Embedded](#embedded-firmware-and-fpga-internships) 33 · [Canada](#internships-in-canada) 83 · [Closing dates](CLOSING_SOON.md) 23 · [New ones by email](https://roleweek.com/internships/?utm_source=github&utm_medium=tech2027) · [Ask for a field, a city or a term](https://github.com/DPWonder/Summer-2027-Tech-Internships-and-New-Grad-Jobs/issues/1)
+**Go to:** [New this week](#new-this-week) 57 · [Software (SWE)](#software-engineering-internships-swe) 222 · [Data science](#data-science-and-data-engineering-internships) 106 · [Machine learning and AI](#machine-learning-and-ai-internships) 206 · [Cybersecurity](#cybersecurity-internships) 63 · [IT](#it-and-infrastructure-internships) 65 · [Embedded](#embedded-firmware-and-fpga-internships) 33 · [Canada](#internships-in-canada) 83 · [Closing dates](CLOSING_SOON.md) 23 · [New ones by email](https://roleweek.com/internships/?utm_source=github&utm_medium=tech2027) · [Ask for a field, a city or a term](https://github.com/DPWonder/Summer-2027-Tech-Internships-and-New-Grad-Jobs/issues/1)
 
 ## New this week
 
@@ -70,6 +70,8 @@ Updated Dec 30, 2026: 769 of the 779 were seen open on the employer's own site i
 | **Micron** · [Intern - AI Hardware and Memory Systems](https://roleweek.com/job/intern-ai-hardware-and-memory-systems-micron-elsewhere-66dfd365/?utm_source=github&utm_medium=tech2027) · [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Folsom-CA/Intern---AI-Hardware-and-Memory-Systems_JR111017/apply) | $50.24/hr |  | Folsom, CA | Dec 23 |
 | **Motorola Solutions** · [Data Scientist (Summer 2027 Internship)](https://roleweek.com/job/data-scientist-summer-2027-internship-motorola-solutions-chicago-d83dc5f6/?utm_source=github&utm_medium=tech2027) · [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist--Summer-2027-Internship-_R71914/apply) | $24–$26/hr | No sponsorship | Schaumburg, IL | Dec 23 |
 
+**Other ways to look:** [Is it too late? We counted](IS_IT_TOO_LATE.md) · [Start in January to April](SPRING_2027.md) 55 · [For first- and second-year students](FIRST_AND_SECOND_YEAR.md) 99 · [Housing or the move paid](HOUSING.md) 30 · [Closing days in your calendar](CLOSING_SOON.md)
+
 **By email:** [RoleWeek's internships page](https://roleweek.com/internships/?utm_source=github&utm_medium=tech2027) sends new ones as they appear, at most one email a day. Free, no account.
 
 **On GitHub:** press **Watch** at the top of this page, then **Custom**, tick **Releases** and apply: GitHub tells you when [a week's new internships](https://github.com/DPWonder/Summer-2027-Tech-Internships-and-New-Grad-Jobs/releases) are out.
@@ -78,7 +80,7 @@ Updated Dec 30, 2026: 769 of the 779 were seen open on the employer's own site i
 
 ## Software engineering internships (SWE)
 
-223 open. Newest first. Roles in Canada are in their own list.
+222 open. Newest first. Roles in Canada are in their own list.
 
 | Company and role | Pay | Visa | Location | Posted |
 | --- | --- | --- | --- | --- |
@@ -303,7 +305,6 @@ Updated Dec 30, 2026: 769 of the 779 were seen open on the employer's own site i
 | **Truveta** · [Winter Software Engineering Intern](https://roleweek.com/job/winter-software-engineering-intern-truveta-seattle-c675c096/?utm_source=github&utm_medium=tech2027) · [Apply](https://job-boards.greenhouse.io/truveta/jobs/6249810004#application-form) | $20/hr | No sponsorship | Seattle, WA | Nov 18 |
 | **State Street** · [Full Stack Development Intern, Full-time Internship (Jan - June 2027)](https://roleweek.com/job/full-stack-development-intern-full-time-internship-jan-june-state-street-boston-1e190ea7/?utm_source=github&utm_medium=tech2027) · [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Full-Stack-Development-Intern--Full-time-Internship--Jan---June-2027-_R-801232/apply) | $41.6K–$65K/yr |  | Quincy, MA | Nov 17 |
 | **State Street** · [Software Engineer (Intergration Services) - Full-time Internship (Jan - June 2027)](https://roleweek.com/job/software-engineer-intergration-services-full-time-state-street-boston-69205463/?utm_source=github&utm_medium=tech2027) · [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineer--Intergration-Services----Full-time-Internship--Jan---June-2027-_R-801234/apply) | $41.6K–$65K/yr |  | Quincy, MA | Nov 17 |
-| **Upike** · [WS - Spring Term - Internship – Mountain Top Media – Radio Programmer – IWS](https://roleweek.com/job/ws-spring-term-internship-mountain-top-media-radio-upike-elsewhere-4d0df61b/?utm_source=github&utm_medium=tech2027) · [Apply](https://upike.bamboohr.com/careers/624) |  |  | Pikeville, KY | Nov 17 |
 | **Minitab** · [Software Engineering Intern](https://roleweek.com/job/software-engineering-intern-minitab-elsewhere-e4731379/?utm_source=github&utm_medium=tech2027) · [Apply](https://job-boards.greenhouse.io/minitab/jobs/8200708003#application-form) |  | No sponsorship | State College, PA | Nov 16 |
 
 ## Data science and data engineering internships
@@ -910,7 +911,7 @@ Kept by [RoleWeek](https://roleweek.com/?utm_source=github&utm_medium=tech2027),
 
 **Report a wrong row:** [open an issue](https://github.com/DPWonder/Summer-2027-Tech-Internships-and-New-Grad-Jobs/issues/new) with the company and the role: closed, wrong pay, wrong place, not a tech job.
 
-**Open data:** [tech-internships-and-new-grad-jobs-2027.csv](tech-internships-and-new-grad-jobs-2027.csv) holds all 1,431 rows of both pages, free to reuse with a link to RoleWeek. The postings themselves belong to the employers.
+**Open data:** [tech-internships-and-new-grad-jobs-2027.csv](tech-internships-and-new-grad-jobs-2027.csv) holds all 1,430 rows of both pages, free to reuse with a link to RoleWeek. The postings themselves belong to the employers.
 
 **Visa:** the column gives what the posting itself says. RoleWeek does not decide who qualifies, and this is not legal advice.
 

@@ -1,0 +1,386 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RoleWeek//Tech internships closing dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tech internships: last day to apply
+X-WR-CALDESC:Open tech internships in the US and Canada whose ad names the
+  day applications close. The day is the employer's and can move\, so look
+  at the ad.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:biologics-engineering-intern-benchmarking-ai-guided-astrazeneca-washin
+ gton-dc-e5e32f7c.roleweek
+DTSTAMP:20261230T120000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Last day to apply: AstraZeneca\, Biologics Engineering Intern: Ben
+ chmarking AI-Guided Bispecific Antibody Design and Characterization
+LOCATION:Gaithersburg\, MD
+DESCRIPTION:$37–$39/hr. The day is the employer's and can move. https://
+ roleweek.com/job/biologics-engineering-intern-benchmarking-ai-guided-astr
+ azeneca-washington-dc-e5e32f7c/?utm_source=github&utm_medium=tech2027
+URL:https://roleweek.com/job/biologics-engineering-intern-benchmarking-ai-
+ guided-astrazeneca-washington-dc-e5e32f7c/?utm_source=github&utm_medium=t
+ ech2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-implementation-support-intern-taulia-san-francisco-bay-area-084865c
+ e.roleweek
+DTSTAMP:20261230T120000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Last day to apply: Taulia\, AI Implementation Support Intern
+LOCATION:San Francisco\, CA
+DESCRIPTION:$25/hr. The day is the employer's and can move. https://rolewe
+ ek.com/job/ai-implementation-support-intern-taulia-san-francisco-bay-area
+ -084865ce/?utm_source=github&utm_medium=tech2027
+URL:https://roleweek.com/job/ai-implementation-support-intern-taulia-san-f
+ rancisco-bay-area-084865ce/?utm_source=github&utm_medium=tech2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:process-development-ai-and-data-science-engineering-intern-astrazeneca
+ -los-angeles-242ea0c0.roleweek
+DTSTAMP:20261230T120000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Last day to apply: AstraZeneca\, Process Development AI & Data Sci
+ ence Engineering Intern
+LOCATION:Santa Monica\, CA
+DESCRIPTION:$48/hr. The day is the employer's and can move. https://rolewe
+ ek.com/job/process-development-ai-and-data-science-engineering-intern-ast
+ razeneca-los-angeles-242ea0c0/?utm_source=github&utm_medium=tech2027
+URL:https://roleweek.com/job/process-development-ai-and-data-science-engin
+ eering-intern-astrazeneca-los-angeles-242ea0c0/?utm_source=github&utm_med
+ ium=tech2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:data-developer-intern-precision-drilling-elsewhere-c3045b84.roleweek
+DTSTAMP:20261230T120000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Last day to apply: Precision Drilling\, Data Developer Intern
+LOCATION:Calgary\, AB
+DESCRIPTION:The day is the employer's and can move. https://roleweek.com/j
+ ob/data-developer-intern-precision-drilling-elsewhere-c3045b84/?utm_sourc
+ e=github&utm_medium=tech2027
+URL:https://roleweek.com/job/data-developer-intern-precision-drilling-else
+ where-c3045b84/?utm_source=github&utm_medium=tech2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:it-systems-and-endpoint-intern-precision-drilling-elsewhere-85bd8c01.r
+ oleweek
+DTSTAMP:20261230T120000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Last day to apply: Precision Drilling\, IT Systems & Endpoint Inte
+ rn
+LOCATION:Calgary\, AB
+DESCRIPTION:The day is the employer's and can move. https://roleweek.com/j
+ ob/it-systems-and-endpoint-intern-precision-drilling-elsewhere-85bd8c01/?
+ utm_source=github&utm_medium=tech2027
+URL:https://roleweek.com/job/it-systems-and-endpoint-intern-precision-dril
+ ling-elsewhere-85bd8c01/?utm_source=github&utm_medium=tech2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:network-analyst-intern-precision-drilling-elsewhere-728bd761.roleweek
+DTSTAMP:20261230T120000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Last day to apply: Precision Drilling\, Network Analyst - Intern
+LOCATION:Calgary\, AB
+DESCRIPTION:The day is the employer's and can move. https://roleweek.com/j
+ ob/network-analyst-intern-precision-drilling-elsewhere-728bd761/?utm_sour
+ ce=github&utm_medium=tech2027
+URL:https://roleweek.com/job/network-analyst-intern-precision-drilling-els
+ ewhere-728bd761/?utm_source=github&utm_medium=tech2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sap-basis-and-security-intern-precision-drilling-elsewhere-193a25df.ro
+ leweek
+DTSTAMP:20261230T120000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Last day to apply: Precision Drilling\, SAP Basis & Security - Int
+ ern
+LOCATION:Calgary\, AB
+DESCRIPTION:The day is the employer's and can move. https://roleweek.com/j
+ ob/sap-basis-and-security-intern-precision-drilling-elsewhere-193a25df/?u
+ tm_source=github&utm_medium=tech2027
+URL:https://roleweek.com/job/sap-basis-and-security-intern-precision-drill
+ ing-elsewhere-193a25df/?utm_source=github&utm_medium=tech2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:software-engineering-intern-precision-drilling-elsewhere-2ed1e101.role
+ week
+DTSTAMP:20261230T120000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Last day to apply: Precision Drilling\, Software Engineering Inter
+ n
+LOCATION:Nisku\, AB
+DESCRIPTION:The day is the employer's and can move. https://roleweek.com/j
+ ob/software-engineering-intern-precision-drilling-elsewhere-2ed1e101/?utm
+ _source=github&utm_medium=tech2027
+URL:https://roleweek.com/job/software-engineering-intern-precision-drillin
+ g-elsewhere-2ed1e101/?utm_source=github&utm_medium=tech2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wealth-management-data-analytics-internship-co-op-summer-scotiabank-to
+ ronto-346e2033.roleweek
+DTSTAMP:20261230T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Last day to apply: Scotiabank\, Wealth Management - Data Analytics
+  Internship/Co-op - Summer 2027
+LOCATION:Toronto\, ON
+DESCRIPTION:The day is the employer's and can move. https://roleweek.com/j
+ ob/wealth-management-data-analytics-internship-co-op-summer-scotiabank-to
+ ronto-346e2033/?utm_source=github&utm_medium=tech2027
+URL:https://roleweek.com/job/wealth-management-data-analytics-internship-c
+ o-op-summer-scotiabank-toronto-346e2033/?utm_source=github&utm_medium=tec
+ h2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:graduate-administrative-intern-ucla-health-information-ucla-health-los
+ -angeles-7c75b09f.roleweek
+DTSTAMP:20261230T120000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Last day to apply: UCLA Health\, Graduate Administrative Intern - 
+ UCLA Health Information Technology (UHIT) & Office of Health Informatics 
+ and Analytics (OHIA)
+LOCATION:Los Angeles\, CA
+DESCRIPTION:The day is the employer's and can move. https://roleweek.com/j
+ ob/graduate-administrative-intern-ucla-health-information-ucla-health-los
+ -angeles-7c75b09f/?utm_source=github&utm_medium=tech2027
+URL:https://roleweek.com/job/graduate-administrative-intern-ucla-health-in
+ formation-ucla-health-los-angeles-7c75b09f/?utm_source=github&utm_medium=
+ tech2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:summer-it-intern-snohomish-county-pud-seattle-41f81486.roleweek
+DTSTAMP:20261230T120000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Last day to apply: Snohomish County PUD\, Summer IT Intern
+LOCATION:Everett\, WA
+DESCRIPTION:The day is the employer's and can move. https://roleweek.com/j
+ ob/summer-it-intern-snohomish-county-pud-seattle-41f81486/?utm_source=git
+ hub&utm_medium=tech2027
+URL:https://roleweek.com/job/summer-it-intern-snohomish-county-pud-seattle
+ -41f81486/?utm_source=github&utm_medium=tech2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:intern-it-and-software-engineering-summer-2027-marsdd-toronto-1190dd4d
+ .roleweek
+DTSTAMP:20261230T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Last day to apply: Marsdd\, Intern\, IT & Software Engineering - S
+ ummer 2027
+LOCATION:Toronto\, ON
+DESCRIPTION:CA$42K–CA$51K/yr. The day is the employer's and can move. ht
+ tps://roleweek.com/job/intern-it-and-software-engineering-summer-2027-mar
+ sdd-toronto-1190dd4d/?utm_source=github&utm_medium=tech2027
+URL:https://roleweek.com/job/intern-it-and-software-engineering-summer-202
+ 7-marsdd-toronto-1190dd4d/?utm_source=github&utm_medium=tech2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:summer-internship-in-the-office-of-information-technology-state-bar-of
+ -california-san-francisco-bay-area-ffbe52bb.roleweek
+DTSTAMP:20261230T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Last day to apply: State Bar of California\, Summer Internship in 
+ the Office of Information Technology
+LOCATION:San Francisco\, CA
+DESCRIPTION:$24/hr. The day is the employer's and can move. https://rolewe
+ ek.com/job/summer-internship-in-the-office-of-information-technology-stat
+ e-bar-of-california-san-francisco-bay-area-ffbe52bb/?utm_source=github&ut
+ m_medium=tech2027
+URL:https://roleweek.com/job/summer-internship-in-the-office-of-informatio
+ n-technology-state-bar-of-california-san-francisco-bay-area-ffbe52bb/?utm
+ _source=github&utm_medium=tech2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:summer-2027-ai-machine-learning-engineering-intern-master-s-applied-ma
+ terials-san-francisco-bay-area-3bd56a00.roleweek
+DTSTAMP:20261230T120000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Last day to apply: Applied Materials\, Summer 2027 AI/Machine Lear
+ ning Engineering Intern - Master's/PhD
+LOCATION:Santa Clara\, CA
+DESCRIPTION:The day is the employer's and can move. https://roleweek.com/j
+ ob/summer-2027-ai-machine-learning-engineering-intern-master-s-applied-ma
+ terials-san-francisco-bay-area-3bd56a00/?utm_source=github&utm_medium=tec
+ h2027
+URL:https://roleweek.com/job/summer-2027-ai-machine-learning-engineering-i
+ ntern-master-s-applied-materials-san-francisco-bay-area-3bd56a00/?utm_sou
+ rce=github&utm_medium=tech2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-nextgen-summer-internship-information-technology-it-sunset-studio
+ s-los-angeles-ce68ed88.roleweek
+DTSTAMP:20261230T120000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Last day to apply: Sunset Studios\, 2027 NextGen Summer Internship
+  - Information Technology (IT)
+LOCATION:Hollywood\, CA
+DESCRIPTION:$25/hr. The day is the employer's and can move. https://rolewe
+ ek.com/job/2027-nextgen-summer-internship-information-technology-it-sunse
+ t-studios-los-angeles-ce68ed88/?utm_source=github&utm_medium=tech2027
+URL:https://roleweek.com/job/2027-nextgen-summer-internship-information-te
+ chnology-it-sunset-studios-los-angeles-ce68ed88/?utm_source=github&utm_me
+ dium=tech2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:summer-2027-it-undergraduate-internship-nyc-and-dc-brennan-center-for-
+ justice-new-york-17bc24ef.roleweek
+DTSTAMP:20261230T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Last day to apply: Brennan Center for Justice\, Summer 2027 IT Und
+ ergraduate Internship - NYC and DC
+LOCATION:New York\, NY
+DESCRIPTION:$18.40/hr. The day is the employer's and can move. https://rol
+ eweek.com/job/summer-2027-it-undergraduate-internship-nyc-and-dc-brennan-
+ center-for-justice-new-york-17bc24ef/?utm_source=github&utm_medium=tech20
+ 27
+URL:https://roleweek.com/job/summer-2027-it-undergraduate-internship-nyc-a
+ nd-dc-brennan-center-for-justice-new-york-17bc24ef/?utm_source=github&utm
+ _medium=tech2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:intern-machine-learning-and-genomics-ms-or-phd-calico-san-francisco-ba
+ y-area-d473ad12.roleweek
+DTSTAMP:20261230T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Last day to apply: Calico\, Intern\, Machine Learning and Genomics
+  (MS or PhD)
+LOCATION:South San Francisco\, CA
+DESCRIPTION:$45–$65/hr. The day is the employer's and can move. https://
+ roleweek.com/job/intern-machine-learning-and-genomics-ms-or-phd-calico-sa
+ n-francisco-bay-area-d473ad12/?utm_source=github&utm_medium=tech2027
+URL:https://roleweek.com/job/intern-machine-learning-and-genomics-ms-or-ph
+ d-calico-san-francisco-bay-area-d473ad12/?utm_source=github&utm_medium=te
+ ch2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:intern-machine-learning-for-medical-imaging-and-genetics-in-calico-san
+ -francisco-bay-area-1d50de16.roleweek
+DTSTAMP:20261230T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Last day to apply: Calico\, Intern\, Machine Learning for Medical 
+ Imaging and Genetics in Human Cohorts (MS or PhD)
+LOCATION:South San Francisco\, CA
+DESCRIPTION:$45–$65/hr. The day is the employer's and can move. https://
+ roleweek.com/job/intern-machine-learning-for-medical-imaging-and-genetics
+ -in-calico-san-francisco-bay-area-1d50de16/?utm_source=github&utm_medium=
+ tech2027
+URL:https://roleweek.com/job/intern-machine-learning-for-medical-imaging-a
+ nd-genetics-in-calico-san-francisco-bay-area-1d50de16/?utm_source=github&
+ utm_medium=tech2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:intern-machine-learning-for-molecule-design-ms-or-phd-calico-san-franc
+ isco-bay-area-45bcc562.roleweek
+DTSTAMP:20261230T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Last day to apply: Calico\, Intern\, Machine Learning for Molecule
+  Design (MS or PhD)
+LOCATION:South San Francisco\, CA
+DESCRIPTION:$45–$65/hr. The day is the employer's and can move. https://
+ roleweek.com/job/intern-machine-learning-for-molecule-design-ms-or-phd-ca
+ lico-san-francisco-bay-area-45bcc562/?utm_source=github&utm_medium=tech20
+ 27
+URL:https://roleweek.com/job/intern-machine-learning-for-molecule-design-m
+ s-or-phd-calico-san-francisco-bay-area-45bcc562/?utm_source=github&utm_me
+ dium=tech2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:data-and-ai-intern-oceanx-new-york-f4997691.roleweek
+DTSTAMP:20261230T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Last day to apply: OceanX\, Data & AI Intern
+LOCATION:New York\, NY
+DESCRIPTION:The day is the employer's and can move. https://roleweek.com/j
+ ob/data-and-ai-intern-oceanx-new-york-f4997691/?utm_source=github&utm_med
+ ium=tech2027
+URL:https://roleweek.com/job/data-and-ai-intern-oceanx-new-york-f4997691/?
+ utm_source=github&utm_medium=tech2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:information-technology-internship-systems-engineering-elsewhere-cbb07c
+ 89.roleweek
+DTSTAMP:20261230T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Last day to apply: Systems Engineering\, Information Technology In
+ ternship
+LOCATION:Portland\, ME
+DESCRIPTION:$21–$25/hr. The day is the employer's and can move. https://
+ roleweek.com/job/information-technology-internship-systems-engineering-el
+ sewhere-cbb07c89/?utm_source=github&utm_medium=tech2027
+URL:https://roleweek.com/job/information-technology-internship-systems-eng
+ ineering-elsewhere-cbb07c89/?utm_source=github&utm_medium=tech2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-internship-summer-2027-opensesame-remote-101f531c.roleweek
+DTSTAMP:20261230T120000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Last day to apply: OpenSesame\, AI Internship - Summer 2027
+LOCATION:Remote
+DESCRIPTION:$20/hr. The day is the employer's and can move. https://rolewe
+ ek.com/job/ai-internship-summer-2027-opensesame-remote-101f531c/?utm_sour
+ ce=github&utm_medium=tech2027
+URL:https://roleweek.com/job/ai-internship-summer-2027-opensesame-remote-1
+ 01f531c/?utm_source=github&utm_medium=tech2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:software-engineering-internship-summer-2027-opensesame-remote-f4279b0b
+ .roleweek
+DTSTAMP:20261230T120000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Last day to apply: OpenSesame\, Software Engineering Internship - 
+ Summer 2027
+LOCATION:Remote
+DESCRIPTION:$25/hr. The day is the employer's and can move. https://rolewe
+ ek.com/job/software-engineering-internship-summer-2027-opensesame-remote-
+ f4279b0b/?utm_source=github&utm_medium=tech2027
+URL:https://roleweek.com/job/software-engineering-internship-summer-2027-o
+ pensesame-remote-f4279b0b/?utm_source=github&utm_medium=tech2027
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
