@@ -42,6 +42,21 @@ URL:https://roleweek.com/job/ai-implementation-support-intern-taulia-san-f
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ai-research-scientist-intern-biohub-san-francisco-bay-area-cd4646e5.ro
+ leweek
+DTSTAMP:20261230T120000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Last day to apply: Biohub\, AI Research Scientist Intern
+LOCATION:Redwood City\, New York
+DESCRIPTION:$64.42–$88.32/hr. The day is the employer's and can move. ht
+ tps://roleweek.com/job/ai-research-scientist-intern-biohub-san-francisco-
+ bay-area-cd4646e5/?utm_source=github&utm_medium=tech2027
+URL:https://roleweek.com/job/ai-research-scientist-intern-biohub-san-franc
+ isco-bay-area-cd4646e5/?utm_source=github&utm_medium=tech2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:summer-internship-data-engineering-and-data-science-capital-technology
  -group-washington-dc-eb9ab133.roleweek
 DTSTAMP:20261230T120000Z
@@ -266,6 +281,42 @@ DESCRIPTION:The day is the employer's and can move. https://roleweek.com/j
 URL:https://roleweek.com/job/graduate-administrative-intern-ucla-health-in
  formation-ucla-health-los-angeles-7c75b09f/?utm_source=github&utm_medium=
  tech2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:summer-2027-co-op-computer-science-and-it-durham-region-ontario-power-
+ generation-toronto-95775c2d.roleweek
+DTSTAMP:20261230T120000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Last day to apply: Ontario Power Generation\, Summer 2027 - Co-Op 
+ - Computer Science & IT - Durham Region
+LOCATION:Oshawa\, ON
+DESCRIPTION:CA$33.60–CA$44.77/hr. The day is the employer's and can move
+ . https://roleweek.com/job/summer-2027-co-op-computer-science-and-it-durh
+ am-region-ontario-power-generation-toronto-95775c2d/?utm_source=github&ut
+ m_medium=tech2027
+URL:https://roleweek.com/job/summer-2027-co-op-computer-science-and-it-dur
+ ham-region-ontario-power-generation-toronto-95775c2d/?utm_source=github&u
+ tm_medium=tech2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:summer-2027-co-op-telecommunications-and-network-ontario-power-generat
+ ion-toronto-fb367b9b.roleweek
+DTSTAMP:20261230T120000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Last day to apply: Ontario Power Generation\, Summer 2027 - Co-Op 
+ - Telecommunications & Network Engineering - Durham Region
+LOCATION:Oshawa\, ON
+DESCRIPTION:CA$33.60–CA$44.77/hr. The day is the employer's and can move
+ . https://roleweek.com/job/summer-2027-co-op-telecommunications-and-netwo
+ rk-ontario-power-generation-toronto-fb367b9b/?utm_source=github&utm_mediu
+ m=tech2027
+URL:https://roleweek.com/job/summer-2027-co-op-telecommunications-and-netw
+ ork-ontario-power-generation-toronto-fb367b9b/?utm_source=github&utm_medi
+ um=tech2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
