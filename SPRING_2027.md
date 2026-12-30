@@ -1,10 +1,10 @@
 # Spring 2027 Tech Internships and Co-ops, Still Open
 
-**55 open tech internships start in January to April 2027**, in the US and Canada, counted on Dec 30, 2026. Each ad names the month or the term itself.
+**54 open tech internships start in January to April 2027**, in the US and Canada, counted on Dec 30, 2026. Each ad names the month or the term itself.
 
-24 start in January, some within days, so apply before you polish. Canadian ads call this term winter 2027. An ad that names no start is not here.
+23 start in January, some within days, so apply before you polish. Canadian ads call this term winter 2027. An ad that names no start is not here.
 
-## The ad names the month or the day: 33
+## The ad names the month or the day: 32
 
 **See ad** under Visa: the ad has a line on visas, sponsorship, citizenship, a clearance or export rules that our script does not sum up.
 
@@ -18,7 +18,6 @@
 | **Encepta** · [Data Architecture Co-op](https://roleweek.com/job/data-architecture-co-op-encepta-vancouver-5a1f8e83/?utm_source=github&utm_medium=tech2027) · [Apply](https://encepta.bamboohr.com/careers/190) | Jan to Aug 2027 | CA$22–CA$28/hr |  | Burnaby, BC | Dec 22 |
 | **Encepta** · [Software Developer Co-op](https://roleweek.com/job/software-developer-co-op-encepta-vancouver-8e667d5a/?utm_source=github&utm_medium=tech2027) · [Apply](https://encepta.bamboohr.com/careers/189) | Jan to Aug 2027 | CA$22–CA$28/hr |  | Burnaby, BC | Dec 22 |
 | **Eulerity** · [Forward Deployed Engineer Intern](https://roleweek.com/job/forward-deployed-engineer-intern-eulerity-new-york-d3cf9340/?utm_source=github&utm_medium=tech2027) · [Apply](https://job-boards.greenhouse.io/eulerity/jobs/4737533006#application-form) | Starts Jan 2027 | $18–$20/hr | See ad | New York | Dec 18 |
-| **Kensington** · [Intern - QA & Support](https://roleweek.com/job/intern-qa-and-support-kensington-toronto-4a9f7591/?utm_source=github&utm_medium=tech2027) · [Apply](https://job-boards.greenhouse.io/kensingtontours/jobs/5323877007#application-form) | Jan to Apr 2027 |  |  | Toronto, ON | Dec 24 |
 | **Kira** · [Software Engineering Intern (Winter '27)](https://roleweek.com/job/software-engineering-intern-winter-27-kira-san-francisco-bay-area-e22ee4bd/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.ashbyhq.com/kira/9d275e39-e62b-4ee6-9625-97a3ca6b88fe/application?utm_source=roleweek&utm_medium=job_board) | Starts Jan 2027 |  |  | New York, San Francisco | Nov 18 |
 | **Neptune Medical** · [FPGA & Embedded Vision Engineer Co-op](https://roleweek.com/job/fpga-and-embedded-vision-engineer-co-op-neptune-medical-san-francisco-bay-area-a22a5167/?utm_source=github&utm_medium=tech2027) · [Apply](https://job-boards.greenhouse.io/neptunemedical/jobs/4764895005#application-form) | Jan to Jun 2027 | $38–$50/hr |  | Burlingame, CA | Dec 15 |
 | **State Street** · [Data Engineering & Product, Technology Intern - Full-time Internship (Jan - June 2027)](https://roleweek.com/job/data-engineering-and-product-technology-intern-full-time-state-street-boston-1c559001/?utm_source=github&utm_medium=tech2027) · [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801276/apply) | Jan to Jun 2027 | $41.6K–$65K/yr | No sponsorship | Quincy, MA | Nov 18 |
