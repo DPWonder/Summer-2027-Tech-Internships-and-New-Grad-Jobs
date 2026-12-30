@@ -9,6 +9,7 @@
 Updated Dec 30, 2026.
 
 - [New this week](#new-this-week): 58
+- [Closing dates: internships whose ad names the last day](CLOSING_SOON.md): 23
 - [Software engineering internships (SWE)](#software-engineering-internships-swe): 223
 - [Data science and data engineering internships](#data-science-and-data-engineering-internships): 106
 - [Machine learning and AI internships](#machine-learning-and-ai-internships): 206
