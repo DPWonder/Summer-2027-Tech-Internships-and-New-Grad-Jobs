@@ -36,29 +36,28 @@ The weeks of Thanksgiving and Christmas are low, as you would expect. What Janua
 | Cybersecurity | 83 | 48 |
 | Embedded | 35 | 28 |
 
-## Who has put up the most since December 1
+## Employers with the most new ones on this list
 
-Internships put up since then that were on [the list](README.md) on December 30:
+Internships posted since December 1 that stood on [the list](README.md) on December 30. This counts our list, not everything an employer has put up:
 
 | Employer | Internships |
 | --- | --- |
 | CORSAIR | 11 |
 | NVIDIA | 10 |
 | Lockheed Martin | 10 |
-| Motorola Solutions | 10 |
-| BMO | 8 |
+| Motorola Solutions | 9 |
 | KLA | 8 |
 | Capital One | 7 |
 | Huawei Technologies Canada | 7 |
 | Samsung | 7 |
 | Cobot | 6 |
+| BMW | 6 |
 
 ## How we counted
 
 - 51,225 employer career sites, the same ones in every week: read since before October 19 and read again within the last two days. Two hiring systems that were offline for part of December are left out of every week.
-- All tech internships and co-ops, not only summer ones. 347 of the 951 say summer or 2027 in the title; many others say it only in the text. A script sorts them by title, and about 1 in 10 is only partly tech.
+- All tech internships and co-ops, not only summer ones. 347 of the 951 say summer or 2027 in the title, against 534 of 1,388 in the four weeks from October 19; many others say it only in the text. A script sorts them by title, and about 1 in 10 is only partly tech.
 - One title at one employer counts once a week, on the day we first saw it, or on the employer's own day when that is earlier. "Still open" means that it was on the employer's site when we last looked.
 - Not every employer is among them, so these are the internships we saw, not all there are.
 
 Free to use for a class or an article with a link to this page. Kept by [RoleWeek](https://roleweek.com/?utm_source=github&utm_medium=tech2027), a free job site that reads employers' own career pages every day.
-
