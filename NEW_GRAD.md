@@ -1,6 +1,6 @@
 # New Grad and Entry-Level Tech Jobs in the US and Canada
 
-**652 new grad and entry-level tech jobs are open now in the US and Canada**, with the pay (451 of the jobs) and the visa rules (259) when the ad gives them. The [778 internships](README.md) are on the first page.
+**652 new grad and entry-level tech jobs are open now in the US and Canada**, with the pay (451 of the jobs) and the visa rules (259) when the ad gives them. The [777 internships](README.md) are on the first page.
 
 Updated Dec 30, 2026: 643 of the 652 were seen open on the employer's own site in the 24 hours before.
 
@@ -774,7 +774,7 @@ Kept by [RoleWeek](https://roleweek.com/?utm_source=github&utm_medium=tech2027),
 
 **Report a wrong row:** [open an issue](https://github.com/DPWonder/Summer-2027-Tech-Internships-and-New-Grad-Jobs/issues/new) with the company and the role: closed, wrong pay, wrong place, not a tech job.
 
-**Open data:** [tech-internships-and-new-grad-jobs-2027.csv](tech-internships-and-new-grad-jobs-2027.csv) holds all 1,430 rows of both pages, free to reuse with a link to RoleWeek. The postings themselves belong to the employers.
+**Open data:** [tech-internships-and-new-grad-jobs-2027.csv](tech-internships-and-new-grad-jobs-2027.csv) holds all 1,429 rows of both pages, free to reuse with a link to RoleWeek. The postings themselves belong to the employers.
 
 **Visa:** the column gives what the posting itself says. RoleWeek does not decide who qualifies, and this is not legal advice.
 
