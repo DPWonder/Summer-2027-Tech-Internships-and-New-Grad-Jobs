@@ -72,6 +72,6 @@
 | **U-Haul** · [Software Development Spring Internship](https://roleweek.com/job/software-development-spring-internship-u-haul-phoenix-af15f923/?utm_source=github&utm_medium=tech2027) · [Apply](https://uhaul.wd1.myworkdayjobs.com/UhaulJobs/job/Phoenix-Arizona/Software-Development-Spring-Internship_R261023/apply) | Spring 2027 | $17/hr | No sponsorship | Phoenix, AZ | Dec 8 |
 
 
-[All 772 open internships](README.md) · [New grad and entry-level jobs](NEW_GRAD.md) · [Open data (CSV)](tech-internships-and-new-grad-jobs-2027.csv)
+[All 771 open internships](README.md) · [New grad and entry-level jobs](NEW_GRAD.md) · [Open data (CSV)](tech-internships-and-new-grad-jobs-2027.csv)
 
 Updated Dec 30, 2026. Kept by [RoleWeek](https://roleweek.com/?utm_source=github&utm_medium=tech2027), a free job site that reads employers' own career pages every day. A script reads each ad and writes this page, so a line can be wrong: look at the ad before you rely on it, and [tell us](https://github.com/DPWonder/Summer-2027-Tech-Internships-and-New-Grad-Jobs/issues/new) when one is.
