@@ -1,6 +1,6 @@
 # Tech Internships That Pay for Housing or the Move
 
-**30 open internships at 16 employers say that they pay toward housing or the move** (counted on Dec 30, 2026), 28 more say that they may, and 58 say that they do not. In the other 662 ads of the list our script found nothing about it.
+**30 open internships at 16 employers say that they pay toward housing or the move** (counted on Dec 30, 2026), 28 more say that they may, and 57 say that they do not. In the other 662 ads of the list our script found nothing about it.
 
 Nothing found does not mean no: ask the recruiter before you accept, and ask whether the money is taxed as pay.
 
@@ -76,7 +76,7 @@ Nothing found does not mean no: ask the recruiter before you accept, and ask whe
 | **Lucid Motors** · [Intern, Software QA Engineer, Infotainment, Summer 2027](https://roleweek.com/job/intern-software-qa-engineer-infotainment-summer-2027-lucid-motors-san-francisco-bay-area-bd019851/?utm_source=github&utm_medium=tech2027) · [Apply](https://lucidmotors.com/careers/search/5290925007?gh_jid=5290925007) | Relocation: May be provided on a case-to-case basis. |  | See ad | Newark, CA | Nov 19 |
 | **Unum Group** · [IT Intern (Summer 2027)](https://roleweek.com/job/it-intern-summer-2027-unum-group-elsewhere-2841511e/?utm_source=github&utm_medium=tech2027) · [Apply](https://unum.wd1.myworkdayjobs.com/External/job/Chattanooga-Tennessee-USA/IT-Intern--Summer-2027-_836795/apply) | Housing is not provided however Unum offers a lump-sum bonus to help with costs for the summer and will provide guidance on housing opportunities ... |  |  | Chattanooga, Portland +1 | Nov 17 |
 
-## They do not pay: 58
+## They do not pay: 57
 
 **See ad** under Visa: the ad has a line on visas, sponsorship, citizenship, a clearance or export rules that our script does not sum up.
 
@@ -88,7 +88,6 @@ Nothing found does not mean no: ask the recruiter before you accept, and ask whe
 | **Evolv Technologies** · [Applied Scientist Intern, CV & Sensor Fusion (Summer 27)](https://roleweek.com/job/applied-scientist-intern-cv-and-sensor-fusion-summer-27-evolv-technologies-boston-ebd8ce4a/?utm_source=github&utm_medium=tech2027) · [Apply](https://apply.workable.com/j/D87892FB3B/apply?utm_source=RoleWeek&utm_medium=job_board) | We do not provide relocation assistance. | $20–$27/hr |  | Waltham, MA | Dec 24 |
 | **PSEG** · [Summer 2027 IT Intern - EAPS Integration](https://roleweek.com/job/summer-2027-it-intern-eaps-integration-pseg-new-york-c766f4aa/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.pseg.com/job/Newark-Summer-2027-IT-Intern-EAPS-Integration-NJ-07101/1461230300/) | Housing, transportation, and immigration support will not be provided in association with these positions. | $38.1K–$57.2K/yr | No sponsorship | Newark, NJ | Dec 24 |
 | **PSEG** · [Summer 2027 IT Intern - Meter to Cash Team](https://roleweek.com/job/summer-2027-it-intern-meter-to-cash-team-pseg-new-york-4a8deb39/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.pseg.com/job/Newark-Summer-2027-IT-Intern-Meter-to-Cash-Team-NJ-07101/1461229500/) | Housing, transportation, and immigration support will not be provided in association with these positions. | $38.1K–$57.2K/yr | No sponsorship | Newark, NJ | Dec 24 |
-| **Motorola Solutions** · [Data Scientist (Summer 2027 Internship)](https://roleweek.com/job/data-scientist-summer-2027-internship-motorola-solutions-chicago-d83dc5f6/?utm_source=github&utm_medium=tech2027) · [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist--Summer-2027-Internship-_R71914/apply) | Relocation Provided: None | $24–$26/hr | No sponsorship | Schaumburg, IL | Dec 23 |
 | **Takeda** · [2027 Summer Internship Program: Manufacturing Science AI/ML Intern](https://roleweek.com/job/2027-summer-internship-program-manufacturing-science-ai-ml-takeda-elsewhere-ecd19bf0/?utm_source=github&utm_medium=tech2027) · [Apply](https://takeda.wd502.myworkdayjobs.com/External/job/USA---IL---Round-Lake---Drug-Delivery/XMLNAME-2027-Summer-Internship-Program--Manufacturing-Science-AI-ML-Intern_R0193740/apply) | Takeda does not provide a housing stipend or relocation support for the U.S. | $21–$46/hr | No sponsorship | Round Lake, IL | Dec 23 |
 | **Evolv Technologies** · [ML Engineer Intern, Edge AI & Model Optimization (Summer 27)](https://roleweek.com/job/ml-engineer-intern-edge-ai-and-model-optimization-summer-27-evolv-technologies-boston-223801a9/?utm_source=github&utm_medium=tech2027) · [Apply](https://apply.workable.com/j/46D1F60503/apply?utm_source=RoleWeek&utm_medium=job_board) | We do not provide relocation assistance. | $20–$27/hr |  | Waltham, MA | Dec 23 |
 | **Motorola Solutions** · [Software System Technologist Intern (Summer 2027 Internship)](https://roleweek.com/job/software-system-technologist-intern-summer-2027-internship-motorola-solutions-chicago-db2ab374/?utm_source=github&utm_medium=tech2027) · [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Software-System-Technologist-Intern--Summer-2027-Internship-_R70840/apply) | Relocation Provided: None | $20.70–$24.10/hr | No sponsorship | 2 locations | Dec 22 |
@@ -142,6 +141,6 @@ Nothing found does not mean no: ask the recruiter before you accept, and ask whe
 | **Biohub** · [AI Research Scientist Intern](https://roleweek.com/job/ai-research-scientist-intern-biohub-san-francisco-bay-area-cd4646e5/?utm_source=github&utm_medium=tech2027) · [Apply](https://job-boards.greenhouse.io/biohub/jobs/8400682#application-form) | Interns are responsible for securing and covering the cost of their housing for the duration of the internship. | $64.42–$88.32/hr | No sponsorship | Redwood City, New York | Nov 20 |
 
 
-[All 778 open internships](README.md) · [New grad and entry-level jobs](NEW_GRAD.md) · [Open data (CSV)](tech-internships-and-new-grad-jobs-2027.csv)
+[All 777 open internships](README.md) · [New grad and entry-level jobs](NEW_GRAD.md) · [Open data (CSV)](tech-internships-and-new-grad-jobs-2027.csv)
 
 Updated Dec 30, 2026. Kept by [RoleWeek](https://roleweek.com/?utm_source=github&utm_medium=tech2027), a free job site that reads employers' own career pages every day. A script reads each ad and writes this page, so a line can be wrong: look at the ad before you rely on it, and [tell us](https://github.com/DPWonder/Summer-2027-Tech-Internships-and-New-Grad-Jobs/issues/new) when one is.
