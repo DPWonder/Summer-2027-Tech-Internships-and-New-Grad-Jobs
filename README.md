@@ -1,14 +1,14 @@
 # Summer 2027 Tech Internships and New Grad Jobs in the US and Canada
 
-**778 tech internships and [652 new grad and entry-level jobs](NEW_GRAD.md) are open now in the US and Canada**, with the pay (471 of the internships) and the visa rules (172) when the ad gives them. 255 of the internships name Summer 2027.
+**777 tech internships and [652 new grad and entry-level jobs](NEW_GRAD.md) are open now in the US and Canada**, with the pay (470 of the internships) and the visa rules (171) when the ad gives them. 254 of the internships name Summer 2027.
 
-Updated Dec 30, 2026: 768 of the 778 were seen open on the employer's own site in the 24 hours before.
+Updated Dec 30, 2026: 767 of the 777 were seen open on the employer's own site in the 24 hours before.
 
-**Go to:** [New this week](#new-this-week) 57 · [Software (SWE)](#software-engineering-internships-swe) 222 · [Data science](#data-science-and-data-engineering-internships) 106 · [Machine learning and AI](#machine-learning-and-ai-internships) 206 · [Cybersecurity](#cybersecurity-internships) 63 · [IT](#it-and-infrastructure-internships) 65 · [Embedded](#embedded-firmware-and-fpga-internships) 33 · [Canada](#internships-in-canada) 83 · [Closing dates](CLOSING_SOON.md) 23 · [New ones by email](https://roleweek.com/internships/?utm_source=github&utm_medium=tech2027) · [Ask for a field, a city or a term](https://github.com/DPWonder/Summer-2027-Tech-Internships-and-New-Grad-Jobs/issues/1)
+**Go to:** [New this week](#new-this-week) 56 · [Software (SWE)](#software-engineering-internships-swe) 222 · [Data science](#data-science-and-data-engineering-internships) 105 · [Machine learning and AI](#machine-learning-and-ai-internships) 206 · [Cybersecurity](#cybersecurity-internships) 63 · [IT](#it-and-infrastructure-internships) 65 · [Embedded](#embedded-firmware-and-fpga-internships) 33 · [Canada](#internships-in-canada) 83 · [Closing dates](CLOSING_SOON.md) 23 · [New ones by email](https://roleweek.com/internships/?utm_source=github&utm_medium=tech2027) · [Ask for a field, a city or a term](https://github.com/DPWonder/Summer-2027-Tech-Internships-and-New-Grad-Jobs/issues/1)
 
 ## New this week
 
-57 internships posted in the last 7 days, newest first. The title opens the job on RoleWeek, **Apply** the employer's own page. **See ad** under Visa: the ad has a line on visas, sponsorship, citizenship, a clearance or export rules that our script does not sum up. An empty cell: our script found nothing, so look in the ad.
+56 internships posted in the last 7 days, newest first. The title opens the job on RoleWeek, **Apply** the employer's own page. **See ad** under Visa: the ad has a line on visas, sponsorship, citizenship, a clearance or export rules that our script does not sum up. An empty cell: our script found nothing, so look in the ad.
 
 | Company and role | Pay | Visa | Location | Posted |
 | --- | --- | --- | --- | --- |
@@ -68,9 +68,8 @@ Updated Dec 30, 2026: 768 of the 778 were seen open on the employer's own site i
 | **Cummins** · [Information Technology Summer Internship Positions](https://roleweek.com/job/information-technology-summer-internship-positions-cummins-elsewhere-4ff8f80d/?utm_source=github&utm_medium=tech2027) · [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444402?utm_medium=jobboard&utm_source=RoleWeek) |  | See ad | Columbus, IN | Dec 24 |
 | **PSEG** · [Summer 2027 IT Intern - Meter to Cash Team](https://roleweek.com/job/summer-2027-it-intern-meter-to-cash-team-pseg-new-york-4a8deb39/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.pseg.com/job/Newark-Summer-2027-IT-Intern-Meter-to-Cash-Team-NJ-07101/1461229500/) | $38.1K–$57.2K/yr | No sponsorship | Newark, NJ | Dec 24 |
 | **Micron** · [Intern - AI Hardware and Memory Systems](https://roleweek.com/job/intern-ai-hardware-and-memory-systems-micron-elsewhere-66dfd365/?utm_source=github&utm_medium=tech2027) · [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Folsom-CA/Intern---AI-Hardware-and-Memory-Systems_JR111017/apply) | $50.24/hr |  | Folsom, CA | Dec 23 |
-| **Motorola Solutions** · [Data Scientist (Summer 2027 Internship)](https://roleweek.com/job/data-scientist-summer-2027-internship-motorola-solutions-chicago-d83dc5f6/?utm_source=github&utm_medium=tech2027) · [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist--Summer-2027-Internship-_R71914/apply) | $24–$26/hr | No sponsorship | Schaumburg, IL | Dec 23 |
 
-**Other ways to look:** [Is it too late? We counted](IS_IT_TOO_LATE.md) · [Start in January to April](SPRING_2027.md) 55 · [For first- and second-year students](FIRST_AND_SECOND_YEAR.md) 99 · [Housing or the move paid](HOUSING.md) 30 · [Closing days in your calendar](CLOSING_SOON.md)
+**Other ways to look:** [Is it too late? We counted](IS_IT_TOO_LATE.md) · [Start in January to April](SPRING_2027.md) 55 · [Housing or the move paid](HOUSING.md) 30 · [Closing days in your calendar](CLOSING_SOON.md)
 
 **By email:** [RoleWeek's internships page](https://roleweek.com/internships/?utm_source=github&utm_medium=tech2027) sends new ones as they appear, at most one email a day. Free, no account.
 
@@ -309,7 +308,7 @@ Updated Dec 30, 2026: 768 of the 778 were seen open on the employer's own site i
 
 ## Data science and data engineering internships
 
-106 open. Newest first. Roles in Canada are in their own list.
+105 open. Newest first. Roles in Canada are in their own list.
 
 | Company and role | Pay | Visa | Location | Posted |
 | --- | --- | --- | --- | --- |
@@ -320,7 +319,6 @@ Updated Dec 30, 2026: 768 of the 778 were seen open on the employer's own site i
 | **Blackstone** · [2027 Blackstone Investment Data Science Summer Analyst](https://roleweek.com/job/2027-blackstone-investment-data-science-summer-analyst-blackstone-new-york-5445098c/?utm_source=github&utm_medium=tech2027) · [Apply](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/New-York/XMLNAME-2027-Data-Science-Summer-Analyst_44862/apply) | $110K/yr |  | New York | Dec 28 |
 | **Arienscompany** · [Data Scientist Intern](https://roleweek.com/job/data-scientist-intern-arienscompany-elsewhere-1cbdbf58/?utm_source=github&utm_medium=tech2027) · [Apply](https://arienscompany.wd5.myworkdayjobs.com/External/job/Ariens-BW-Office-Building-The-Foundry/Data-Scientist-Intern_R-04360/apply) |  | No sponsorship | Elsewhere in the US & Canada | Dec 28 |
 | **Cologix** · [Summer Internship: Business Intelligence & Data Analytics](https://roleweek.com/job/summer-internship-business-intelligence-and-data-analytics-cologix-washington-dc-3d1087d5/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.lever.co/cologix/f1f41a6a-05d0-45d2-9c69-a32a69b39ade/apply?lever-origin=applied&lever-source%5B%5D=RoleWeek) | $23/hr | No sponsorship | Ashburn, Denver +1 (remote) | Dec 28 |
-| **Motorola Solutions** · [Data Scientist (Summer 2027 Internship)](https://roleweek.com/job/data-scientist-summer-2027-internship-motorola-solutions-chicago-d83dc5f6/?utm_source=github&utm_medium=tech2027) · [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist--Summer-2027-Internship-_R71914/apply) | $24–$26/hr | No sponsorship | Schaumburg, IL | Dec 23 |
 | **Neurocrine** · [Clinical Solutions Data Engineering Intern](https://roleweek.com/job/clinical-solutions-data-engineering-intern-neurocrine-san-diego-fbb72b75/?utm_source=github&utm_medium=tech2027) · [Apply](https://neurocrine.wd5.myworkdayjobs.com/Neurocrinecareers/job/US-CA-San-Diego/Clinical-Solutions-Data-Engineering-Intern_R7597/apply) | $21–$28.12/hr |  | San Diego, CA | Dec 23 |
 | **Weave** · [Data Engineer Intern](https://roleweek.com/job/data-engineer-intern-weave-salt-lake-city-a2e20cee/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.ashbyhq.com/weave/913a3ccc-03cb-4431-b069-0a351b5eabb8/application?utm_source=roleweek&utm_medium=job_board) |  |  | Lehi, UT | Dec 23 |
 | **Neurocrine** · [Data Platform Intern](https://roleweek.com/job/data-platform-intern-neurocrine-san-diego-53980343/?utm_source=github&utm_medium=tech2027) · [Apply](https://neurocrine.wd5.myworkdayjobs.com/Neurocrinecareers/job/US-CA-San-Diego/Data-Platform-Intern_R7596/apply) | $21–$28.12/hr |  | San Diego, CA | Dec 23 |
@@ -911,7 +909,7 @@ Kept by [RoleWeek](https://roleweek.com/?utm_source=github&utm_medium=tech2027),
 
 **Report a wrong row:** [open an issue](https://github.com/DPWonder/Summer-2027-Tech-Internships-and-New-Grad-Jobs/issues/new) with the company and the role: closed, wrong pay, wrong place, not a tech job.
 
-**Open data:** [tech-internships-and-new-grad-jobs-2027.csv](tech-internships-and-new-grad-jobs-2027.csv) holds all 1,430 rows of both pages, free to reuse with a link to RoleWeek. The postings themselves belong to the employers.
+**Open data:** [tech-internships-and-new-grad-jobs-2027.csv](tech-internships-and-new-grad-jobs-2027.csv) holds all 1,429 rows of both pages, free to reuse with a link to RoleWeek. The postings themselves belong to the employers.
 
 **Visa:** the column gives what the posting itself says. RoleWeek does not decide who qualifies, and this is not legal advice.
 
