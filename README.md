@@ -1,10 +1,10 @@
 # Summer 2027 Tech Internships and New Grad Jobs in the US and Canada
 
-**772 tech internships and [650 new grad and entry-level jobs](NEW_GRAD.md) are open now in the US and Canada**, with the pay (465 of the internships) and the visa rules (171) when the ad gives them. 249 of the internships name Summer 2027.
+**771 tech internships and [650 new grad and entry-level jobs](NEW_GRAD.md) are open now in the US and Canada**, with the pay (464 of the internships) and the visa rules (171) when the ad gives them. 249 of the internships name Summer 2027.
 
-Updated Dec 30, 2026: 762 of the 772 were seen open on the employer's own site in the 24 hours before.
+Updated Dec 30, 2026: 761 of the 771 were seen open on the employer's own site in the 24 hours before.
 
-**Go to:** [New this week](#new-this-week) 51 · [Software (SWE)](#software-engineering-internships-swe) 222 · [Data science](#data-science-and-data-engineering-internships) 105 · [Machine learning and AI](#machine-learning-and-ai-internships) 205 · [Cybersecurity](#cybersecurity-internships) 63 · [IT](#it-and-infrastructure-internships) 65 · [Embedded](#embedded-firmware-and-fpga-internships) 33 · [Canada](#internships-in-canada) 79 · [Closing dates](CLOSING_SOON.md) 23 · [New ones by email](https://roleweek.com/internships/?utm_source=github&utm_medium=tech2027) · [Ask for a field, a city or a term](https://github.com/DPWonder/Summer-2027-Tech-Internships-and-New-Grad-Jobs/issues/1)
+**Go to:** [New this week](#new-this-week) 51 · [Software (SWE)](#software-engineering-internships-swe) 222 · [Data science](#data-science-and-data-engineering-internships) 105 · [Machine learning and AI](#machine-learning-and-ai-internships) 205 · [Cybersecurity](#cybersecurity-internships) 63 · [IT](#it-and-infrastructure-internships) 65 · [Embedded](#embedded-firmware-and-fpga-internships) 33 · [Canada](#internships-in-canada) 78 · [Closing dates](CLOSING_SOON.md) 29 · [New ones by email](https://roleweek.com/internships/?utm_source=github&utm_medium=tech2027) · [Ask for a field, a city or a term](https://github.com/DPWonder/Summer-2027-Tech-Internships-and-New-Grad-Jobs/issues/1)
 
 ## New this week
 
@@ -64,7 +64,7 @@ Updated Dec 30, 2026: 762 of the 772 were seen open on the employer's own site i
 | **PSEG** · [Summer 2027 IT Intern - Meter to Cash Team](https://roleweek.com/job/summer-2027-it-intern-meter-to-cash-team-pseg-new-york-4a8deb39/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.pseg.com/job/Newark-Summer-2027-IT-Intern-Meter-to-Cash-Team-NJ-07101/1461229500/) | $38.1K–$57.2K/yr | No sponsorship | Newark, NJ | Dec 24 |
 | **Micron** · [Intern - AI Hardware and Memory Systems](https://roleweek.com/job/intern-ai-hardware-and-memory-systems-micron-elsewhere-66dfd365/?utm_source=github&utm_medium=tech2027) · [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Folsom-CA/Intern---AI-Hardware-and-Memory-Systems_JR111017/apply) | $50.24/hr |  | Folsom, CA | Dec 23 |
 
-**Other ways to look:** [Is it too late? We counted](IS_IT_TOO_LATE.md) · [Start in January to April](SPRING_2027.md) 55 · [Housing or the move paid](HOUSING.md) 33 · [Closing days in your calendar](CLOSING_SOON.md)
+**Other ways to look:** [Is it too late? We counted](IS_IT_TOO_LATE.md) · [Start in January to April](SPRING_2027.md) 55 · [For first- and second-year students](FIRST_AND_SECOND_YEAR.md) 98 · [Housing or the move paid](HOUSING.md) 33 · [Closing days in your calendar](CLOSING_SOON.md)
 
 **By email:** [RoleWeek's internships page](https://roleweek.com/internships/?utm_source=github&utm_medium=tech2027) sends new ones as they appear, at most one email a day. Free, no account.
 
@@ -809,7 +809,7 @@ Updated Dec 30, 2026: 762 of the 772 were seen open on the employer's own site i
 
 ## Internships in Canada
 
-79 open. All fields, newest first.
+78 open. All fields, newest first.
 
 | Company and role | Pay | Visa | Location | Posted |
 | --- | --- | --- | --- | --- |
@@ -833,7 +833,6 @@ Updated Dec 30, 2026: 762 of the 772 were seen open on the employer's own site i
 | **Jonas Software** · [AI Software Engineering Intern](https://roleweek.com/job/ai-software-engineering-intern-jonas-software-toronto-68dde77b/?utm_source=github&utm_medium=tech2027) · [Apply](https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareCanada/job/Canada---Markham---Ontario/AI-Software-Engineering-Intern_R55999-1/apply) |  |  | Markham, ON | Dec 21 |
 | **Talent Management Solution** · [AI Software Engineering Intern](https://roleweek.com/job/ai-software-engineering-intern-talent-management-solution-toronto-cbc4c4d1/?utm_source=github&utm_medium=tech2027) · [Apply](https://talentmanagementsolution.wd3.myworkdayjobs.com/CORA_Group/job/Canada---Markham---Ontario/AI-Software-Engineering-Intern_R55999/apply) |  |  | Markham, ON | Dec 21 |
 | **Motorola Solutions** · [Firmware Validation, Co-Op](https://roleweek.com/job/firmware-validation-co-op-motorola-solutions-vancouver-51bda1e0/?utm_source=github&utm_medium=tech2027) · [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Vancouver-Canada/Firmware-Validation--Co-Op_R71836/apply) | CA$45.6K–CA$66K/yr |  | Vancouver, Canada | Dec 18 |
-| **Canada Life** · [Canada Life + Lime Connect DevOps & Technology Summer Internship & Scholarship Award](https://roleweek.com/job/canada-life-plus-lime-connect-devops-and-technology-summer-canada-life-elsewhere-d61a0a10/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.canadalife.com/job/Winnipeg-Canada-Life-%2B-Lime-Connect-DevOps-&-Technology-Summer-Internship-&-Scholarship-Award-MB/1271689401/) | CA$41.1K–CA$58.6K/yr |  | Winnipeg, MB | Dec 18 |
 | **Microsoft** · [2027 Summer Co-Ops - Data Analytics - Demonware](https://roleweek.com/job/2027-summer-co-ops-data-analytics-demonware-vancouver-microsoft-vancouver-d8b6afc5/?utm_source=github&utm_medium=tech2027) · [Apply](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Vancouver/XMLNAME-2027-Summer-Co-Ops---Data-Analytics---Demonware--Vancouver-_R028406/apply) | CA$45.2K–CA$95.7K/yr |  | Vancouver | Dec 18 |
 | **Microsoft** · [2027 Summer Co-Ops - Software Development - Demonware](https://roleweek.com/job/2027-summer-co-ops-software-development-demonware-vancouver-microsoft-vancouver-0d61d448/?utm_source=github&utm_medium=tech2027) · [Apply](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Vancouver/XMLNAME-2027-Summer-Co-Ops---Software-Development---Demonware--Vancouver-_R028404/apply) | CA$45.2K–CA$95.7K/yr |  | Vancouver | Dec 18 |
 | **Eaton** · [Intern, Software Engineering (12-month)](https://roleweek.com/job/intern-software-engineering-12-month-burlington-on-eaton-toronto-803d4055/?utm_source=github&utm_medium=tech2027) · [Apply](https://eaton.eightfold.ai/careers/job/687240420337?domain=eaton.com) | CA$25–CA$30/hr | No sponsorship | Burlington, ON | Dec 18 |
@@ -899,7 +898,7 @@ Kept by [RoleWeek](https://roleweek.com/?utm_source=github&utm_medium=tech2027),
 
 **Report a wrong row:** [open an issue](https://github.com/DPWonder/Summer-2027-Tech-Internships-and-New-Grad-Jobs/issues/new) with the company and the role: closed, wrong pay, wrong place, not a tech job.
 
-**Open data:** [tech-internships-and-new-grad-jobs-2027.csv](tech-internships-and-new-grad-jobs-2027.csv) holds all 1,422 rows of both pages, free to reuse with a link to RoleWeek. The postings themselves belong to the employers.
+**Open data:** [tech-internships-and-new-grad-jobs-2027.csv](tech-internships-and-new-grad-jobs-2027.csv) holds all 1,421 rows of both pages, free to reuse with a link to RoleWeek. The postings themselves belong to the employers.
 
 **Visa:** the column gives what the posting itself says. RoleWeek does not decide who qualifies, and this is not legal advice.
 
