@@ -1,10 +1,10 @@
 # New Grad and Entry-Level Tech Jobs in the US and Canada
 
-**652 new grad and entry-level tech jobs are open now in the US and Canada**, with the pay (451 of the jobs) and the visa rules (259) when the ad gives them. The [777 internships](README.md) are on the first page.
+**650 new grad and entry-level tech jobs are open now in the US and Canada**, with the pay (449 of the jobs) and the visa rules (258) when the ad gives them. The [772 internships](README.md) are on the first page.
 
-Updated Dec 30, 2026: 643 of the 652 were seen open on the employer's own site in the 24 hours before.
+Updated Dec 30, 2026: 641 of the 650 were seen open on the employer's own site in the 24 hours before.
 
-**Go to:** [New this week](#new-this-week) 43 · [New grad titles](#new-grad-and-early-career-jobs) 54 · [Software (SWE)](#entry-level-software-engineering-jobs) 283 · [Data science](#entry-level-data-science-and-data-engineering-jobs) 53 · [Machine learning and AI](#entry-level-machine-learning-and-ai-jobs) 49 · [Cybersecurity](#entry-level-cybersecurity-jobs) 71 · [IT](#entry-level-it-and-infrastructure-jobs) 89 · [Embedded](#entry-level-embedded-and-firmware-jobs) 15 · [Canada](#new-grad-and-entry-level-jobs-in-canada) 38 · [New ones by email](https://roleweek.com/entry-level/?utm_source=github&utm_medium=tech2027)
+**Go to:** [New this week](#new-this-week) 43 · [New grad titles](#new-grad-and-early-career-jobs) 54 · [Software (SWE)](#entry-level-software-engineering-jobs) 282 · [Data science](#entry-level-data-science-and-data-engineering-jobs) 53 · [Machine learning and AI](#entry-level-machine-learning-and-ai-jobs) 49 · [Cybersecurity](#entry-level-cybersecurity-jobs) 70 · [IT](#entry-level-it-and-infrastructure-jobs) 89 · [Embedded](#entry-level-embedded-and-firmware-jobs) 15 · [Canada](#new-grad-and-entry-level-jobs-in-canada) 38 · [New ones by email](https://roleweek.com/entry-level/?utm_source=github&utm_medium=tech2027)
 
 ## New this week
 
@@ -123,7 +123,7 @@ Updated Dec 30, 2026: 643 of the 652 were seen open on the employer's own site i
 
 ## Entry-level software engineering jobs
 
-283 open. Newest first. Roles in Canada are in their own list.
+282 open. Newest first. Roles in Canada are in their own list.
 
 | Company and role | Pay | Visa | Location | Posted |
 | --- | --- | --- | --- | --- |
@@ -370,7 +370,6 @@ Updated Dec 30, 2026: 643 of the 652 were seen open on the employer's own site i
 | **Serko** · [Software Engineer 1](https://roleweek.com/job/software-engineer-1-serko-seattle-63986187/?utm_source=github&utm_medium=tech2027) · [Apply](https://apply.workable.com/j/2BD3D4F4DE/apply?utm_source=RoleWeek&utm_medium=job_board) | $90K–$110K/yr |  | Seattle, WA | Nov 24 |
 | **Landis+Gyr** · [Technical Implementation Engineer I](https://roleweek.com/job/technical-implementation-engineer-i-landis-plus-gyr-atlanta-c2e95af5/?utm_source=github&utm_medium=tech2027) · [Apply](https://careers.landisgyr.com/job/Alpharetta-Technical-Implementation-Engineer-I-GA-30004/1459872533/) | $76.4K–$92K/yr |  | Alpharetta, GA | Nov 24 |
 | **Compass Group** · [IT Field Engineer \| T-Mobile Arena](https://roleweek.com/job/it-field-engineer-t-mobile-arena-compass-group-elsewhere-c0adcf82/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.compassgroupcareers.com/United_States/job/Las-Vegas-IT-Field-Engineer-T-Mobile-Arena-NV-89158-9309/1453274900/) | $25/hr |  | Las Vegas, NV | Nov 24 |
-| **QuikTrip** · [Software Engineer I](https://roleweek.com/job/software-engineer-i-quiktrip-elsewhere-d34ff2f2/?utm_source=github&utm_medium=tech2027) · [Apply](https://careers.quiktrip.com/QuikTrip/job/Tulsa-Software-Engineer-I-OK-74134/1452959900/) | $90.6K–$113.3K/yr |  | Tulsa, OK | Nov 24 |
 | **Booz Allen** · [Agentic Forward Deployed Engineer](https://roleweek.com/job/agentic-forward-deployed-engineer-booz-allen-washington-dc-a106b64a/?utm_source=github&utm_medium=tech2027) · [Apply](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/Agentic-Forward-Deployed-Engineer_R0254189/apply) | $99K–$225K/yr | Needs clearance | McLean, Arlington +1 | Nov 24 |
 | **Target** · [Android Engineer - Stores Mobile App](https://roleweek.com/job/android-engineer-stores-mobile-app-target-minneapolis-36aaa258/?utm_source=github&utm_medium=tech2027) · [Apply](https://target.wd5.myworkdayjobs.com/targetcareers/job/7000-Target-Pkwy-NNCD-0375-Brooklyn-ParkMN-55445/Android-Engineer---Stores-Mobile-App_R0000482045/apply) | $75.4K–$135.7K/yr |  | Brooklyn Park, MN | Nov 24 |
 | **Veeva Systems** · [Associate Software Engineer - 2027 Start Dates](https://roleweek.com/job/associate-software-engineer-2027-start-dates-veeva-systems-raleigh-durham-38e55089/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.lever.co/veeva/7272b636-1a5e-4e4b-a0af-763d2951429f/apply?lever-origin=applied&lever-source%5B%5D=RoleWeek) |  | No sponsorship | Raleigh, NC | Nov 24 |
@@ -529,7 +528,7 @@ Updated Dec 30, 2026: 643 of the 652 were seen open on the employer's own site i
 
 ## Entry-level cybersecurity jobs
 
-71 open. Newest first. Roles in Canada are in their own list.
+70 open. Newest first. Roles in Canada are in their own list.
 
 | Company and role | Pay | Visa | Location | Posted |
 | --- | --- | --- | --- | --- |
@@ -585,7 +584,6 @@ Updated Dec 30, 2026: 643 of the 652 were seen open on the employer's own site i
 | **True Zero Technologies** · [Cyber Defense Analyst - Jr](https://roleweek.com/job/cyber-defense-analyst-jr-true-zero-technologies-washington-dc-1319bd32/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.lever.co/truezerotech/f0a00ce0-a16d-42f1-b5da-f4df16820f0c/apply?lever-origin=applied&lever-source%5B%5D=RoleWeek) |  |  | Washington, DC | Nov 25 |
 | **RTX** · [Jr. Information Systems Security Officer (SAP ISSO)](https://roleweek.com/job/jr-information-systems-security-officer-sap-isso-rtx-elsewhere-da3e4626/?utm_source=github&utm_medium=tech2027) · [Apply](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-139--855-35Th-St-NE--BLDG-139/Information-Systems-Security-Officer--ISSO-_01891509/apply) | $68.9K–$131.1K/yr | US citizens only | Cedar Rapids, IA | Nov 25 |
 | **ActioNet** · [Security Analyst (Entry-Level)](https://roleweek.com/job/security-analyst-entry-level-actionet-washington-dc-0b3d2473/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.jobvite.com/actionet/job/oIF8AfwP/apply?__jvst=Job%20Board&__jvsd=RoleWeek) | $55K–$75K/yr |  | Vienna, VA | Nov 24 |
-| **Amazon** · [Security Industry Specialist I, Data Center Security, US ADC Advanced Security System Engineering Team (Asset)](https://roleweek.com/job/security-industry-specialist-i-data-center-security-us-adc-amazon-seattle-7c41f161/?utm_source=github&utm_medium=tech2027) · [Apply](https://www.amazon.jobs/en/jobs/10610628/security-industry-specialist-i-data-center-security-us-adc-advanced-security-system-engineering-team-asset) | $95.3K–$166.9K/yr | Needs clearance | Bellevue, Seattle +4 | Nov 24 |
 | **asymmetric.re** · [Associate Security Engineer - IT](https://roleweek.com/job/associate-security-engineer-it-asymmetric-re-remote-4d9bd94b/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.ashbyhq.com/asymmetric.re/34a2fb22-456c-4466-b7e0-d947a17f5c0d/application?utm_source=roleweek&utm_medium=job_board) |  |  | AMER (remote) | Nov 24 |
 | **Pendo** · [Associate Security Engineer](https://roleweek.com/job/associate-security-engineer-pendo-raleigh-durham-4938b5cd/?utm_source=github&utm_medium=tech2027) · [Apply](https://job-boards.greenhouse.io/pendo/jobs/8940085002#application-form) | $88.8K–$106.5K/yr |  | Raleigh, NC | Nov 23 |
 | **Athena Health** · [Associate Application Security Engineer](https://roleweek.com/job/associate-application-security-engineer-athena-health-remote-a9a58a7e/?utm_source=github&utm_medium=tech2027) · [Apply](https://athenahealth.wd1.myworkdayjobs.com/External/job/Remote---MA/Associate-Application-Security-Engineer_R15689/apply) | $96K–$162K/yr | No sponsorship | US (remote) | Nov 23 |
@@ -774,7 +772,7 @@ Kept by [RoleWeek](https://roleweek.com/?utm_source=github&utm_medium=tech2027),
 
 **Report a wrong row:** [open an issue](https://github.com/DPWonder/Summer-2027-Tech-Internships-and-New-Grad-Jobs/issues/new) with the company and the role: closed, wrong pay, wrong place, not a tech job.
 
-**Open data:** [tech-internships-and-new-grad-jobs-2027.csv](tech-internships-and-new-grad-jobs-2027.csv) holds all 1,429 rows of both pages, free to reuse with a link to RoleWeek. The postings themselves belong to the employers.
+**Open data:** [tech-internships-and-new-grad-jobs-2027.csv](tech-internships-and-new-grad-jobs-2027.csv) holds all 1,422 rows of both pages, free to reuse with a link to RoleWeek. The postings themselves belong to the employers.
 
 **Visa:** the column gives what the posting itself says. RoleWeek does not decide who qualifies, and this is not legal advice.
 
