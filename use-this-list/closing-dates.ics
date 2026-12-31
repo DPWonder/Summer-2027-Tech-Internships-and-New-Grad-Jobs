@@ -10,26 +10,9 @@ X-WR-CALDESC:Open tech internships in the US and Canada whose ad names the
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:biologics-engineering-intern-benchmarking-ai-guided-astrazeneca-washin
- gton-dc-e5e32f7c.roleweek
-DTSTAMP:20261230T120000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:Last day to apply: AstraZeneca\, Biologics Engineering Intern: Ben
- chmarking AI-Guided Bispecific Antibody Design and Characterization
-LOCATION:Gaithersburg\, MD
-DESCRIPTION:$37–$39/hr. The day is the employer's and can move. https://
- roleweek.com/job/biologics-engineering-intern-benchmarking-ai-guided-astr
- azeneca-washington-dc-e5e32f7c/?utm_source=github&utm_medium=tech2027
-URL:https://roleweek.com/job/biologics-engineering-intern-benchmarking-ai-
- guided-astrazeneca-washington-dc-e5e32f7c/?utm_source=github&utm_medium=t
- ech2027
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ai-implementation-support-intern-taulia-san-francisco-bay-area-084865c
  e.roleweek
-DTSTAMP:20261230T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Last day to apply: Taulia\, AI Implementation Support Intern
@@ -44,7 +27,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ai-research-scientist-intern-biohub-san-francisco-bay-area-cd4646e5.ro
  leweek
-DTSTAMP:20261230T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Last day to apply: Biohub\, AI Research Scientist Intern
@@ -59,7 +42,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:summer-internship-data-engineering-and-data-science-capital-technology
  -group-washington-dc-eb9ab133.roleweek
-DTSTAMP:20261230T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Last day to apply: Capital Technology Group\, Summer Internship - 
@@ -76,7 +59,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:summer-internship-software-development-capital-technology-group-washin
  gton-dc-49f7213b.roleweek
-DTSTAMP:20261230T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Last day to apply: Capital Technology Group\, Summer Internship - 
@@ -93,7 +76,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:process-development-ai-and-data-science-engineering-intern-astrazeneca
  -los-angeles-242ea0c0.roleweek
-DTSTAMP:20261230T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Last day to apply: AstraZeneca\, Process Development AI & Data Sci
@@ -109,7 +92,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:data-developer-intern-precision-drilling-elsewhere-c3045b84.roleweek
-DTSTAMP:20261230T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Last day to apply: Precision Drilling\, Data Developer Intern
@@ -124,7 +107,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:it-systems-and-endpoint-intern-precision-drilling-elsewhere-85bd8c01.r
  oleweek
-DTSTAMP:20261230T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Last day to apply: Precision Drilling\, IT Systems & Endpoint Inte
@@ -139,7 +122,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:network-analyst-intern-precision-drilling-elsewhere-728bd761.roleweek
-DTSTAMP:20261230T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Last day to apply: Precision Drilling\, Network Analyst - Intern
@@ -154,7 +137,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sap-basis-and-security-intern-precision-drilling-elsewhere-193a25df.ro
  leweek
-DTSTAMP:20261230T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Last day to apply: Precision Drilling\, SAP Basis & Security - Int
@@ -170,7 +153,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:software-engineering-intern-precision-drilling-elsewhere-2ed1e101.role
  week
-DTSTAMP:20261230T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Last day to apply: Precision Drilling\, Software Engineering Inter
@@ -186,7 +169,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wealth-management-data-analytics-internship-co-op-summer-scotiabank-to
  ronto-346e2033.roleweek
-DTSTAMP:20261230T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Last day to apply: Scotiabank\, Wealth Management - Data Analytics
@@ -202,7 +185,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:data-engineering-intern-angi-remote-b283d75f.roleweek
-DTSTAMP:20261230T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Last day to apply: Angi\, Data Engineering Intern
@@ -217,7 +200,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:analyst-intern-software-engineering-innovation-coe-2027-deloitte-toron
  to-3ef0a357.roleweek
-DTSTAMP:20261230T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Last day to apply: Deloitte\, Analyst Intern\, Software Engineerin
@@ -234,7 +217,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:t-and-t-cyber-co-op-intern-2027-multiple-locations-deloitte-toronto-83
  7600d9.roleweek
-DTSTAMP:20261230T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Last day to apply: Deloitte\, T&T - Cyber - Co-op/Intern 2027 - Mu
@@ -250,7 +233,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tech-and-transformation-ai-and-data-data-modernization-and-deloitte-mo
  ntreal-8091432a.roleweek
-DTSTAMP:20261230T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Last day to apply: Deloitte\, Tech & Transformation - AI & Data - 
@@ -268,7 +251,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:graduate-administrative-intern-ucla-health-information-ucla-health-los
  -angeles-7c75b09f.roleweek
-DTSTAMP:20261230T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Last day to apply: UCLA Health\, Graduate Administrative Intern - 
@@ -286,7 +269,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:summer-2027-co-op-computer-science-and-it-durham-region-ontario-power-
  generation-toronto-95775c2d.roleweek
-DTSTAMP:20261230T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Last day to apply: Ontario Power Generation\, Summer 2027 - Co-Op 
@@ -304,7 +287,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:summer-2027-co-op-telecommunications-and-network-ontario-power-generat
  ion-toronto-fb367b9b.roleweek
-DTSTAMP:20261230T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Last day to apply: Ontario Power Generation\, Summer 2027 - Co-Op 
@@ -321,7 +304,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:summer-it-intern-snohomish-county-pud-seattle-41f81486.roleweek
-DTSTAMP:20261230T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Last day to apply: Snohomish County PUD\, Summer IT Intern
@@ -336,7 +319,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:intern-it-and-software-engineering-summer-2027-marsdd-toronto-1190dd4d
  .roleweek
-DTSTAMP:20261230T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Last day to apply: Marsdd\, Intern\, IT & Software Engineering - S
@@ -352,7 +335,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:summer-internship-in-the-office-of-information-technology-state-bar-of
  -california-san-francisco-bay-area-ffbe52bb.roleweek
-DTSTAMP:20261230T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Last day to apply: State Bar of California\, Summer Internship in 
@@ -370,7 +353,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:summer-2027-ai-machine-learning-engineering-intern-master-s-applied-ma
  terials-san-francisco-bay-area-3bd56a00.roleweek
-DTSTAMP:20261230T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Last day to apply: Applied Materials\, Summer 2027 AI/Machine Lear
@@ -388,7 +371,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-nextgen-summer-internship-information-technology-it-sunset-studio
  s-los-angeles-ce68ed88.roleweek
-DTSTAMP:20261230T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Last day to apply: Sunset Studios\, 2027 NextGen Summer Internship
@@ -405,7 +388,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:summer-2027-it-undergraduate-internship-nyc-and-dc-brennan-center-for-
  justice-new-york-17bc24ef.roleweek
-DTSTAMP:20261230T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Last day to apply: Brennan Center for Justice\, Summer 2027 IT Und
@@ -423,7 +406,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:intern-machine-learning-and-genomics-ms-or-phd-calico-san-francisco-ba
  y-area-d473ad12.roleweek
-DTSTAMP:20261230T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Last day to apply: Calico\, Intern\, Machine Learning and Genomics
@@ -440,7 +423,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:intern-machine-learning-for-medical-imaging-and-genetics-in-calico-san
  -francisco-bay-area-1d50de16.roleweek
-DTSTAMP:20261230T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Last day to apply: Calico\, Intern\, Machine Learning for Medical 
@@ -458,7 +441,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:intern-machine-learning-for-molecule-design-ms-or-phd-calico-san-franc
  isco-bay-area-45bcc562.roleweek
-DTSTAMP:20261230T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Last day to apply: Calico\, Intern\, Machine Learning for Molecule
@@ -475,7 +458,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:data-and-ai-intern-oceanx-new-york-f4997691.roleweek
-DTSTAMP:20261230T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Last day to apply: OceanX\, Data & AI Intern
@@ -490,7 +473,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:information-technology-internship-systems-engineering-elsewhere-cbb07c
  89.roleweek
-DTSTAMP:20261230T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Last day to apply: Systems Engineering\, Information Technology In
@@ -505,7 +488,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ai-internship-summer-2027-opensesame-remote-101f531c.roleweek
-DTSTAMP:20261230T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Last day to apply: OpenSesame\, AI Internship - Summer 2027
@@ -520,7 +503,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:software-engineering-internship-summer-2027-opensesame-remote-f4279b0b
  .roleweek
-DTSTAMP:20261230T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Last day to apply: OpenSesame\, Software Engineering Internship - 
