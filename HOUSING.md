@@ -1,6 +1,6 @@
 # Tech Internships That Pay for Housing or the Move
 
-**34 open internships at 17 employers say that they pay toward housing, living costs or the move** (counted on Dec 30, 2026), 37 more say that they may, 53 say that they do not and 1 says both. In the other 646 ads of the list our script found no sentence about it.
+**34 open internships at 17 employers say that they pay toward housing, living costs or the move** (counted on Dec 30, 2026), 37 more say that they may, 53 say that they do not and 1 says both. In the other 650 ads of the list our script found no sentence about it.
 
 Nothing found does not mean no: ask the recruiter before you accept, and ask whether the money is taxed as pay. When an ad pays one thing and not another, the cell shows both sentences.
 
@@ -158,6 +158,6 @@ One sentence offers it, another one refuses it. Ask which one counts.
 | **Biohub** · [AI Research Scientist Intern](https://roleweek.com/job/ai-research-scientist-intern-biohub-san-francisco-bay-area-cd4646e5/?utm_source=github&utm_medium=tech2027) · [Apply](https://job-boards.greenhouse.io/biohub/jobs/8400682#application-form) | Interns are responsible for securing and covering the cost of their housing for the duration of the internship. | $64.42–$88.32/hr | No sponsorship | Redwood City, New York | Nov 20 |
 
 
-[All 771 open internships](README.md) · [New grad and entry-level jobs](NEW_GRAD.md) · [Open data (CSV)](tech-internships-and-new-grad-jobs-2027.csv)
+[All 775 open internships](README.md) · [New grad and entry-level jobs](NEW_GRAD.md) · [Open data (CSV)](tech-internships-and-new-grad-jobs-2027.csv)
 
 Updated Dec 30, 2026. Kept by [RoleWeek](https://roleweek.com/?utm_source=github&utm_medium=tech2027), a free job site that reads employers' own career pages every day. A script reads each ad and writes this page, so a line can be wrong: look at the ad before you rely on it, and [tell us](https://github.com/DPWonder/Summer-2027-Tech-Internships-and-New-Grad-Jobs/issues/new) when one is.
