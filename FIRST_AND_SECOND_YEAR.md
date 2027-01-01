@@ -119,6 +119,6 @@ The ad wants the first year, or 30 credits, behind you on the day you apply.
 | **GAIG** · [Desktop AI Intern - Summer 2027](https://roleweek.com/job/desktop-ai-intern-summer-2027-gaig-elsewhere-2299ddc2/?utm_source=github&utm_medium=tech2027) · [Apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Desktop-AI-Intern---Summer-2027_R9817/apply) | Graduation: 2028 or 2029 |  |  | Cincinnati, OH | Nov 20 |
 
 
-[All 943 open internships](README.md) · [New grad and entry-level jobs](NEW_GRAD.md) · [Open data (CSV)](tech-internships-and-new-grad-jobs-2027.csv)
+[All 942 open internships](README.md) · [New grad and entry-level jobs](NEW_GRAD.md) · [Open data (CSV)](tech-internships-and-new-grad-jobs-2027.csv)
 
 Updated Jan 1, 2027. Kept by [RoleWeek](https://roleweek.com/?utm_source=github&utm_medium=tech2027), a free job site that reads employers' own career pages every day. A script reads each ad and writes this page, so a line can be wrong: look at the ad before you rely on it, and [tell us](https://github.com/DPWonder/Summer-2027-Tech-Internships-and-New-Grad-Jobs/issues/new) when one is.
