@@ -88,6 +88,6 @@
 | **Valmont** · [AI & Data Engineering Intern](https://roleweek.com/job/ai-and-data-engineering-intern-valmont-elsewhere-17661dcf/?utm_source=github&utm_medium=tech2027) · [Apply](https://valmont.wd1.myworkdayjobs.com/ValmontCareers/job/Omaha-NE/AI---Data-Engineering-Intern_R29310/apply) | Spring 2027 |  |  | Omaha, NE | Oct 28 |
 
 
-[The first page: 943 open internships](README.md) · [New grad and entry-level jobs](NEW_GRAD.md) · [Open data (CSV)](tech-internships-and-new-grad-jobs-2027.csv)
+[The first page: 942 open internships](README.md) · [New grad and entry-level jobs](NEW_GRAD.md) · [Open data (CSV)](tech-internships-and-new-grad-jobs-2027.csv)
 
 Updated Jan 1, 2027. Kept by [RoleWeek](https://roleweek.com/?utm_source=github&utm_medium=tech2027), a free job site that reads employers' own career pages every day. A script reads each ad and writes this page, so a line can be wrong: look at the ad before you rely on it, and [tell us](https://github.com/DPWonder/Summer-2027-Tech-Internships-and-New-Grad-Jobs/issues/new) when one is.
