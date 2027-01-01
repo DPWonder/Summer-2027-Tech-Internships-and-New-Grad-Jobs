@@ -118,6 +118,6 @@ The ad wants the first year, or 30 credits, behind you on the day you apply.
 | **Sierra Space** · [2027 Summer Internship - Software Engineering](https://roleweek.com/job/2027-summer-internship-software-engineering-sierra-space-denver-boulder-1bab2184/?utm_source=github&utm_medium=tech2027) · [Apply](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Centennial-CO/XMLNAME-2027-Summer-Internship---Software-Engineering_R26560-1/apply) | Graduation: Dec 2027 to Jun 2029 | $29.75–$38.50/hr | Needs clearance | Centennial, Louisville +4 | Nov 18 |
 
 
-[All 753 open internships](README.md) · [New grad and entry-level jobs](NEW_GRAD.md) · [Open data (CSV)](tech-internships-and-new-grad-jobs-2027.csv)
+[All 752 open internships](README.md) · [New grad and entry-level jobs](NEW_GRAD.md) · [Open data (CSV)](tech-internships-and-new-grad-jobs-2027.csv)
 
 Updated Dec 31, 2026. Kept by [RoleWeek](https://roleweek.com/?utm_source=github&utm_medium=tech2027), a free job site that reads employers' own career pages every day. A script reads each ad and writes this page, so a line can be wrong: look at the ad before you rely on it, and [tell us](https://github.com/DPWonder/Summer-2027-Tech-Internships-and-New-Grad-Jobs/issues/new) when one is.
