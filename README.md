@@ -1,14 +1,14 @@
 # Summer 2027 Tech Internships and New Grad Jobs in the US and Canada
 
-**943 tech internships and [613 new grad and entry-level jobs](NEW_GRAD.md) are open now in the US and Canada**, with the pay (565 of the internships) and the visa rules (215) when the ad gives them. 443 of the internships name Summer 2027.
+**942 tech internships and [609 new grad and entry-level jobs](NEW_GRAD.md) are open now in the US and Canada**, with the pay (565 of the internships) and the visa rules (215) when the ad gives them. 443 of the internships name Summer 2027.
 
-Updated Jan 1, 2027: 934 of the 943 were seen open on the employer's own site in the 24 hours before.
+Updated Jan 1, 2027: 933 of the 942 were seen open on the employer's own site in the 24 hours before.
 
-**Go to:** [New this week](#new-this-week) 73 · [Software (SWE)](#software-engineering-internships-swe) 272 · [Data science](#data-science-and-data-engineering-internships) 126 · [Machine learning and AI](#machine-learning-and-ai-internships) 255 · [Cybersecurity](#cybersecurity-internships) 75 · [IT](#it-and-infrastructure-internships) 78 · [Embedded](#embedded-firmware-and-fpga-internships) 44 · [Canada](#internships-in-canada) 93 · [Closing dates](CLOSING_SOON.md) 34 · [New ones by email](https://roleweek.com/internships/?utm_source=github&utm_medium=tech2027) · [Ask for a field, a city or a term](https://github.com/DPWonder/Summer-2027-Tech-Internships-and-New-Grad-Jobs/issues/1)
+**Go to:** [New this week](#new-this-week) 72 · [Software (SWE)](#software-engineering-internships-swe) 272 · [Data science](#data-science-and-data-engineering-internships) 126 · [Machine learning and AI](#machine-learning-and-ai-internships) 254 · [Cybersecurity](#cybersecurity-internships) 75 · [IT](#it-and-infrastructure-internships) 78 · [Embedded](#embedded-firmware-and-fpga-internships) 44 · [Canada](#internships-in-canada) 93 · [Closing dates](CLOSING_SOON.md) 33 · [New ones by email](https://roleweek.com/internships/?utm_source=github&utm_medium=tech2027) · [Ask for a field, a city or a term](https://github.com/DPWonder/Summer-2027-Tech-Internships-and-New-Grad-Jobs/issues/1)
 
 ## New this week
 
-73 internships posted in the last 7 days, newest first. The title opens the job on RoleWeek, **Apply** the employer's own page. **See ad** under Visa: the ad has a line on visas, sponsorship, citizenship, a clearance or export rules that our script does not sum up. An empty cell: our script found nothing, so look in the ad.
+72 internships posted in the last 7 days, newest first. The title opens the job on RoleWeek, **Apply** the employer's own page. **See ad** under Visa: the ad has a line on visas, sponsorship, citizenship, a clearance or export rules that our script does not sum up. An empty cell: our script found nothing, so look in the ad.
 
 | Company and role | Pay | Visa | Location | Posted |
 | --- | --- | --- | --- | --- |
@@ -19,7 +19,6 @@ Updated Jan 1, 2027: 934 of the 943 were seen open on the employer's own site in
 | **The Church of Jesus Christ of Latter-day Saints** · [2027 IT Engineer Technical Intern (May & August hires)](https://roleweek.com/job/2027-it-engineer-technical-intern-may-and-august-hires-the-church-of-jesus-christ-of-latter-salt-lake-city-db04d4c3/?utm_source=github&utm_medium=tech2027) · [Apply](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/379283?utm_medium=jobboard&utm_source=RoleWeek) |  |  | Riverton, UT | Jan 1 |
 | **NODA AI** · [2027 Summer Internship - NODA AI](https://roleweek.com/job/2027-summer-internship-noda-ai-noda-ai-washington-dc-2e7b0823/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.ashbyhq.com/noda-ai/22ec91cc-ce2a-4967-ab55-46ccbb712be1/application?utm_source=roleweek&utm_medium=job_board) | $28–$34/hr | Citizens, green card, refugees, asylees or export license | Washington, Austin | Dec 31 |
 | **Samsung** · [2027 Summer Intern, AI Wireless Research](https://roleweek.com/job/2027-summer-intern-ai-wireless-research-samsung-dallas-fort-worth-e175e28f/?utm_source=github&utm_medium=tech2027) · [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002#application-form) | $44–$59/hr |  | Plano, TX | Dec 31 |
-| **adidas** · [2027 US Undergraduate Internship - Software Engineering: AI & Automation Engineering](https://roleweek.com/job/2027-us-undergraduate-internship-software-engineering-ai-adidas-portland-889929de/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Software-Engineering-AI-&-Automation-Engineering-OR/1469945933/) |  |  | Portland, OR | Dec 31 |
 | **Overwatch Imaging** · [Internship Opportunity – Computer Vision/AI](https://roleweek.com/job/internship-opportunity-computer-vision-ai-overwatch-imaging-elsewhere-b9b65912/?utm_source=github&utm_medium=tech2027) · [Apply](https://overwatchimaging.bamboohr.com/careers/102) |  | See ad | Hood River, OR | Dec 31 |
 | **SetPoint Medical** · [Quality, Software Validation Internship/Co-Op](https://roleweek.com/job/quality-software-validation-internship-co-op-setpoint-medical-los-angeles-e133f8d0/?utm_source=github&utm_medium=tech2027) · [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Apply/4746207) | $24–$27/hr |  | Valencia, CA | Dec 31 |
 | **State of Indiana** · [Governor's Summer Intern - BMV - Information Security Analyst](https://roleweek.com/job/governor-s-summer-intern-bmv-information-security-analyst-state-of-indiana-elsewhere-0b4c6adf/?utm_source=github&utm_medium=tech2027) · [Apply](https://workforindiana.in.gov/job/Indianapolis-Governor%27s-Summer-Intern-BMV-Information-Security-Analyst-IN-46204/1462034700/) | $16.24/hr |  | Indianapolis, IN | Dec 31 |
@@ -508,13 +507,12 @@ Updated Jan 1, 2027: 934 of the 943 were seen open on the employer's own site in
 
 ## Machine learning and AI internships
 
-255 open. Newest first. Roles in Canada are in their own list.
+254 open. Newest first. Roles in Canada are in their own list.
 
 | Company and role | Pay | Visa | Location | Posted |
 | --- | --- | --- | --- | --- |
 | **NODA AI** · [2027 Summer Internship - NODA AI](https://roleweek.com/job/2027-summer-internship-noda-ai-noda-ai-washington-dc-2e7b0823/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.ashbyhq.com/noda-ai/22ec91cc-ce2a-4967-ab55-46ccbb712be1/application?utm_source=roleweek&utm_medium=job_board) | $28–$34/hr | Citizens, green card, refugees, asylees or export license | Washington, Austin | Dec 31 |
 | **Samsung** · [2027 Summer Intern, AI Wireless Research](https://roleweek.com/job/2027-summer-intern-ai-wireless-research-samsung-dallas-fort-worth-e175e28f/?utm_source=github&utm_medium=tech2027) · [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002#application-form) | $44–$59/hr |  | Plano, TX | Dec 31 |
-| **adidas** · [2027 US Undergraduate Internship - Software Engineering: AI & Automation Engineering](https://roleweek.com/job/2027-us-undergraduate-internship-software-engineering-ai-adidas-portland-889929de/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Software-Engineering-AI-&-Automation-Engineering-OR/1469945933/) |  |  | Portland, OR | Dec 31 |
 | **Overwatch Imaging** · [Internship Opportunity – Computer Vision/AI](https://roleweek.com/job/internship-opportunity-computer-vision-ai-overwatch-imaging-elsewhere-b9b65912/?utm_source=github&utm_medium=tech2027) · [Apply](https://overwatchimaging.bamboohr.com/careers/102) |  | See ad | Hood River, OR | Dec 31 |
 | **Imagine IT** · [AI Solutions Intern](https://roleweek.com/job/ai-solutions-intern-imagine-it-minneapolis-50ef07b9/?utm_source=github&utm_medium=tech2027) · [Apply](https://imagineit.applytojob.com/apply/LyVY187dpr/AI-Solutions-Intern) | $15.87–$19.81/hr |  | Bloomington, MN | Dec 30 |
 | **Parsons** · [Electro-Optical Systems / Computer Vision Intern – Summer 2027](https://roleweek.com/job/electro-optical-systems-computer-vision-intern-summer-2027-parsons-denver-boulder-7bd128ea/?utm_source=github&utm_medium=tech2027) · [Apply](https://parsons.wd5.myworkdayjobs.com/Search/job/US---CO-Westminster/Electro-Optical-Systems---Computer-Vision-Intern---Summer-2027_R189936/apply) | $22.93–$40.14/hr |  | Westminster, CO | Dec 29 |
@@ -1092,7 +1090,7 @@ Kept by [RoleWeek](https://roleweek.com/?utm_source=github&utm_medium=tech2027),
 
 **Report a wrong row:** [open an issue](https://github.com/DPWonder/Summer-2027-Tech-Internships-and-New-Grad-Jobs/issues/new) with the company and the role: closed, wrong pay, wrong place, not a tech job.
 
-**Open data:** [tech-internships-and-new-grad-jobs-2027.csv](tech-internships-and-new-grad-jobs-2027.csv) holds all 1,556 rows of both pages, free to reuse with a link to RoleWeek. The postings themselves belong to the employers.
+**Open data:** [tech-internships-and-new-grad-jobs-2027.csv](tech-internships-and-new-grad-jobs-2027.csv) holds all 1,551 rows of both pages, free to reuse with a link to RoleWeek. The postings themselves belong to the employers.
 
 **Visa:** the column gives what the posting itself says. RoleWeek does not decide who qualifies, and this is not legal advice.
 
