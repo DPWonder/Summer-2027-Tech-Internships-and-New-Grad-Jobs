@@ -22,7 +22,7 @@ The weeks of Thanksgiving and Christmas are low, as you would expect. What Janua
 ## What to do with it
 
 - **Newest first.** Of the software and IT internships we first saw between October 12 and November 22, 24 of 100 were gone from the employer's site within two weeks, and 43 of 100 within 30 days ([the count](https://roleweek.com/employers/hiring-data/?utm_source=github&utm_medium=tech2027)). [New this week](README.md#new-this-week) stands at the top of the list.
-- **An old ad is not always a closed one.** Of 1,066 internships from October 19 to November 8, 326 were still up. This list lets a job go after 44 days, so for older ones look at the career pages of the employers you want.
+- **An old ad is not always a closed one.** Of 1,066 internships from October 19 to November 8, 326 were still up. This list lets an internship go after 60 days, so for older ones look at the career pages of the employers you want.
 - **A day you can plan with:** some ads name [the day applications close](CLOSING_SOON.md).
 
 ## By field, November 30 to December 27
