@@ -1,10 +1,10 @@
 # Summer 2027 Tech Internships and New Grad Jobs in the US and Canada
 
-**753 tech internships and [622 new grad and entry-level jobs](NEW_GRAD.md) are open now in the US and Canada**, with the pay (455 of the internships) and the visa rules (166) when the ad gives them. 362 of the internships name Summer 2027.
+**752 tech internships and [621 new grad and entry-level jobs](NEW_GRAD.md) are open now in the US and Canada**, with the pay (454 of the internships) and the visa rules (165) when the ad gives them. 361 of the internships name Summer 2027.
 
-Updated Dec 31, 2026: 751 of the 753 were seen open on the employer's own site in the 24 hours before.
+Updated Dec 31, 2026: 750 of the 752 were seen open on the employer's own site in the 24 hours before.
 
-**Go to:** [New this week](#new-this-week) 57 · [Software (SWE)](#software-engineering-internships-swe) 217 · [Data science](#data-science-and-data-engineering-internships) 104 · [Machine learning and AI](#machine-learning-and-ai-internships) 197 · [Cybersecurity](#cybersecurity-internships) 58 · [IT](#it-and-infrastructure-internships) 61 · [Embedded](#embedded-firmware-and-fpga-internships) 32 · [Canada](#internships-in-canada) 84 · [Closing dates](CLOSING_SOON.md) 31 · [New ones by email](https://roleweek.com/internships/?utm_source=github&utm_medium=tech2027) · [Ask for a field, a city or a term](https://github.com/DPWonder/Summer-2027-Tech-Internships-and-New-Grad-Jobs/issues/1)
+**Go to:** [New this week](#new-this-week) 57 · [Software (SWE)](#software-engineering-internships-swe) 217 · [Data science](#data-science-and-data-engineering-internships) 104 · [Machine learning and AI](#machine-learning-and-ai-internships) 196 · [Cybersecurity](#cybersecurity-internships) 58 · [IT](#it-and-infrastructure-internships) 61 · [Embedded](#embedded-firmware-and-fpga-internships) 32 · [Canada](#internships-in-canada) 84 · [Closing dates](CLOSING_SOON.md) 31 · [New ones by email](https://roleweek.com/internships/?utm_source=github&utm_medium=tech2027) · [Ask for a field, a city or a term](https://github.com/DPWonder/Summer-2027-Tech-Internships-and-New-Grad-Jobs/issues/1)
 
 ## New this week
 
@@ -415,7 +415,7 @@ Updated Dec 31, 2026: 751 of the 753 were seen open on the employer's own site i
 
 ## Machine learning and AI internships
 
-197 open. Newest first. Roles in Canada are in their own list.
+196 open. Newest first. Roles in Canada are in their own list.
 
 | Company and role | Pay | Visa | Location | Posted |
 | --- | --- | --- | --- | --- |
@@ -615,7 +615,6 @@ Updated Dec 31, 2026: 751 of the 753 were seen open on the employer's own site i
 | **Cirrus** · [2027 Internship - Software Engineer (AI/ML)](https://roleweek.com/job/2027-internship-software-engineer-ai-ml-cirrus-austin-adf4cd8c/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.eu.lever.co/cirrus/c5c67b95-e487-470b-97db-4c84e78e7f61/apply?lever-origin=applied&lever-source%5B%5D=RoleWeek) |  | See ad | Austin, TX | Nov 18 |
 | **HUB International** · [AI Product Analyst Intern](https://roleweek.com/job/ai-product-analyst-intern-hub-international-chicago-986eb0ed/?utm_source=github&utm_medium=tech2027) · [Apply](https://hubinternational.wd1.myworkdayjobs.com/HUBInternational/job/Chicago-IL/AI-Product-Analyst-Intern_R0039542/apply) | $22/hr |  | Chicago, IL | Nov 18 |
 | **Revelyst** · [Operations AI Process Innovation Intern](https://roleweek.com/job/operations-ai-process-innovation-intern-revelyst-los-angeles-b0b51ae4/?utm_source=github&utm_medium=tech2027) · [Apply](https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/Operations-AI-Process-Innovation-Intern_R0013664/apply) | $35/hr |  | Irvine, CA | Nov 18 |
-| **Anduril** · [2027 Machine Learning Engineer Intern](https://roleweek.com/job/2027-machine-learning-engineer-intern-anduril-los-angeles-3ef17284/?utm_source=github&utm_medium=tech2027) · [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5274037007?gh_jid=5274037007#application-form) | $42–$60/hr | Citizens, green card, refugees, asylees | Santa Ana, CA | Nov 17 |
 
 ## Cybersecurity internships
 
@@ -886,7 +885,7 @@ Kept by [RoleWeek](https://roleweek.com/?utm_source=github&utm_medium=tech2027),
 
 **Report a wrong row:** [open an issue](https://github.com/DPWonder/Summer-2027-Tech-Internships-and-New-Grad-Jobs/issues/new) with the company and the role: closed, wrong pay, wrong place, not a tech job.
 
-**Open data:** [tech-internships-and-new-grad-jobs-2027.csv](tech-internships-and-new-grad-jobs-2027.csv) holds all 1,375 rows of both pages, free to reuse with a link to RoleWeek. The postings themselves belong to the employers.
+**Open data:** [tech-internships-and-new-grad-jobs-2027.csv](tech-internships-and-new-grad-jobs-2027.csv) holds all 1,373 rows of both pages, free to reuse with a link to RoleWeek. The postings themselves belong to the employers.
 
 **Visa:** the column gives what the posting itself says. RoleWeek does not decide who qualifies, and this is not legal advice.
 
