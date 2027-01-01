@@ -1,10 +1,10 @@
 # New Grad and Entry-Level Tech Jobs in the US and Canada
 
-**613 new grad and entry-level tech jobs are open now in the US and Canada**, with the pay (429 of the jobs) and the visa rules (241) when the ad gives them. The [943 internships](README.md) are on the first page.
+**609 new grad and entry-level tech jobs are open now in the US and Canada**, with the pay (427 of the jobs) and the visa rules (239) when the ad gives them. The [942 internships](README.md) are on the first page.
 
-Updated Jan 1, 2027: 605 of the 613 were seen open on the employer's own site in the 24 hours before.
+Updated Jan 1, 2027: 601 of the 609 were seen open on the employer's own site in the 24 hours before.
 
-**Go to:** [New this week](#new-this-week) 50 · [New grad titles](#new-grad-and-early-career-jobs) 49 · [Software (SWE)](#entry-level-software-engineering-jobs) 265 · [Data science](#entry-level-data-science-and-data-engineering-jobs) 54 · [Machine learning and AI](#entry-level-machine-learning-and-ai-jobs) 50 · [Cybersecurity](#entry-level-cybersecurity-jobs) 67 · [IT](#entry-level-it-and-infrastructure-jobs) 84 · [Embedded](#entry-level-embedded-and-firmware-jobs) 13 · [Canada](#new-grad-and-entry-level-jobs-in-canada) 31 · [New ones by email](https://roleweek.com/entry-level/?utm_source=github&utm_medium=tech2027)
+**Go to:** [New this week](#new-this-week) 50 · [New grad titles](#new-grad-and-early-career-jobs) 49 · [Software (SWE)](#entry-level-software-engineering-jobs) 265 · [Data science](#entry-level-data-science-and-data-engineering-jobs) 53 · [Machine learning and AI](#entry-level-machine-learning-and-ai-jobs) 50 · [Cybersecurity](#entry-level-cybersecurity-jobs) 65 · [IT](#entry-level-it-and-infrastructure-jobs) 83 · [Embedded](#entry-level-embedded-and-firmware-jobs) 13 · [Canada](#new-grad-and-entry-level-jobs-in-canada) 31 · [New ones by email](https://roleweek.com/entry-level/?utm_source=github&utm_medium=tech2027)
 
 ## New this week
 
@@ -397,7 +397,7 @@ Updated Jan 1, 2027: 605 of the 613 were seen open on the employer's own site in
 
 ## Entry-level data science and data engineering jobs
 
-54 open. Newest first. Roles in Canada are in their own list.
+53 open. Newest first. Roles in Canada are in their own list.
 
 | Company and role | Pay | Visa | Location | Posted |
 | --- | --- | --- | --- | --- |
@@ -454,7 +454,6 @@ Updated Jan 1, 2027: 605 of the 613 were seen open on the employer's own site in
 | **KPMG** · [Specialist, Federal Data Engineer](https://roleweek.com/job/specialist-federal-data-engineer-kpmg-washington-dc-cd47a27d/?utm_source=github&utm_medium=tech2027) · [Apply](https://us-talentcommunity.kpmg.com/apply?jobId=140178) |  | Needs clearance | McLean, VA | Nov 20 |
 | **HealthCheck360** · [Data Engineer I](https://roleweek.com/job/data-engineer-i-healthcheck360-elsewhere-432994ef/?utm_source=github&utm_medium=tech2027) · [Apply](https://job-boards.greenhouse.io/hc360/jobs/5490927008#application-form) |  |  | Dubuque, IA | Nov 20 |
 | **XPO Logistics** · [Analytics Engineer](https://roleweek.com/job/engineer-business-intelligence-xpo-logistics-detroit-0e5f9269/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.xpo.com/job/ANN-ARBOR-Analytics-Engineer-MI-48105/1451986000/) |  |  | Ann Arbor, MI | Nov 19 |
-| **JPMorgan Chase** · [Data Scientist Associate](https://roleweek.com/job/data-scientist-associate-jpmorgan-chase-dallas-fort-worth-6a5caad8/?utm_source=github&utm_medium=tech2027) · [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810053?utm_medium=jobboard&utm_source=RoleWeek) |  |  | Plano, TX | Nov 18 |
 
 ## Entry-level machine learning and AI jobs
 
@@ -515,7 +514,7 @@ Updated Jan 1, 2027: 605 of the 613 were seen open on the employer's own site in
 
 ## Entry-level cybersecurity jobs
 
-67 open. Newest first. Roles in Canada are in their own list.
+65 open. Newest first. Roles in Canada are in their own list.
 
 | Company and role | Pay | Visa | Location | Posted |
 | --- | --- | --- | --- | --- |
@@ -584,12 +583,10 @@ Updated Jan 1, 2027: 605 of the 613 were seen open on the employer's own site in
 | **STN** · [Data Center - SOC Analyst L1](https://roleweek.com/job/data-center-soc-analyst-l1-stn-remote-a62eee05/?utm_source=github&utm_medium=tech2027) · [Apply](https://stnincorporated.applytojob.com/apply/36SDqQthC9/Data-Center-SOC-Analyst-L1) | $70K–$90K/yr | No sponsorship | Remote | Nov 20 |
 | **Zotec Partners** · [Security Platform Engineer I – Splunk, Analytics & Automation](https://roleweek.com/job/security-platform-engineer-i-splunk-analytics-and-automation-zotec-partners-elsewhere-f91ebbb2/?utm_source=github&utm_medium=tech2027) · [Apply](https://zotecpartners.applytojob.com/apply/NN8wbulQjf/Security-Platform-Engineer-I-Splunk-Analytics-Automation) |  |  | Carmel, IN | Nov 20 |
 | **HII Technical Solutions** · [Cybersecurity Assessment and Authorization (A&A) Specialist 1](https://roleweek.com/job/cybersecurity-assessment-and-authorization-a-and-a-hii-technical-solutions-elsewhere-7cd5235c/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.hii-tsd.com/job/Hanscom-AFB%2C-MA-Cybersecurity-Assessment-and-Authorization-%28A&A%29-Specialist-1-Mass/1452235600/) | $86.2K–$157K/yr | Needs clearance | Hanscom AFB, MA | Nov 20 |
-| **GDIT** · [Cybersecurity Analyst](https://roleweek.com/job/cybersecurity-analyst-gdit-st-louis-808047c4/?utm_source=github&utm_medium=tech2027) · [Apply](https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-OK-Oklahoma-City/Cybersecurity-Analyst_RQ232220/apply) | $59K–$71.3K/yr | US citizens only | Oklahoma City, OK | Nov 18 |
-| **Amazon** · [Security Engineer I, Security Incident Response Team (SIRT)](https://roleweek.com/job/security-engineer-i-security-incident-response-team-sirt-amazon-washington-dc-72380192/?utm_source=github&utm_medium=tech2027) · [Apply](https://www.amazon.jobs/en/jobs/10608212/security-engineer-i-security-incident-response-team-sirt) | $136K–$184K/yr |  | Arlington, VA | Nov 18 |
 
 ## Entry-level IT and infrastructure jobs
 
-84 open. Newest first. Roles in Canada are in their own list.
+83 open. Newest first. Roles in Canada are in their own list.
 
 | Company and role | Pay | Visa | Location | Posted |
 | --- | --- | --- | --- | --- |
@@ -676,7 +673,6 @@ Updated Jan 1, 2027: 605 of the 613 were seen open on the employer's own site in
 | **Onni** · [Junior Systems Administrator](https://roleweek.com/job/junior-systems-administrator-onni-seattle-f0a613ce/?utm_source=github&utm_medium=tech2027) · [Apply](https://onni.wd10.myworkdayjobs.com/Onni_External_Careers/job/Seattle/Junior-Systems-Administrator_R-103141/apply) |  |  | Seattle | Nov 19 |
 | **FIS** · [Mainframe DB2 Database Administrator 1](https://roleweek.com/job/mainframe-db2-database-administrator-fis-remote-235357ae/?utm_source=github&utm_medium=tech2027) · [Apply](https://fis.wd5.myworkdayjobs.com/SearchJobs/job/US-GA-Virtual/Mainframe-DB2-Database-Administrator_JR0309836/apply) | $62.3K–$99.7K/yr | No sponsorship | Florida (remote) | Nov 19 |
 | **Jefferson Health** · [Network Analyst I](https://roleweek.com/job/network-analyst-i-jefferson-health-elsewhere-2acdf086/?utm_source=github&utm_medium=tech2027) · [Apply](https://jeffersonhealth.wd5.myworkdayjobs.com/ThomasJeffersonExternal/job/515-Hamilton-Street/Network-Analyst-I_REQ-0039618-1/apply) |  |  | Elsewhere in the US & Canada | Nov 19 |
-| **E&M Technologies** · [Systems Analyst](https://roleweek.com/job/systems-analyst-e-and-m-technologies-colorado-springs-7f1b55d8/?utm_source=github&utm_medium=tech2027) · [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Apply/4673267) |  | US citizens only | Colorado Springs, CO | Nov 18 |
 
 ## Entry-level embedded and firmware jobs
 
@@ -742,7 +738,7 @@ Kept by [RoleWeek](https://roleweek.com/?utm_source=github&utm_medium=tech2027),
 
 **Report a wrong row:** [open an issue](https://github.com/DPWonder/Summer-2027-Tech-Internships-and-New-Grad-Jobs/issues/new) with the company and the role: closed, wrong pay, wrong place, not a tech job.
 
-**Open data:** [tech-internships-and-new-grad-jobs-2027.csv](tech-internships-and-new-grad-jobs-2027.csv) holds all 1,556 rows of both pages, free to reuse with a link to RoleWeek. The postings themselves belong to the employers.
+**Open data:** [tech-internships-and-new-grad-jobs-2027.csv](tech-internships-and-new-grad-jobs-2027.csv) holds all 1,551 rows of both pages, free to reuse with a link to RoleWeek. The postings themselves belong to the employers.
 
 **Visa:** the column gives what the posting itself says. RoleWeek does not decide who qualifies, and this is not legal advice.
 
