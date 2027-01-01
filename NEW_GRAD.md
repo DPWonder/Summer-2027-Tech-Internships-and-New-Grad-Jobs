@@ -1,14 +1,14 @@
 # New Grad and Entry-Level Tech Jobs in the US and Canada
 
-**622 new grad and entry-level tech jobs are open now in the US and Canada**, with the pay (436 of the jobs) and the visa rules (251) when the ad gives them. The [753 internships](README.md) are on the first page.
+**621 new grad and entry-level tech jobs are open now in the US and Canada**, with the pay (436 of the jobs) and the visa rules (251) when the ad gives them. The [752 internships](README.md) are on the first page.
 
-Updated Dec 31, 2026: 608 of the 622 were seen open on the employer's own site in the 24 hours before.
+Updated Dec 31, 2026: 607 of the 621 were seen open on the employer's own site in the 24 hours before.
 
-**Go to:** [New this week](#new-this-week) 41 · [New grad titles](#new-grad-and-early-career-jobs) 53 · [Software (SWE)](#entry-level-software-engineering-jobs) 273 · [Data science](#entry-level-data-science-and-data-engineering-jobs) 52 · [Machine learning and AI](#entry-level-machine-learning-and-ai-jobs) 47 · [Cybersecurity](#entry-level-cybersecurity-jobs) 64 · [IT](#entry-level-it-and-infrastructure-jobs) 88 · [Embedded](#entry-level-embedded-and-firmware-jobs) 15 · [Canada](#new-grad-and-entry-level-jobs-in-canada) 30 · [New ones by email](https://roleweek.com/entry-level/?utm_source=github&utm_medium=tech2027)
+**Go to:** [New this week](#new-this-week) 39 · [New grad titles](#new-grad-and-early-career-jobs) 53 · [Software (SWE)](#entry-level-software-engineering-jobs) 273 · [Data science](#entry-level-data-science-and-data-engineering-jobs) 52 · [Machine learning and AI](#entry-level-machine-learning-and-ai-jobs) 47 · [Cybersecurity](#entry-level-cybersecurity-jobs) 64 · [IT](#entry-level-it-and-infrastructure-jobs) 87 · [Embedded](#entry-level-embedded-and-firmware-jobs) 15 · [Canada](#new-grad-and-entry-level-jobs-in-canada) 30 · [New ones by email](https://roleweek.com/entry-level/?utm_source=github&utm_medium=tech2027)
 
 ## New this week
 
-41 jobs posted in the last 7 days, newest first. The title opens the job on RoleWeek, **Apply** the employer's own page. **See ad** under Visa: the ad has a line on visas, sponsorship, citizenship, a clearance or export rules that our script does not sum up. An empty cell: our script found nothing, so look in the ad.
+39 jobs posted in the last 7 days, newest first. The title opens the job on RoleWeek, **Apply** the employer's own page. **See ad** under Visa: the ad has a line on visas, sponsorship, citizenship, a clearance or export rules that our script does not sum up. An empty cell: our script found nothing, so look in the ad.
 
 | Company and role | Pay | Visa | Location | Posted |
 | --- | --- | --- | --- | --- |
@@ -18,7 +18,6 @@ Updated Dec 31, 2026: 608 of the 622 were seen open on the employer's own site i
 | **Agiliti** · [Associate Software Engineer](https://roleweek.com/job/associate-software-engineer-agiliti-minneapolis-f67d2405/?utm_source=github&utm_medium=tech2027) · [Apply](https://agiliti.wd5.myworkdayjobs.com/Careers/job/Minneapolis---Corporate/Associate-Software-Engineer_JR45226-1/apply) | $71K–$113.5K/yr |  | Minneapolis | Dec 30 |
 | **Cognizant** · [QA and Tester](https://roleweek.com/job/qa-and-tester-cognizant-philadelphia-c45c0b23/?utm_source=github&utm_medium=tech2027) · [Apply](https://careers.cognizant.com/global-en/jobs/00071787581/qa-and-tester/) |  |  | Philadelphia, PA | Dec 30 |
 | **First Hawaiian Bank** · [Network Analyst I/II](https://roleweek.com/job/network-analyst-i-ii-first-hawaiian-bank-elsewhere-4bc05071/?utm_source=github&utm_medium=tech2027) · [Apply](https://ibfhqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/645?utm_medium=jobboard&utm_source=RoleWeek) | $68K–$104K/yr |  | Honolulu, HI | Dec 30 |
-| **UMMC** · [Systems Admin Associate - Server, Storage and Backup \_ Division of Information Systems](https://roleweek.com/job/systems-admin-associate-server-storage-and-backup-division-ummc-elsewhere-2a1685ed/?utm_source=github&utm_medium=tech2027) · [Apply](https://ummc.wd5.myworkdayjobs.com/UMCCareers/job/Jackson-MS---Main-Campus/Systems-Admin-Associate---Server--Storage-and-Backup---Division-of-Information-Systems_R00050195-1/apply) |  |  | Jackson, MS | Dec 30 |
 | **Copia Power** · [Analyst, AI & Systems](https://roleweek.com/job/analyst-ai-and-systems-copia-power-washington-dc-52dc16c7/?utm_source=github&utm_medium=tech2027) · [Apply](https://job-boards.greenhouse.io/copiapower/jobs/4572837009#application-form) |  | No sponsorship | Washington, Phoenix +3 | Dec 30 |
 | **Capitol View Transitional Care Center** · [Application Analyst and Developer - Epic Radiant](https://roleweek.com/job/application-analyst-and-developer-epic-radiant-capitol-view-transitional-care-center-minneapolis-2b974e0f/?utm_source=github&utm_medium=tech2027) · [Apply](https://fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/126285?utm_medium=jobboard&utm_source=RoleWeek) | $30.46–$69.10/hr |  | Bloomington, MN | Dec 30 |
 | **Nebraska Government** · [Network Operations Center Technician](https://roleweek.com/job/network-operations-center-technician-nebraska-government-elsewhere-84aa24e8/?utm_source=github&utm_medium=tech2027) · [Apply](https://son.wd108.myworkdayjobs.com/NebraskaStateCareers/job/Lincoln-NE/Network-Operations-Center-Technician_JR2026-00031431/apply) | $18.25/hr | No sponsorship | Lincoln, NE | Dec 30 |
@@ -52,7 +51,6 @@ Updated Dec 31, 2026: 608 of the 622 were seen open on the employer's own site i
 | **Phelps Health** · [Systems Analyst \| 1.0 FT](https://roleweek.com/job/systems-analyst-1-0-ft-remote-phelps-health-remote-238ba3d1/?utm_source=github&utm_medium=tech2027) · [Apply](https://phelpshealth.wd5.myworkdayjobs.com/Phelps/job/Missouri---Remote/Systems-Analyst---10-FT---Remote_JR104576/apply) |  |  | US state: MO (remote) | Dec 28 |
 | **Electronic Arts** · [Software Engineer - EA SPORTS Academy](https://roleweek.com/job/software-engineer-ea-sports-academy-electronic-arts-vancouver-f259ff28/?utm_source=github&utm_medium=tech2027) · [Apply](https://jobs.ea.com/en_US/careers/JobDetail/Software-Engineer-EA-SPORTS-Academy/216981) |  |  | Vancouver, Canada | Dec 25 |
 | **Merck** · [Associate Scientist, Post Doc Fellow - AI/ML for Protein Design](https://roleweek.com/job/associate-scientist-post-doc-fellow-ai-ml-for-protein-design-merck-boston-0d6c3d70/?utm_source=github&utm_medium=tech2027) · [Apply](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Massachusetts---Cambridge-320-Bent-Street/Associate-Scientist--Post-Doc-Fellow--AI-ML-for-Protein-Design_R431889-1/apply) | $82K–$92K/yr | Sponsors | Cambridge, MA | Dec 24 |
-| **Amazon** · [Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US)](https://roleweek.com/job/software-development-engineer-machine-learning-automated-amazon-seattle-1850aa7e/?utm_source=github&utm_medium=tech2027) · [Apply](https://www.amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us) | $129K–$148.4K/yr |  | Seattle, Bellevue +3 | Dec 24 |
 
 **By email:** [RoleWeek's entry-level page](https://roleweek.com/entry-level/?utm_source=github&utm_medium=tech2027) sends new ones as they appear, at most one email a day. Free, no account.
 
@@ -584,12 +582,11 @@ Updated Dec 31, 2026: 608 of the 622 were seen open on the employer's own site i
 
 ## Entry-level IT and infrastructure jobs
 
-88 open. Newest first. Roles in Canada are in their own list.
+87 open. Newest first. Roles in Canada are in their own list.
 
 | Company and role | Pay | Visa | Location | Posted |
 | --- | --- | --- | --- | --- |
 | **First Hawaiian Bank** · [Network Analyst I/II](https://roleweek.com/job/network-analyst-i-ii-first-hawaiian-bank-elsewhere-4bc05071/?utm_source=github&utm_medium=tech2027) · [Apply](https://ibfhqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/645?utm_medium=jobboard&utm_source=RoleWeek) | $68K–$104K/yr |  | Honolulu, HI | Dec 30 |
-| **UMMC** · [Systems Admin Associate - Server, Storage and Backup \_ Division of Information Systems](https://roleweek.com/job/systems-admin-associate-server-storage-and-backup-division-ummc-elsewhere-2a1685ed/?utm_source=github&utm_medium=tech2027) · [Apply](https://ummc.wd5.myworkdayjobs.com/UMCCareers/job/Jackson-MS---Main-Campus/Systems-Admin-Associate---Server--Storage-and-Backup---Division-of-Information-Systems_R00050195-1/apply) |  |  | Jackson, MS | Dec 30 |
 | **Capitol View Transitional Care Center** · [Application Analyst and Developer - Epic Radiant](https://roleweek.com/job/application-analyst-and-developer-epic-radiant-capitol-view-transitional-care-center-minneapolis-2b974e0f/?utm_source=github&utm_medium=tech2027) · [Apply](https://fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/126285?utm_medium=jobboard&utm_source=RoleWeek) | $30.46–$69.10/hr |  | Bloomington, MN | Dec 30 |
 | **Nebraska Government** · [Network Operations Center Technician](https://roleweek.com/job/network-operations-center-technician-nebraska-government-elsewhere-84aa24e8/?utm_source=github&utm_medium=tech2027) · [Apply](https://son.wd108.myworkdayjobs.com/NebraskaStateCareers/job/Lincoln-NE/Network-Operations-Center-Technician_JR2026-00031431/apply) | $18.25/hr | No sponsorship | Lincoln, NE | Dec 30 |
 | **Advocate Health** · [VoIP Tech](https://roleweek.com/job/voip-tech-advocate-health-chicago-65fbf3d2/?utm_source=github&utm_medium=tech2027) · [Apply](https://aah.wd115.myworkdayjobs.com/External/job/AAO-Oak-Brook---2025-Windsor-Dr/VoIP-Tech_R289387/apply) | $30.70–$46.05/hr | No sponsorship | Oak Brook, IL | Dec 30 |
@@ -742,7 +739,7 @@ Kept by [RoleWeek](https://roleweek.com/?utm_source=github&utm_medium=tech2027),
 
 **Report a wrong row:** [open an issue](https://github.com/DPWonder/Summer-2027-Tech-Internships-and-New-Grad-Jobs/issues/new) with the company and the role: closed, wrong pay, wrong place, not a tech job.
 
-**Open data:** [tech-internships-and-new-grad-jobs-2027.csv](tech-internships-and-new-grad-jobs-2027.csv) holds all 1,375 rows of both pages, free to reuse with a link to RoleWeek. The postings themselves belong to the employers.
+**Open data:** [tech-internships-and-new-grad-jobs-2027.csv](tech-internships-and-new-grad-jobs-2027.csv) holds all 1,373 rows of both pages, free to reuse with a link to RoleWeek. The postings themselves belong to the employers.
 
 **Visa:** the column gives what the posting itself says. RoleWeek does not decide who qualifies, and this is not legal advice.
 
